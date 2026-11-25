@@ -1,0 +1,40 @@
+{"question": "How many weekly days are allowed at home?", "relevant_id": "remote#0"}
+{"question": "Who signs off annual leave?", "relevant_id": "leave#0"}
+{"question": "When should I notify someone about sick leave?", "relevant_id": "sick#0"}
+{"question": "What time does the office shut on Friday?", "relevant_id": "hours#0"}
+{"question": "Where do staff show their building pass?", "relevant_id": "badge#0"}
+{"question": "How long do I have to file travel costs?", "relevant_id": "travel#0"}
+{"question": "What proof is needed for a travel meal?", "relevant_id": "expenses#0"}
+{"question": "Where do I report a broken work computer?", "relevant_id": "equipment#0"}
+{"question": "Can I share my password with a teammate?", "relevant_id": "security#0"}
+{"question": "How can a visitor get network access?", "relevant_id": "wifi#0"}
+{"question": "What time is the new starter meeting?", "relevant_id": "onboarding#0"}
+{"question": "Must I take safety training before workshop access?", "relevant_id": "training#0"}
+{"question": "When is monthly pay issued?", "relevant_id": "payroll#0"}
+{"question": "Who handles retirement plan questions?", "relevant_id": "pension#0"}
+{"question": "Where can I ask about parental leave?", "relevant_id": "parental#0"}
+{"question": "What should I do with a room I no longer need?", "relevant_id": "meeting#0"}
+{"question": "How do I collect a confidential printout?", "relevant_id": "printing#0"}
+{"question": "What connection should I use from home?", "relevant_id": "remote-tools#0"}
+{"question": "What must visitors do when arriving?", "relevant_id": "visitors#0"}
+{"question": "What route should I take during a fire alarm?", "relevant_id": "fire#0"}
+{"question": "How do I find a trained first aider?", "relevant_id": "firstaid#0"}
+{"question": "Do I need approval before buying equipment?", "relevant_id": "procurement#0"}
+{"question": "Where should a supplier send a bill?", "relevant_id": "invoices#0"}
+{"question": "Who reviews supplier agreements?", "relevant_id": "contracts#0"}
+{"question": "Where may I keep work documents?", "relevant_id": "data#0"}
+{"question": "How often are shared drives copied?", "relevant_id": "backup#0"}
+{"question": "Where do I ask for non-urgent computer help?", "relevant_id": "support#0"}
+{"question": "How can staff book a confidential wellbeing session?", "relevant_id": "wellbeing#0"}
+{"question": "How do I get permission to park at work?", "relevant_id": "parking#0"}
+{"question": "Where should I lock my bicycle?", "relevant_id": "cycling#0"}
+{"question": "What is the company gym reimbursement? ", "relevant_id": null}
+{"question": "How many floating holidays are provided? ", "relevant_id": null}
+{"question": "What is the executive bonus percentage? ", "relevant_id": null}
+{"question": "Does the office have a swimming pool? ", "relevant_id": null}
+{"question": "What is the code for the private server room? ", "relevant_id": null}
+{"question": "Which airline is preferred for overseas travel? ", "relevant_id": null}
+{"question": "What is the monthly internet allowance? ", "relevant_id": null}
+{"question": "Can employees bring pets every Friday? ", "relevant_id": null}
+{"question": "What is the exact kitchen cleaning rota? ", "relevant_id": null}
+{"question": "How many shares does each new hire receive? ", "relevant_id": null}

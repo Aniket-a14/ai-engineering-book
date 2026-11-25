@@ -1,0 +1,21 @@
+Steering group - decisions meeting (Thursday)
+Present: Practice Manager (chair), GP Partner, Nurse Lead, Lead Receptionist, Finance Administrator, Data Protection Lead, IT Contractor, Patient Representative (first half only)
+
+DECISIONS
+1. Scope for first release: online booking, reschedule and cancel for patients; staff booking at the desk and by phone; text reminders; printed daily lists; weekly report as a spreadsheet export. Practice Manager said "that's the core and nothing else."
+2. Out of first release (phase 2, no dates): video appointments, repeat prescriptions, rota planning, loyalty scheme, test results.
+3. Online payments for private appointments: Finance Administrator and GP Partner disagree. Finance Administrator wants it in the first release; GP Partner says it will delay everything. Practice Manager: "let's see what the budget says".
+4. Budget: Practice Manager confirmed £18,000 total, not £15,000 as in the earlier email, after talking to the partners. Finance Administrator asked whether that includes the records system interface. Answer: unclear.
+5. Go-live: no date agreed. Practice Manager still says end of March; IT Contractor says "April at the earliest" if the records interface is needed.
+6. Urgent same-day slots: agreed 20% of each GP day, released at 08:00. GP Partner said he would live with it. Nurse Lead was not convinced.
+7. Slot length: 15 minutes for routine GP appointments. Lead Receptionist objected but accepted.
+8. Late cancellation: online cancel allowed up to 24 hours before. After that the patient must phone. No penalty.
+
+ACTIONS
+- IT Contractor: get a price from the records system supplier (by next meeting).
+- Data Protection Lead: confirm audit log retention years.
+- Finance Administrator: written request for payments, with prices and refund rules.
+- Practice Manager: check whether the clinic's insurer has any conditions.
+
+NOT DISCUSSED (ran out of time)
+Accessibility standard, languages, who supports the system after go-live, who owns the data if the supplier closes.

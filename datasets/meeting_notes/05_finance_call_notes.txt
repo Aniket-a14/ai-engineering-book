@@ -1,0 +1,26 @@
+Phone call, Finance Administrator and Practice Manager, Friday afternoon (notes made by Practice Manager, rough)
+
+Why she called: she heard we are building "a booking thing" and wants to know whether it will take money.
+
+PRIVATE APPOINTMENTS
+Physiotherapy, travel vaccinations and some medical letters are private and paid for by the patient. At present they pay at the desk by card or cash, and she chases the unpaid ones by letter. She would like patients to pay when booking private appointments. Price list: physio 30 min £45, travel jab consultation £30, vaccines extra. She said the prices "change every April" and she does not want to ask IT every time.
+
+DEPOSITS
+She suggested a deposit to cut no-shows. GP Partner (when asked) hates this idea for routine appointments, so: private only? Nobody is sure what the rule is for refunding the deposit if the patient cancels. I said I would ask.
+
+PAYMENT PROVIDER
+"Just use one of those payment companies." She does not want card details anywhere near our systems or her own spreadsheet. I do not know whether our insurers have a view.
+
+INVOICES
+Some patients, mostly insured, need an invoice or a receipt by email. She does it by hand now. Would like it to be automatic, "as long as the numbers match the ledger".
+
+REPORTING
+Monthly total of private income by service, and a list of unpaid items. She wants this in a spreadsheet.
+
+LOYALTY
+She also mentioned, as an idea from another clinic, a "tenth physio session free" scheme. She said she knows it's not for now.
+
+CASH
+Cash will carry on at the desk. The system should let the receptionist mark an appointment as paid by cash.
+
+Open: VAT treatment, refunds, who changes the prices, and who is allowed to see the money figures.

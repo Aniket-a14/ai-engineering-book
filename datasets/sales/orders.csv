@@ -1,0 +1,2002 @@
+order_id,order_date,region,product,quantity,unit_price,discount,customer_segment,returned
+ORD-10001,2025-02-13,London,Corrugated Box L,20,1.75,0.00,Small Business,no
+ORD-10002,2025-03-14,Scotland,Corrugated Box S,150,0.85,0.15,Online Retailer,no
+ORD-10003,2025-11-03,Midlands,Corrugated Box S,2,0.89,0.00,Small Business,no
+ORD-10004,2025-01-30,Midlands,Corrugated Box L,1000,1.75,0.15,Enterprise,no
+ORD-10005,2025-08-26,midlands,Pallet Wrap,50,12.39,0.10,Enterprise,no
+ORD-10006,2025-04-26,Midlands,Pallet Wrap,20,11.80,0.10,Enterprise,no
+ORD-10007,2025-01-15,South West,Corrugated Box M,50,1.20,0.10,Enterprise,no
+ORD-10008,2025-03-11,London,Pallet Wrap,2,11.80,0.00,Small Business,no
+ORD-10009,2025-10-18,South East,Corrugated Box S,2,0.89,0.00,Small Business,no
+ORD-10010,2025-09-03,London,Corrugated Box M,25,1.26,0.05,Public Sector,no
+ORD-10011,2025-12-07,London,Corrugated Box S,50,0.89,0.00,Public Sector,no
+ORD-10012,2025-04-17,Midlands,Bubble Wrap Roll,30,14.50,0.15,Online Retailer,no
+ORD-10013,2025-05-02,South East,Corrugated Box M,1,1.20,0.00,Small Business,no
+ORD-10014,2025-07-23,South East,Corrugated Box S,150,0.89,0.05,Online Retailer,no
+ORD-10015,2025-09-14,South West,Packing Tape,150,2.52,0.00,Online Retailer,no
+ORD-10016,2025-04-06,Midlands,Pallet Wrap,2,11.80,0.10,Small Business,no
+ORD-10017,2025-09-06,North West,Corrugated Box M,1000,1.26,0.05,Enterprise,no
+ORD-10018,2025-06-10,London,Pallet Wrap,10,11.80,0.00,Public Sector,no
+ORD-10019,2025-12-28,North West,Corrugated Box L,50,1.84,0.00,Small Business,no
+ORD-10020,2025-08-29,Scotland,Packing Tape,300,2.52,0.15,Online Retailer,no
+ORD-10021,2025-12-30,South West,Bubble Wrap Roll,1,15.23,0.00,Small Business,no
+ORD-10022,2025-12-05,North West,Corrugated Box M,50,1.26,0.05,Online Retailer,yes
+ORD-10023,2025-12-17,South West,Packing Tape,20,2.52,0.20,Small Business,no
+ORD-10024,2025-11-20,North West,Corrugated Box S,25,0.89,0.05,Small Business,no
+ORD-10025,2025-11-14,North West,Corrugated Box S,5,0.89,0.00,Small Business,no
+ORD-10026,2025-04-09,Midlands ,Packing Tape,25,2.40,0.05,Small Business,no
+ORD-10027,2025-10-18,South East,Corrugated Box L,50,1.84,0.00,Online Retailer,no
+ORD-10028,2025-07-10,London,Bubble Wrap Roll,10,15.23,0.15,Online Retailer,no
+ORD-10029,2025-11-02,North West,Corrugated Box S,50,0.89,0.00,Online Retailer,no
+ORD-10030,2025-06-14,South West,Label Roll,1,6.25,0.05,Small Business,no
+ORD-10031,2025-06-22,North West,Corrugated Box L,50,1.75,0.10,Small Business,no
+ORD-10032,2025-12-19,South West,Corrugated Box L,50,1.84,0.05,Online Retailer,no
+ORD-10033,2025-11-09,London,Void Fill Paper,2,10.40,0.10,Small Business,no
+ORD-10034,2025-12-11,Midlands,Bubble Wrap Roll,5,15.23,0.05,Public Sector,no
+ORD-10035,2025-03-04,Wales,Pallet Wrap,2,11.80,0.00,Small Business,no
+ORD-10036,2025-06-08,Scotland,Corrugated Box M,250,1.20,0.20,Enterprise,no
+ORD-10037,2025-09-19,South East,Corrugated Box S,1,0.89,0.00,Small Business,no
+ORD-10038,2025-04-17,South West,Corrugated Box L,250,1.75,0.00,Enterprise,no
+ORD-10039,2025-06-19,London,Bubble Wrap Roll,100,14.50,0.05,Enterprise,no
+ORD-10040,2025-05-25,North East,Label Roll,1,6.25,0.20,Small Business,no
+ORD-10041,2025-02-10,South West,Label Roll,1,6.25,0.05,Small Business,no
+ORD-10042,2025-05-07,North West,Corrugated Box M,200,1.20,0.10,Enterprise,no
+ORD-10043,2025-10-17,North East,Corrugated Box S,20,0.89,0.05,Small Business,no
+ORD-10044,2025-06-20,North East,Corrugated Box M,25,1.20,0.00,Public Sector,no
+ORD-10045,22/09/2025,Scotland,Corrugated Box S,100,0.89,0.10,Enterprise,no
+ORD-10046,2025-05-31,Wales,Void Fill Paper,10,9.90,0.05,Public Sector,no
+ORD-10047,2025-05-31,South East,Corrugated Box M,300,1.20,0.05,Online Retailer,no
+ORD-10048,2025-05-23,Scotland,Corrugated Box S,2,0.85,0.15,Small Business,no
+ORD-10049,2025-09-08,Scotland,Packing Tape,50,2.52,0.05,Public Sector,no
+ORD-10050,2025-09-01,South West,Pallet Wrap,10,12.39,0.05,Online Retailer,no
+ORD-10051,2025-09-11,London,Corrugated Box M,1,1.26,0.15,Small Business,no
+ORD-10052,2025-08-31,North East,Packing Tape,25,2.52,0.00,Small Business,no
+ORD-10053,2025-11-08,Midlands,Corrugated Box M,1000,1.26,0.10,Enterprise,no
+ORD-10054,2025-11-14,South East,Corrugated Box M,5,1.26,0.05,Small Business,no
+ORD-10055,2025-06-24,North West,Corrugated Box S,300,0.85,0.10,Online Retailer,no
+ORD-10056,2025-04-26,Wales,Corrugated Box S,20,0.85,0.10,Small Business,no
+ORD-10057,2025-09-11,North West,Corrugated Box L,100,1.84,0.00,Public Sector,no
+ORD-10058,2025-08-10,North East,Bubble Wrap Roll,10,15.23,0.05,Online Retailer,no
+ORD-10059,2025-07-23,South West,Corrugated Box S,25,0.89,0.10,Small Business,no
+ORD-10060,2025-04-29,South West,Corrugated Box M,50,1.20,0.00,Small Business,no
+ORD-10061,2025-12-23,South West,Corrugated Box S,300,0.89,0.00,Online Retailer,no
+ORD-10062,2025-03-19,Midlands,Corrugated Box M,25,1.20,0.00,Public Sector,no
+ORD-10063,2025-11-14,South West,Corrugated Box M,25,1.26,0.10,Small Business,no
+ORD-10064,2025-10-26,North East,Corrugated Box L,500,1.84,0.05,Enterprise,no
+ORD-10065,2025-04-07,North West,Packing Tape,10,2.40,0.05,Small Business,no
+ORD-10066,2025-05-22,South West,Corrugated Box M,150,1.20,0.05,Online Retailer,no
+ORD-10067,2025-05-12,London,Corrugated Box S,100,0.85,0.10,Enterprise,no
+ORD-10068,2025-08-28,Scotland,Packing Tape,25,2.52,0.05,Public Sector,no
+ORD-10069,2025-04-25,London,Packing Tape,1,2.40,0.00,Small Business,no
+ORD-10070,2025-02-17,North West,Bubble Wrap Roll,1,14.50,,Small Business,no
+ORD-10071,2025-11-06,Scotland,Corrugated Box L,2,1.84,0.05,Small Business,no
+ORD-10072,2025-09-21,North East,Corrugated Box S,200,0.89,0.10,Enterprise,no
+ORD-10073,2025-02-15,South East,Packing Tape,20,2.40,0.10,Online Retailer,no
+ORD-10074,2025-11-07,North West,Pallet Wrap,1,12.39,0.10,Public Sector,no
+ORD-10075,2025-01-16,Midlands,Corrugated Box S,25,0.85,0.00,Small Business,no
+ORD-10076,2025-02-04,North East,Corrugated Box M,50,1.20,0.00,Online Retailer,no
+ORD-10077,2025-12-27,Midlands,Label Roll,1,6.56,0.15,Small Business,no
+ORD-10078,2025-10-21,Midlands,Packing Tape,50,2.52,0.00,Small Business,no
+ORD-10079,2025-06-19,South East,Packing Tape,10,2.40,0.10,Public Sector,no
+ORD-10080,2025-01-23,North West,Bubble Wrap Roll,10,14.50,0.10,Enterprise,no
+ORD-10081,2025-10-24,Wales,Void Fill Paper,30,10.40,0.00,Online Retailer,yes
+ORD-10082,2025-12-12,North West,Corrugated Box M,20,1.26,0.00,Small Business,no
+ORD-10083,2025-10-14,South East,Void Fill Paper,1,10.40,0.20,Public Sector,no
+ORD-10084,2025-09-07,London,Corrugated Box S,50,0.89,0.15,Public Sector,no
+ORD-10085,2025-01-24,South West,Pallet Wrap,5,11.80,0.10,Enterprise,no
+ORD-10086,2025-08-06,North West,Pallet Wrap,10,12.39,0.00,Online Retailer,no
+ORD-10087,2025-02-03,South East,Corrugated Box L,100,1.75,0.10,Enterprise,no
+ORD-10088,2025-12-25,Midlands,Corrugated Box S,20,0.89,0.00,Small Business,no
+ORD-10089,2025-03-07,South West,Corrugated Box S,250,0.85,0.10,Enterprise,no
+ORD-10090,2025-04-29,Midlands,Pallet Wrap,100,11.80,0.20,Enterprise,no
+ORD-10091,2025-11-05,South West,Corrugated Box S,10,0.89,0.00,Public Sector,no
+ORD-10092,2025-01-12,London,Corrugated Box M,200,1.20,0.10,Enterprise,no
+ORD-10093,2025-08-01,Wales,Corrugated Box M,5,1.26,0.00,Small Business,no
+ORD-10094,2025-03-11,London,Corrugated Box L,20,1.75,0.05,Online Retailer,no
+ORD-10095,2025-04-20,Midlands,Bubble Wrap Roll,5,14.50,0.00,Small Business,no
+ORD-10096,2025-06-08,Midlands,Pallet Wrap,20,11.80,0.15,Enterprise,no
+ORD-10097,2025-09-01,North West,Corrugated Box L,150,1.84,0.00,Online Retailer,no
+ORD-10098,2025-05-27,South West,Corrugated Box S,25,0.85,0.10,Public Sector,no
+ORD-10099,2025-12-18,North West,Pallet Wrap,5,12.39,0.00,Enterprise,no
+ORD-10100,2025-04-22,South East,Label Roll,2,6.25,0.05,Online Retailer,yes
+ORD-10101,2025-12-22,South West,Corrugated Box M,300,1.26,0.00,Online Retailer,yes
+ORD-10102,2025-03-28,South East,Packing Tape,1,2.40,0.00,Small Business,no
+ORD-10103,2025-02-05,Midlands,Void Fill Paper,2,9.90,0.10,,no
+ORD-10104,2025-01-23,South West,Void Fill Paper,1,9.90,0.05,Small Business,no
+ORD-10105,2025-11-09,Midlands,Packing Tape,50,2.52,0.05,Small Business,no
+ORD-10106,2025-03-17,Midlands,Corrugated Box L,2,1.75,0.10,,no
+ORD-10107,2025-09-23,North East,Corrugated Box S,10,0.89,0.10,Public Sector,no
+ORD-10108,2025-10-30,Scotland,Void Fill Paper,1,10.40,0.15,Small Business,no
+ORD-10109,2025-07-26,North East,Bubble Wrap Roll,15,15.23,0.10,Online Retailer,no
+ORD-10110,2025-11-05,Wales,Corrugated Box S,150,0.89,0.05,Online Retailer,no
+ORD-10111,2025-12-13,North West,Bubble Wrap Roll,2,15.23,0.00,Small Business,no
+ORD-10112,2025-09-13,Midlands,Corrugated Box M,1,1.26,0.10,Small Business,no
+ORD-10113,2025-12-31,Midlands,Corrugated Box M,25,1.26,0.05,Small Business,no
+ORD-10114,2025-10-04,London,Corrugated Box S,2,0.89,0.10,Small Business,no
+ORD-10115,2025-11-17,London,Packing Tape,100,2.52,0.05,Online Retailer,no
+ORD-10116,2025-08-11,South West,Packing Tape,10,2.52,0.00,Small Business,no
+ORD-10117,2025-10-25,North West,Corrugated Box S,300,0.89,0.00,Online Retailer,no
+ORD-10118,2025-09-22,South East,Corrugated Box S,5,0.89,0.05,Small Business,no
+ORD-10119,2025-04-18,North East,Packing Tape,5,2.40,0.00,Small Business,no
+ORD-10120,2025-11-30,South East,Pallet Wrap,1,12.39,0.10,Small Business,no
+ORD-10121,2025-05-08,Wales,Corrugated Box M,10,1.20,0.00,Small Business,no
+ORD-10122,2025-03-19,Scotland,Corrugated Box S,300,0.85,0.05,Online Retailer,no
+ORD-10123,2025-10-17,South East,Label Roll,1,6.56,0.10,Small Business,no
+ORD-10124,2025-12-21,North West,Packing Tape,20,2.52,0.00,Small Business,no
+ORD-10125,2025-06-29,Midlands,Corrugated Box M,20,1.20,0.00,Small Business,no
+ORD-10126,2025-04-06,South East,Corrugated Box S,5,0.85,0.10,Small Business,no
+ORD-10127,2025-11-03,Midlands,Pallet Wrap,5,12.39,0.10,Small Business,no
+ORD-10128,2025-06-26,South East,Corrugated Box M,10,1.20,0.00,Public Sector,no
+ORD-10129,2025-04-03,North West,Void Fill Paper,1,9.90,0.05,Small Business,no
+ORD-10130,2025-02-27,Midlands,Corrugated Box S,10,0.85,0.00,Small Business,no
+ORD-10131,2025-01-25,North West,Corrugated Box S,10,0.85,0.20,Small Business,no
+ORD-10132,2025-11-07,London,Corrugated Box M,10,1.26,0.10,Small Business,no
+ORD-10133,2025-09-11,Midlands,Packing Tape,100,2.52,0.00,Online Retailer,no
+ORD-10134,2025-03-18,London,Corrugated Box M,50,1.20,0.00,Online Retailer,no
+ORD-10135,2025-10-15,South West,Corrugated Box L,20,1.84,0.00,Small Business,no
+ORD-10136,2025-09-01,Midlands,Corrugated Box L,5,1.84,0.10,Small Business,no
+ORD-10137,2025-07-18,London,Packing Tape,20,2.52,0.00,Small Business,no
+ORD-10138,2025-01-13,London,Pallet Wrap,2,11.80,0.20,Small Business,no
+ORD-10139,2025-12-28,Midlands,Corrugated Box S,150,0.89,0.00,Online Retailer,no
+ORD-10140,2025-11-28,Scotland,Corrugated Box M,300,1.26,0.00,Online Retailer,no
+ORD-10141,2025-12-27,London,Void Fill Paper,2,10.40,0.05,Small Business,no
+ORD-10142,2025-12-26,Wales,Packing Tape,10,2.52,0.00,Public Sector,no
+ORD-10143,2025-04-08,London,Pallet Wrap,10,11.80,0.00,Online Retailer,no
+ORD-10144,2025-07-10,London,Corrugated Box M,50,1.26,0.00,Small Business,no
+ORD-10145,2025-05-04,Midlands,Corrugated Box M,50,1.20,0.00,Online Retailer,no
+ORD-10146,2025-09-05,Wales,Corrugated Box L,5,1.84,0.05,Small Business,no
+ORD-10147,2025-01-10,South East,Void Fill Paper,30,9.90,0.05,Online Retailer,no
+ORD-10148,2025-06-02,London,Corrugated Box M,50,1.20,0.00,Online Retailer,no
+ORD-10149,2025-03-09,South East,Corrugated Box M,100,1.20,0.05,Public Sector,no
+ORD-10150,2025-03-27,Midlands,Label Roll,1,6.25,0.00,Small Business,no
+ORD-10151,2025-06-01,Midlands,Label Roll,10,6.25,0.00,Online Retailer,no
+ORD-10152,2025-11-05,North West,Corrugated Box S,50,0.89,0.15,Public Sector,no
+ORD-10153,2025-12-28,North West,Bubble Wrap Roll,5,15.23,0.15,Online Retailer,no
+ORD-10154,2025-10-31,London,Corrugated Box S,50,0.89,0.00,Small Business,no
+ORD-10155,2025-01-02,North East,Corrugated Box S,150,0.85,0.15,Online Retailer,no
+ORD-10156,2025-05-24,London,Corrugated Box S,10,0.85,0.00,Small Business,no
+ORD-10157,2025-04-23,Midlands,Corrugated Box M,10,1.20,0.00,Public Sector,no
+ORD-10158,2025-01-30,South East,Corrugated Box M,1000,1.20,0.10,Enterprise,no
+ORD-10159,2025-03-12,London,Void Fill Paper,1,9.90,0.00,Small Business,no
+ORD-10160,2025-09-23,London,Corrugated Box S,20,0.89,0.10,Small Business,no
+ORD-10161,2025-03-17,Scotland,Void Fill Paper,25,9.90,0.00,Enterprise,no
+ORD-10162,2025-08-10,Midlands,Bubble Wrap Roll,1,15.23,0.00,Small Business,no
+ORD-10163,2025-08-30,Scotland,Packing Tape,1000,2.52,0.00,Enterprise,no
+ORD-10164,2025-05-13,Scotland,Packing Tape,100,2.40,0.15,Online Retailer,yes
+ORD-10165,2025-09-02,South East,Bubble Wrap Roll,1,15.23,0.00,Public Sector,no
+ORD-10166,2025-11-07,Midlands,Bubble Wrap Roll,1,15.23,0.05,Public Sector,no
+ORD-10167,2025-03-07,South West,Corrugated Box L,300,1.75,0.05,Online Retailer,no
+ORD-10168,2025-05-18,N. West,Corrugated Box S,100,0.85,0.15,Public Sector,no
+ORD-10169,2025-10-20,London,Label Roll,50,6.56,0.15,Enterprise,no
+ORD-10170,2025-05-03,South East,Bubble Wrap Roll,25,14.50,0.20,Enterprise,no
+ORD-10171,2025-11-29,Midlands,Corrugated Box S,50,0.89,0.00,Public Sector,no
+ORD-10172,2025-08-09,South West,Bubble Wrap Roll,25,15.23,0.10,Enterprise,no
+ORD-10173,2025-09-05,London,Corrugated Box L,300,1.84,0.00,Online Retailer,no
+ORD-10174,2025-06-20,south east,Corrugated Box M,150,1.20,0.10,Online Retailer,no
+ORD-10175,2025-01-16,North West,Void Fill Paper,2,9.90,0.10,Small Business,no
+ORD-10176,2025-10-02,Scotland,Label Roll,2,6.56,0.15,Small Business,no
+ORD-10177,2025-08-19,Wales,Corrugated Box M,1,1.26,0.00,Small Business,no
+ORD-10178,2025-05-13,North West,Corrugated Box L,300,1.75,0.05,Online Retailer,no
+ORD-10179,2025-05-17,South East,Corrugated Box S,2,0.85,0.00,Small Business,no
+ORD-10180,2025-12-16,London,Corrugated Box S,10,0.89,0.05,Small Business,no
+ORD-10181,2025-12-14,South West,Corrugated Box M,25,1.26,0.05,Public Sector,no
+ORD-10182,2025-09-01,North West,Corrugated Box M,1000,1.26,0.00,Enterprise,no
+ORD-10183,2025-11-01,North West,Pallet Wrap,5,12.39,0.05,Small Business,no
+ORD-10184,2025-12-31,North West,Bubble Wrap Roll,5,15.23,0.20,Online Retailer,no
+ORD-10185,2025-01-07,Midlands,Packing Tape,20,2.40,0.10,Small Business,no
+ORD-10186,2025-08-24,Midlands,Corrugated Box S,50,0.89,0.00,Small Business,no
+ORD-10187,2025-08-26,London,Corrugated Box S,50,0.89,0.10,Public Sector,no
+ORD-10188,2025-11-10,North West,Corrugated Box S,1000,0.89,0.00,Enterprise,no
+ORD-10189,2025-12-02,South West,Packing Tape,10,2.52,0.10,Small Business,no
+ORD-10190,2025-05-25,South East,Packing Tape,10,2.40,0.00,Small Business,no
+ORD-10191,2025-09-03,South East,Corrugated Box M,25,1.26,0.00,Public Sector,no
+ORD-10192,2025-06-28,London,Pallet Wrap,50,11.80,0.10,Enterprise,no
+ORD-10193,2025-10-13,London,Corrugated Box S,20,0.89,0.15,Small Business,no
+ORD-10194,2025-05-21,North East,Corrugated Box L,50,1.75,0.10,,no
+ORD-10195,2025-02-15,Scotland,Corrugated Box S,25,0.85,0.00,Small Business,no
+ORD-10196,2025-01-09,North East,Corrugated Box M,50,1.20,0.10,Small Business,no
+ORD-10197,2025-07-01,North West,Void Fill Paper,1,10.40,0.00,Public Sector,no
+ORD-10198,2025-10-30,London,Corrugated Box L,250,1.84,0.20,Enterprise,no
+ORD-10199,2025-12-31,South East,Label Roll,1,6.56,0.20,Small Business,no
+ORD-10200,2025-02-14,South East,Corrugated Box S,25,0.85,0.00,Small Business,no
+ORD-10201,2025-12-31,London,Label Roll,1,6.56,0.05,Small Business,no
+ORD-10202,2025-10-31,South West,Pallet Wrap,5,12.39,0.15,Online Retailer,no
+ORD-10203,2025-02-18,South West,Corrugated Box S,25,0.85,0.05,Small Business,no
+ORD-10204,2025-08-30,Wales,Packing Tape,5,2.52,0.05,Small Business,no
+ORD-10205,2025-10-04,North West,Label Roll,5,6.56,0.10,,no
+ORD-10206,2025-01-24,Wales,Corrugated Box S,2,0.85,0.05,Small Business,no
+ORD-10207,2025-11-03,North West,Label Roll,10,6.56,0.10,Public Sector,no
+ORD-10208,2025-05-24,South East,Packing Tape,100,2.40,0.00,Enterprise,no
+ORD-10209,2025-08-21,Midlands,Corrugated Box S,1,0.89,0.20,Small Business,no
+ORD-10210,2025-09-15,Midlands,Corrugated Box S,250,0.89,0.10,Enterprise,no
+ORD-10211,2025-04-05,Midlands,Corrugated Box M,1,1.20,0.05,Small Business,no
+ORD-10212,2025-05-26,South East,Pallet Wrap,10,11.80,0.15,Enterprise,no
+ORD-10213,2025-01-01,Wales,Corrugated Box L,25,1.75,0.05,Public Sector,no
+ORD-10214,2025-05-25,Scotland,Corrugated Box S,20,0.85,0.05,Small Business,no
+ORD-10215,2025-01-10,London,Corrugated Box M,20,1.20,0.10,Small Business,no
+ORD-10216,2025-04-19,North West,Corrugated Box L,2,1.75,0.20,Small Business,no
+ORD-10217,2025-07-16,South East,Label Roll,30,6.56,0.10,Online Retailer,no
+ORD-10218,2025-12-01,South East,Corrugated Box L,250,1.84,0.10,Enterprise,no
+ORD-10219,2025-04-20,South East,Void Fill Paper,10,9.90,0.00,Enterprise,no
+ORD-10220,2025-12-06,Scotland,Bubble Wrap Roll,2,15.23,0.00,Public Sector,no
+ORD-10221,2025-11-26,North East,Corrugated Box M,1,1.26,0.00,Small Business,no
+ORD-10222,2025-02-10,Wales,Corrugated Box L,100,1.75,0.00,Enterprise,no
+ORD-10223,2025-05-03,South West,Corrugated Box L,1,1.75,0.00,Small Business,no
+ORD-10224,2025-01-02,London,Label Roll,5,6.25,0.00,Enterprise,no
+ORD-10225,2025-09-07,South West,Corrugated Box L,500,1.84,0.20,Enterprise,no
+ORD-10226,2025-11-08,North West,Pallet Wrap,5,12.39,0.10,Small Business,no
+ORD-10227,2025-06-19,London,Label Roll,2,6.25,0.00,Online Retailer,no
+ORD-10228,2025-05-31,Midlands,Corrugated Box S,2,0.85,,Small Business,no
+ORD-10229,2025-10-14,Midlands,Pallet Wrap,5,12.39,0.00,Small Business,no
+ORD-10230,2025-12-04,Midlands,Corrugated Box M,300,1.26,0.00,Online Retailer,no
+ORD-10231,2025-04-26,South West,Corrugated Box S,50,0.85,0.00,Online Retailer,no
+ORD-10232,2025-11-02,Wales,Void Fill Paper,5,10.40,0.05,Small Business,no
+ORD-10233,2025-07-25,London,Corrugated Box L,20,1.84,0.00,Small Business,yes
+ORD-10234,2025-10-24,North West,Packing Tape,20,2.52,0.05,Small Business,no
+ORD-10235,2025-05-08,Wales,Packing Tape,1,2.40,0.05,Small Business,no
+ORD-10236,2025-08-10,South West,Label Roll,1,6.56,0.10,Public Sector,no
+ORD-10237,2025-11-30,London,Corrugated Box S,2,0.89,0.15,Small Business,no
+ORD-10238,2025-01-20,Midlands,Label Roll,10,6.25,0.00,Public Sector,no
+ORD-10239,2025-01-28,London,Corrugated Box M,50,1.20,0.10,Online Retailer,no
+ORD-10240,2025-11-27,South East,Pallet Wrap,20,12.39,0.10,Enterprise,no
+ORD-10241,2025-09-28,Midlands,Corrugated Box M,20,1.26,0.00,Online Retailer,no
+ORD-10242,2025-11-11,London,Corrugated Box S,25,0.89,0.10,Small Business,no
+ORD-10243,2025-11-24,South West,Corrugated Box M,300,1.26,0.00,Online Retailer,no
+ORD-10244,2025-01-01,South West,Corrugated Box S,5,0.85,,Small Business,no
+ORD-10245,2025-09-24,North East,Bubble Wrap Roll,2,15.23,0.00,Small Business,no
+ORD-10246,2025-07-05,North West,Label Roll,1,6.56,0.00,Small Business,no
+ORD-10247,2025-12-18,North East,Corrugated Box S,5,0.89,0.10,Small Business,no
+ORD-10248,2025-11-14,London,Corrugated Box S,50,0.89,0.00,Small Business,no
+ORD-10249,2025-03-22,Scotland,Packing Tape,1,2.40,0.00,Small Business,no
+ORD-10250,2025-03-15,South East,Corrugated Box L,100,1.75,0.10,Online Retailer,no
+ORD-10251,2025-05-03,North West,Packing Tape,50,2.40,0.00,Small Business,no
+ORD-10252,2025-01-29,South West,Bubble Wrap Roll,1,14.50,0.00,Small Business,yes
+ORD-10253,2025-07-21,London,Packing Tape,10,2.52,0.00,Small Business,no
+ORD-10254,2025-01-27,London,Bubble Wrap Roll,5,14.50,0.05,Small Business,no
+ORD-10255,2025-05-01,London,Void Fill Paper,10,9.90,0.00,Public Sector,no
+ORD-10256,2025-10-26,London,Packing Tape,25,2.52,0.10,Small Business,no
+ORD-10257,2025-12-03,North West,Bubble Wrap Roll,25,15.23,0.10,Enterprise,no
+ORD-10258,2025-05-08,London,Corrugated Box M,2,1.20,0.05,Small Business,no
+ORD-10259,2025-01-28,North West,Corrugated Box S,50,0.85,0.00,Small Business,no
+ORD-10260,2025-03-27,South East,Corrugated Box M,300,1.20,0.10,Online Retailer,yes
+ORD-10261,2025-09-28,Scotland,Corrugated Box M,10,1.26,0.05,Public Sector,no
+ORD-10262,2025-10-29,South East,Void Fill Paper,2,10.40,0.20,Public Sector,no
+ORD-10263,2025-09-10,North West,Corrugated Box S,5,0.89,0.00,Small Business,no
+ORD-10264,2025-08-09,London,Pallet Wrap,5,12.39,0.00,Public Sector,no
+ORD-10265,2025-08-03,Midlands,Packing Tape,50,2.52,0.00,Public Sector,no
+ORD-10266,2025-09-04,London,Void Fill Paper,20,10.40,0.00,Enterprise,no
+ORD-10267,2025-04-28,South East,Label Roll,5,6.25,0.10,Small Business,no
+ORD-10268,2025-04-18,South East,Corrugated Box L,2,1.75,0.05,Small Business,no
+ORD-10269,2025-10-27,North East,Corrugated Box S,1,0.89,0.00,Small Business,no
+ORD-10270,2025-10-20,North West,Label Roll,2,6.56,0.05,Small Business,no
+ORD-10271,2025-04-15,South East,Corrugated Box S,10,0.85,0.00,Public Sector,no
+ORD-10272,2025-01-31,London,Corrugated Box S,1,0.85,0.15,Small Business,no
+ORD-10273,2025-08-20,South West,Pallet Wrap,2,12.39,0.20,Small Business,no
+ORD-10274,2025-03-12,South East,Packing Tape,200,2.40,0.10,Enterprise,no
+ORD-10275,2025-12-06,North East,Corrugated Box L,25,1.84,0.00,Public Sector,no
+ORD-10276,2025-10-18,South West,Corrugated Box L,100,1.84,0.10,Enterprise,no
+ORD-10277,2025-12-25,South West,Label Roll,2,6.56,0.15,Public Sector,no
+ORD-10278,2025-01-20,South East,Corrugated Box S,100,0.85,0.00,Online Retailer,no
+ORD-10279,2025-09-19,London,Corrugated Box S,1000,0.89,0.10,Enterprise,no
+ORD-10280,2025-09-26,South East,Corrugated Box M,300,1.26,0.00,Online Retailer,no
+ORD-10281,2025-11-19,Midlands,Label Roll,1,6.56,0.05,Small Business,no
+ORD-10282,2025-06-24,South East,Corrugated Box S,25,0.85,0.10,Public Sector,yes
+ORD-10283,2025-10-27,North West,Packing Tape,20,2.52,0.00,Online Retailer,no
+ORD-10284,2025-05-22,North West,Corrugated Box L,2,1.75,0.05,Small Business,no
+ORD-10285,2025-08-09,Scotland,Bubble Wrap Roll,50,15.23,0.05,Enterprise,no
+ORD-10286,2025-06-24,South West,Packing Tape,10,2.40,0.00,Small Business,no
+ORD-10287,2025-09-26,London,Packing Tape,1000,2.52,0.00,Enterprise,no
+ORD-10288,2025-11-05,South East,Pallet Wrap,1,12.39,0.10,Small Business,no
+ORD-10289,2025-08-09,Wales,Corrugated Box M,25,1.26,0.00,Small Business,no
+ORD-10290,2025-09-26,London,Corrugated Box L,1,1.84,0.00,Small Business,no
+ORD-10291,2025-10-28,South East,Corrugated Box S,500,0.89,0.00,Enterprise,no
+ORD-10292,2025-07-16,London,Corrugated Box S,250,0.89,0.15,Enterprise,no
+ORD-10293,2025-11-03,South East,Corrugated Box S,250,0.89,0.10,Enterprise,no
+ORD-10294,2025-12-09,South East,Pallet Wrap,1,12.39,0.05,Small Business,no
+ORD-10295,2025-09-19,London,Corrugated Box L,5,1.84,0.05,Small Business,no
+ORD-10296,2025-08-14,South West,Label Roll,2,6.56,0.05,Public Sector,no
+ORD-10297,2025-10-14,London,Pallet Wrap,1,12.39,0.00,Small Business,no
+ORD-10298,2025-11-12,London,Void Fill Paper,1,10.40,0.00,Small Business,no
+ORD-10299,2025-10-03,South East,Corrugated Box M,250,1.26,0.10,Enterprise,no
+ORD-10300,2025-11-21,London,Corrugated Box L,20,1.84,0.00,Small Business,yes
+ORD-10301,2025-10-02,Midlands,Packing Tape,100,2.52,0.10,Enterprise,no
+ORD-10302,2025-12-12,London,Corrugated Box L,500,1.84,0.10,Enterprise,no
+ORD-10303,2025-04-07,South West,Corrugated Box M,2,1.20,0.20,Small Business,no
+ORD-10304,2025-05-19,London,Corrugated Box L,500,1.75,0.05,Enterprise,no
+ORD-10305,2025-12-04,North West,Corrugated Box S,20,0.89,0.10,Small Business,no
+ORD-10306,2025-03-28,Wales,Packing Tape,20,2.40,0.05,Small Business,no
+ORD-10307,2025-09-28,south west,Corrugated Box M,2,1.26,0.00,Small Business,no
+ORD-10308,2025-01-10,South West,Packing Tape,100,2.40,0.00,Online Retailer,no
+ORD-10309,2025-11-30,South East,Pallet Wrap,1,12.39,0.00,Small Business,no
+ORD-10310,2025-10-05,Midlands,Packing Tape,50,2.52,0.15,Online Retailer,no
+ORD-10311,2025-12-26,London,Label Roll,10,6.56,0.05,Enterprise,no
+ORD-10312,2025-12-14,Wales,Corrugated Box L,50,1.84,0.15,Small Business,no
+ORD-10313,2025-11-30,Midlands,Corrugated Box S,50,0.89,0.00,Small Business,no
+ORD-10314,2025-06-28,South East,Label Roll,10,6.25,0.00,Public Sector,no
+ORD-10315,2025-12-30,South East,Void Fill Paper,5,10.40,0.00,Online Retailer,no
+ORD-10316,2025-10-25,London,Bubble Wrap Roll,5,15.23,0.05,Online Retailer,no
+ORD-10317,2025-09-04,LONDON,Corrugated Box S,50,0.89,0.05,Enterprise,no
+ORD-10318,2025-03-01,north east,Pallet Wrap,1,11.80,0.00,Small Business,no
+ORD-10319,2025-01-13,North West,Corrugated Box S,20,0.85,0.05,Online Retailer,yes
+ORD-10320,2025-10-14,North West,Bubble Wrap Roll,5,15.23,0.05,Public Sector,no
+ORD-10321,2025-08-24,North East,Corrugated Box S,1,0.89,0.05,Small Business,no
+ORD-10322,2025-10-10,South West,Corrugated Box L,2,1.84,,Small Business,no
+ORD-10323,2025-07-26,Midlands,Corrugated Box S,10,0.89,0.05,Small Business,yes
+ORD-10324,2025-10-19,Scotland,Bubble Wrap Roll,1,15.23,0.00,Small Business,no
+ORD-10325,2025-01-31,South West,Bubble Wrap Roll,2,14.50,0.05,Small Business,no
+ORD-10326,2025-07-03,S. East,Corrugated Box S,20,0.89,0.00,Small Business,no
+ORD-10327,2025-02-19,South West,Corrugated Box S,500,0.85,0.10,Enterprise,no
+ORD-10328,2025-12-30,North West,Label Roll,25,6.56,0.15,Enterprise,no
+ORD-10329,2025-06-16,Wales,Corrugated Box M,25,1.20,0.00,Small Business,no
+ORD-10330,2025-06-29,Midlands,Bubble Wrap Roll,15,14.50,0.00,Online Retailer,no
+ORD-10331,2025-01-31,South East,Corrugated Box M,2,1.20,0.00,Small Business,yes
+ORD-10332,2025-08-14,South East,Label Roll,1,6.56,0.10,Small Business,no
+ORD-10333,2025-10-16,North West,Pallet Wrap,10,12.39,0.10,Public Sector,no
+ORD-10334,2025-08-11,Midlands,Bubble Wrap Roll,2,15.23,0.10,Small Business,no
+ORD-10335,2025-04-10,London,Label Roll,5,6.25,0.10,Public Sector,no
+ORD-10336,2025-10-09,South East,Pallet Wrap,2,12.39,0.10,Online Retailer,no
+ORD-10337,2025-04-23,Midlands,Corrugated Box L,300,1.75,0.00,Online Retailer,no
+ORD-10338,2025-11-04,South East,Corrugated Box L,50,1.84,0.00,Small Business,no
+ORD-10339,2025-06-04,North East,Pallet Wrap,5,11.80,0.05,Small Business,no
+ORD-10340,2025-01-13,North West,Pallet Wrap,10,11.80,0.10,Enterprise,no
+ORD-10341,2025-10-20,Midlands,Corrugated Box L,1,1.84,0.00,Small Business,no
+ORD-10342,2025-10-10,Scotland,Packing Tape,10,2.52,0.05,Public Sector,no
+ORD-10343,2025-09-21,North West,Corrugated Box M,5,1.26,0.00,,no
+ORD-10344,2025-11-02,South East,Corrugated Box M,300,1.26,0.00,Online Retailer,no
+ORD-10345,2025-11-14,Midlands,Corrugated Box M,100,1.26,0.10,Enterprise,no
+ORD-10346,2025-11-14,South West,Corrugated Box L,500,1.84,0.15,Enterprise,no
+ORD-10347,2025-10-08,Wales,Void Fill Paper,15,10.40,0.00,Online Retailer,no
+ORD-10348,2025-12-24,North East,Corrugated Box S,5,0.89,0.00,Small Business,no
+ORD-10349,2025-12-09,South East,Label Roll,30,6.56,0.10,Online Retailer,no
+ORD-10350,2025-04-21,South East,Pallet Wrap,20,11.80,0.00,Enterprise,no
+ORD-10351,2025-10-20,South East,Void Fill Paper,1,10.40,0.00,Small Business,no
+ORD-10352,2025-08-08,Midlands,Label Roll,5,6.56,0.05,Small Business,no
+ORD-10353,2025-10-11,Wales,Corrugated Box M,2,1.26,0.00,Small Business,no
+ORD-10354,2025-10-06,South West,Packing Tape,25,2.52,0.00,Small Business,no
+ORD-10355,2025-12-07,Midlands,Corrugated Box S,10,0.89,0.00,Public Sector,no
+ORD-10356,2025-03-31,South West,Corrugated Box M,1,1.20,0.00,Small Business,no
+ORD-10357,2025-06-19,South East,Packing Tape,50,2.40,0.20,Enterprise,no
+ORD-10358,2025-10-19,South East,Corrugated Box M,20,1.26,0.00,Online Retailer,no
+ORD-10359,2025-09-28,London,Pallet Wrap,5,12.39,0.00,Public Sector,no
+ORD-10360,2025-06-20,London,Label Roll,2,6.25,0.15,Public Sector,no
+ORD-10361,2025-06-14,South West,Corrugated Box S,10,0.85,0.00,Small Business,no
+ORD-10362,2025-01-15,Wales,Corrugated Box S,500,0.85,0.10,Enterprise,no
+ORD-10363,2025-02-09,Midlands,Corrugated Box S,20,0.85,0.10,Online Retailer,no
+ORD-10364,2025-10-17,Midlands,Corrugated Box L,1,1.84,0.10,Small Business,no
+ORD-10365,2025-08-10,North West,Pallet Wrap,2,12.39,0.15,Online Retailer,no
+ORD-10366,2025-03-29,Midlands,Bubble Wrap Roll,10,14.50,0.15,Online Retailer,no
+ORD-10367,2025-02-05,North East,Packing Tape,50,2.40,0.00,Online Retailer,no
+ORD-10368,2025-10-27,London,Bubble Wrap Roll,30,15.23,0.05,Online Retailer,yes
+ORD-10369,2025-03-17,South East,Corrugated Box L,10,1.75,0.00,Small Business,no
+ORD-10370,2025-09-13,South East,Corrugated Box S,250,0.89,0.05,Enterprise,no
+ORD-10371,2025-09-02,London,Corrugated Box S,10,0.89,0.00,Small Business,no
+ORD-10372,2025-07-19,North West,Corrugated Box S,25,0.89,0.10,Small Business,no
+ORD-10373,2025-10-09,South West,Corrugated Box M,250,1.26,0.05,Enterprise,no
+ORD-10374,2025-05-28,Midlands,Void Fill Paper,1,9.90,,Public Sector,no
+ORD-10375,2025-12-22,London,Corrugated Box M,50,1.26,0.10,Small Business,no
+ORD-10376,2025-05-12,Midlands,Corrugated Box L,50,1.75,0.10,Enterprise,no
+ORD-10377,2025-11-02,North West,Bubble Wrap Roll,5,15.23,0.00,Online Retailer,no
+ORD-10378,2025-10-08,Midlands,Packing Tape,1,2.52,0.00,Small Business,no
+ORD-10379,2025-06-25,Midlands,Bubble Wrap Roll,10,14.50,0.00,Enterprise,no
+ORD-10380,2025-01-20,Wales,Corrugated Box S,150,0.85,0.00,Online Retailer,no
+ORD-10381,2025-12-02,North West,Packing Tape,20,2.52,0.05,Online Retailer,no
+ORD-10382,2025-04-04,North East,Void Fill Paper,30,9.90,0.00,Online Retailer,yes
+ORD-10383,2025-11-25,South West,Corrugated Box L,300,1.84,0.00,,no
+ORD-10384,2025-04-09,Midlands,Corrugated Box S,300,0.85,0.00,Online Retailer,no
+ORD-10385,2025-02-19,South East,Void Fill Paper,1,9.90,0.00,Small Business,no
+ORD-10386,2025-04-17,North East,Corrugated Box S,1,0.85,0.00,Small Business,no
+ORD-10387,2025-03-31,South West,Corrugated Box M,1000,1.20,0.10,Enterprise,no
+ORD-10388,2025-10-20,London,Corrugated Box S,50,0.89,0.00,Enterprise,no
+ORD-10389,2025-07-05,South East,Corrugated Box M,1,1.26,0.10,Small Business,no
+ORD-10390,2025-07-25,Midlands,Corrugated Box M,1,1.26,0.20,Small Business,no
+ORD-10391,2025-12-21,South West,Corrugated Box L,100,1.84,0.00,Online Retailer,no
+ORD-10392,2025-05-30,Midlands,Corrugated Box M,25,1.20,0.00,Small Business,no
+ORD-10393,2025-12-11,Scotland,Corrugated Box S,2,0.89,0.00,Small Business,no
+ORD-10394,2025-07-15,London,Bubble Wrap Roll,5,15.23,0.05,Public Sector,no
+ORD-10395,2025-11-28,Midlands,Corrugated Box S,20,0.89,0.00,Online Retailer,no
+ORD-10396,2025-12-16,London,Packing Tape,1,2.52,0.15,Small Business,no
+ORD-10397,2025-05-07,South East,Corrugated Box M,1000,1.20,0.00,Enterprise,no
+ORD-10398,2025-01-12,North West,Corrugated Box L,50,1.75,0.00,Enterprise,no
+ORD-10399,2025-11-20,Midlands,Corrugated Box M,50,1.26,0.15,Enterprise,no
+ORD-10400,2025-10-31,South West,Corrugated Box S,2,0.89,0.10,Small Business,no
+ORD-10401,2025-05-23,South West,Corrugated Box L,20,1.75,0.00,Small Business,no
+ORD-10402,2025-10-17,North West,Packing Tape,50,2.52,0.00,Small Business,no
+ORD-10403,2025-02-14,North West,Corrugated Box M,50,1.20,0.10,Online Retailer,yes
+ORD-10404,2025-11-22,Midlands,Corrugated Box L,20,1.84,0.00,Online Retailer,no
+ORD-10405,2025-10-22,North West,Void Fill Paper,10,10.40,0.05,Online Retailer,no
+ORD-10406,2025-11-06,South East,Packing Tape,1,2.52,0.00,Small Business,no
+ORD-10407,2025-02-28,London,Packing Tape,300,2.40,0.00,Online Retailer,no
+ORD-10408,2025-05-12,South East,Void Fill Paper,5,9.90,0.00,Public Sector,no
+ORD-10409,2025-07-19,Midlands,Corrugated Box L,300,1.84,0.00,Online Retailer,no
+ORD-10410,2025-07-09,Wales,Void Fill Paper,50,10.40,0.05,Enterprise,no
+ORD-10411,2025-11-26,Scotland,Corrugated Box S,100,0.89,0.10,Online Retailer,no
+ORD-10412,2025-06-30,South East,Bubble Wrap Roll,2,14.50,0.00,Online Retailer,no
+ORD-10413,2025-07-05,South West,Packing Tape,50,2.52,0.00,Small Business,no
+ORD-10414,2025-07-28,South West,Corrugated Box M,50,1.26,0.10,Small Business,no
+ORD-10415,2025-08-21,North East,Corrugated Box M,2,1.26,0.00,Small Business,no
+ORD-10416,2025-12-15,South West,Corrugated Box S,150,0.89,0.00,Online Retailer,no
+ORD-10417,2025-08-20,South East,Bubble Wrap Roll,50,15.23,0.00,Enterprise,no
+ORD-10418,2025-09-22,North West,Label Roll,1,6.56,0.05,Public Sector,no
+ORD-10419,2025-06-27,South East,Corrugated Box S,10,0.85,0.05,Public Sector,no
+ORD-10420,2025-08-10,North East,Corrugated Box L,200,1.84,0.00,Enterprise,no
+ORD-10421,2025-04-26,North East,Corrugated Box M,2,1.20,0.15,Small Business,no
+ORD-10422,2025-01-17,Scotland,Packing Tape,150,2.40,0.00,Online Retailer,no
+ORD-10423,2025-09-27,North East,Packing Tape,20,2.52,0.00,Small Business,no
+ORD-10424,2025-03-29,South West,Label Roll,2,6.25,0.00,Public Sector,no
+ORD-10425,2025-09-07,Scotland,Pallet Wrap,5,12.39,0.20,Public Sector,no
+ORD-10426,2025-11-08,Midlands,Corrugated Box L,50,1.84,0.15,Public Sector,no
+ORD-10427,2025-07-10,North West,Corrugated Box S,250,0.89,0.10,Enterprise,no
+ORD-10428,2025-08-14,London,Corrugated Box L,5,1.84,0.05,Small Business,no
+ORD-10429,2025-08-05,North West,Packing Tape,2,2.52,0.10,Small Business,no
+ORD-10430,2025-07-09,North West,Bubble Wrap Roll,2,15.23,0.00,Public Sector,no
+ORD-10431,2025-05-22,London,Packing Tape,50,2.40,0.15,Small Business,no
+ORD-10432,2025-07-02,North East,Corrugated Box M,5,1.26,0.15,Small Business,no
+ORD-10433,2025-09-03,Midlands,Packing Tape,50,2.52,0.00,Public Sector,no
+ORD-10434,2025-04-20,London,Packing Tape,100,2.40,0.00,Online Retailer,no
+ORD-10435,2025-07-15,North West,Void Fill Paper,10,10.40,0.10,Public Sector,no
+ORD-10436,2025-05-11,London,Corrugated Box M,1000,1.20,0.00,Enterprise,no
+ORD-10437,2025-11-12,South West,Corrugated Box S,20,0.89,0.00,Online Retailer,no
+ORD-10438,2025-04-11,South East,Bubble Wrap Roll,1,14.50,0.00,Small Business,no
+ORD-10439,2025-10-26,South East,Corrugated Box S,50,0.89,0.15,Online Retailer,no
+ORD-10440,2025-06-26,London,Corrugated Box S,20,0.85,0.15,Small Business,no
+ORD-10441,2025-06-20,London,Corrugated Box M,50,1.20,0.15,Small Business,no
+ORD-10442,2025-04-17,South East,Corrugated Box S,300,0.85,0.00,Online Retailer,no
+ORD-10443,2025-07-06,Scotland,Corrugated Box L,5,1.84,0.00,Small Business,no
+ORD-10444,2025-01-03,South West,Corrugated Box L,5,1.75,0.15,Small Business,no
+ORD-10445,2025-08-07,North East,Corrugated Box M,500,1.26,0.10,Enterprise,no
+ORD-10446,2025-09-12,LONDON,Corrugated Box S,300,0.89,0.00,Online Retailer,no
+ORD-10447,2025-04-23,London,Corrugated Box S,50,0.85,0.00,Public Sector,no
+ORD-10448,2025-08-28,South East,Packing Tape,50,2.52,0.15,Online Retailer,no
+ORD-10449,2025-09-18,North East,Corrugated Box S,200,0.89,0.05,Enterprise,no
+ORD-10450,2025-11-02,Wales,Packing Tape,150,2.52,0.00,Online Retailer,no
+ORD-10451,2025-11-01,North East,Packing Tape,20,2.52,0.05,Small Business,no
+ORD-10452,2025-03-05,South West,Corrugated Box M,100,1.20,0.00,Enterprise,no
+ORD-10453,2025-07-27,South West,Corrugated Box S,50,0.89,0.05,Online Retailer,no
+ORD-10454,2025-07-23,North West,Corrugated Box L,1000,1.84,0.00,Enterprise,no
+ORD-10455,2025-07-29,South East,Pallet Wrap,5,12.39,0.00,Online Retailer,no
+ORD-10456,2025-05-10,Wales,Packing Tape,10,2.40,0.15,Small Business,no
+ORD-10457,2025-01-29,South East,Pallet Wrap,30,11.80,0.15,Online Retailer,no
+ORD-10458,2025-08-12,North East,Corrugated Box S,150,0.89,0.00,Online Retailer,no
+ORD-10459,2025-10-16,London,Bubble Wrap Roll,1,15.23,0.10,Small Business,no
+ORD-10460,2025-03-25,London,Corrugated Box S,300,0.85,0.00,Online Retailer,yes
+ORD-10461,2025-03-22,Midlands,Pallet Wrap,2,11.80,0.15,Public Sector,no
+ORD-10462,2025-05-13,South East,Corrugated Box S,500,0.85,0.10,Enterprise,no
+ORD-10463,2025-03-02,North West,Bubble Wrap Roll,10,14.50,0.00,Public Sector,yes
+ORD-10464,2025-07-25,Scotland,Packing Tape,150,2.52,0.15,Online Retailer,no
+ORD-10465,2025-11-19,Scotland,Corrugated Box S,20,0.89,0.05,Online Retailer,no
+ORD-10466,2025-12-27,South East,Corrugated Box L,20,1.84,0.00,Small Business,no
+ORD-10467,2025-11-25,Midlands,Corrugated Box M,100,1.26,0.00,Online Retailer,no
+ORD-10468,2025-07-11,North East,Pallet Wrap,2,12.39,0.10,Small Business,no
+ORD-10469,2025-09-25,Midlands,Corrugated Box S,150,0.89,0.10,Online Retailer,no
+ORD-10470,2025-04-11,Midlands,Corrugated Box S,5,0.85,0.00,Small Business,no
+ORD-10471,2025-11-22,Midlands,Corrugated Box S,25,0.89,0.10,Small Business,no
+ORD-10472,2025-10-23,North East,Corrugated Box S,20,0.89,0.00,Small Business,no
+ORD-10473,2025-12-01,Midlands,Corrugated Box S,20,0.89,0.05,Online Retailer,no
+ORD-10474,2025-01-22,London,Corrugated Box M,100,1.20,0.10,Public Sector,no
+ORD-10475,2025-11-14,London,Label Roll,2,6.56,0.10,Online Retailer,no
+ORD-10476,2025-01-31,Midlands,Corrugated Box S,300,0.85,0.15,Online Retailer,no
+ORD-10477,2025-09-11,South East,Pallet Wrap,2,12.39,,Online Retailer,yes
+ORD-10478,2025-01-08,South East,Corrugated Box S,50,0.85,0.00,Online Retailer,no
+ORD-10479,2025-10-06,North West,Corrugated Box S,500,0.89,0.15,Enterprise,no
+ORD-10480,2025-10-01,North West,Corrugated Box M,5,1.26,0.15,Small Business,no
+ORD-10481,2025-03-29,London,Void Fill Paper,5,9.90,0.00,Enterprise,no
+ORD-10482,2025-01-04,North West,Packing Tape,20,2.40,,Online Retailer,no
+ORD-10483,2025-06-19,North West,Packing Tape,10,2.40,0.05,Small Business,yes
+ORD-10484,2025-12-08,North West,Void Fill Paper,100,10.40,0.00,Enterprise,no
+ORD-10485,2025-04-24,London,Corrugated Box L,150,1.75,0.05,Online Retailer,no
+ORD-10486,2025-03-27,South West,Bubble Wrap Roll,1,14.50,0.10,Small Business,no
+ORD-10487,2025-12-28,South East,Packing Tape,50,2.52,0.00,Small Business,no
+ORD-10488,2025-01-16,South West,Corrugated Box S,200,0.85,0.00,Enterprise,no
+ORD-10489,2025-10-06,North East,Label Roll,2,6.56,0.05,Small Business,no
+ORD-10490,2025-04-28,South West,Bubble Wrap Roll,1,14.50,0.00,Small Business,no
+ORD-10491,2025-08-11,South West,Label Roll,1,6.56,0.05,Small Business,no
+ORD-10492,2025-01-05,S. West,Corrugated Box S,150,0.85,0.05,Online Retailer,no
+ORD-10493,2025-10-18,Wales,Void Fill Paper,1,10.40,0.05,Small Business,yes
+ORD-10494,2025-03-07,London,Corrugated Box M,100,1.20,0.10,Public Sector,no
+ORD-10495,2025-06-29,South East,Pallet Wrap,5,11.80,0.05,Small Business,no
+ORD-10496,2025-09-18,North West,Corrugated Box S,250,0.89,0.10,Enterprise,no
+ORD-10497,2025-10-03,North West,Corrugated Box S,100,0.89,0.00,Online Retailer,no
+ORD-10498,2025-02-28,North West,Corrugated Box M,5,1.20,0.15,Small Business,no
+ORD-10499,2025-12-07,Midlands,Bubble Wrap Roll,1,15.23,0.15,Small Business,no
+ORD-10500,2025-11-24,London,Bubble Wrap Roll,1,15.23,0.00,Small Business,no
+ORD-10501,2025-11-28,South East,Pallet Wrap,5,12.39,0.10,Enterprise,no
+ORD-10502,2025-05-14,London,Corrugated Box M,250,1.20,0.10,Enterprise,no
+ORD-10503,2025-08-06,Wales,Packing Tape,5,2.52,0.00,Small Business,no
+ORD-10504,2025-03-29,North East,Packing Tape,200,2.40,0.10,Enterprise,no
+ORD-10505,2025-08-29,North West,Pallet Wrap,1,12.39,0.05,Small Business,no
+ORD-10506,2025-10-22,North West,Pallet Wrap,5,12.39,0.00,Online Retailer,no
+ORD-10507,2025-09-09,South East,Label Roll,20,6.56,0.00,Enterprise,no
+ORD-10508,2025-07-17,Midlands,Packing Tape,5,2.52,0.10,Small Business,no
+ORD-10509,2025-02-17,North East,Packing Tape,200,2.40,0.00,Enterprise,no
+ORD-10510,2025-11-29,South West,Packing Tape,10,2.52,0.05,Public Sector,no
+ORD-10511,2025-04-08,London,Corrugated Box M,100,1.20,0.00,Online Retailer,yes
+ORD-10512,2025-11-07,London,Packing Tape,50,2.52,0.05,Public Sector,no
+ORD-10513,2025-01-30,South East,Corrugated Box L,500,1.75,0.10,Enterprise,no
+ORD-10514,2025-05-12,London,Corrugated Box S,5,0.85,0.20,Small Business,no
+ORD-10515,2025-10-18,North West,Void Fill Paper,20,10.40,0.10,Enterprise,no
+ORD-10516,2025-05-08,North West,Void Fill Paper,2,9.90,0.00,Small Business,no
+ORD-10517,2025-08-06,North East,Corrugated Box M,150,1.26,0.00,Online Retailer,no
+ORD-10518,2025-03-28,South East,Corrugated Box L,5,1.75,0.10,Small Business,no
+ORD-10519,2025-08-07,Wales,Corrugated Box S,50,0.89,0.05,Small Business,no
+ORD-10520,2025-11-16,South West,Bubble Wrap Roll,5,15.23,0.15,Enterprise,no
+ORD-10521,2025-09-07,Midlands,Packing Tape,100,2.52,0.00,Online Retailer,no
+ORD-10522,2025-06-20,South West,Bubble Wrap Roll,10,14.50,0.00,Online Retailer,no
+ORD-10523,2025-11-14,Midlands,Corrugated Box S,50,0.89,0.10,Enterprise,no
+ORD-10524,2025-12-01,North West,Label Roll,30,6.56,0.10,Online Retailer,no
+ORD-10525,2025-04-03,North West,Void Fill Paper,1,9.90,0.15,Small Business,no
+ORD-10526,2025-01-23,Midlands,Packing Tape,150,2.40,0.15,Online Retailer,yes
+ORD-10527,2025-01-21,South West,Packing Tape,1,2.40,0.05,Small Business,no
+ORD-10528,2025-04-02,Scotland,Corrugated Box S,100,0.85,0.10,Enterprise,no
+ORD-10529,2025-05-10,London,Label Roll,1,6.25,0.10,Small Business,no
+ORD-10530,2025-12-09,South West,Packing Tape,250,2.52,0.15,Enterprise,no
+ORD-10531,2025-08-08,South East,Label Roll,1,6.56,0.00,Small Business,no
+ORD-10532,2025-11-09,London,Void Fill Paper,5,10.40,0.00,Online Retailer,yes
+ORD-10533,2025-01-12,Midlands,Corrugated Box S,1,0.85,0.05,Small Business,no
+ORD-10534,2025-05-09,Scotland,Packing Tape,1,2.40,0.00,Small Business,no
+ORD-10535,2025-01-03,London,Corrugated Box S,50,0.85,0.00,Online Retailer,no
+ORD-10536,2025-01-09,South East,Packing Tape,300,2.40,0.15,Online Retailer,no
+ORD-10537,2025-07-04,london,Void Fill Paper,1,10.40,0.00,Small Business,yes
+ORD-10538,2025-09-24,North East,Packing Tape,50,2.52,0.05,Small Business,no
+ORD-10539,2025-10-24,London,Corrugated Box M,50,1.26,0.00,Enterprise,no
+ORD-10540,2025-01-03,Wales,Packing Tape,5,2.40,0.10,Small Business,no
+ORD-10541,2025-03-20,Midlands,Label Roll,5,6.25,0.00,Small Business,no
+ORD-10542,2025-10-25,Scotland,Packing Tape,500,2.52,0.10,Enterprise,no
+ORD-10543,2025-04-04,Midlands,Packing Tape,50,2.40,0.10,Public Sector,no
+ORD-10544,2025-09-10,London,Bubble Wrap Roll,1,15.23,0.15,Small Business,no
+ORD-10545,2025-03-31,Scotland,Corrugated Box L,10,1.75,0.05,Small Business,no
+ORD-10546,2025-11-02,Wales,Corrugated Box S,25,0.89,0.00,Public Sector,no
+ORD-10547,2025-09-15,Scotland,Packing Tape,25,2.52,0.00,Public Sector,no
+ORD-10548,2025-02-28,South West,Corrugated Box L,100,1.75,0.10,Online Retailer,no
+ORD-10549,2025-10-03,London,Packing Tape,250,2.52,0.05,Enterprise,no
+ORD-10550,2025-02-24,South East,Corrugated Box M,100,1.20,0.10,Enterprise,no
+ORD-10551,2025-08-02,South West,Pallet Wrap,1,12.39,0.00,Small Business,no
+ORD-10552,2025-07-19,London,Corrugated Box L,5,1.84,0.05,Small Business,no
+ORD-10553,2025-01-17,North West,Pallet Wrap,10,11.80,0.10,Online Retailer,no
+ORD-10554,2025-10-24,London,Pallet Wrap,5,12.39,0.00,Small Business,no
+ORD-10555,2025-09-27,Wales,Corrugated Box S,1,0.89,0.00,Small Business,no
+ORD-10556,2025-08-11,South West,Corrugated Box S,25,0.89,0.00,Public Sector,no
+ORD-10557,2025-06-15,North West,Void Fill Paper,5,9.90,0.15,Enterprise,no
+ORD-10558,2025-06-28,London,Corrugated Box S,250,0.85,0.00,Enterprise,no
+ORD-10559,2025-11-08,South East,Bubble Wrap Roll,2,15.23,0.05,Online Retailer,no
+ORD-10560,2025-11-26,London,Corrugated Box M,300,1.26,0.00,Online Retailer,no
+ORD-10561,2025-01-05,London,Corrugated Box S,50,0.85,0.00,Small Business,no
+ORD-10562,2025-04-23,London,Corrugated Box L,50,1.75,0.00,Small Business,no
+ORD-10563,2025-02-27,South West,Corrugated Box M,200,1.20,0.15,Enterprise,no
+ORD-10564,2025-12-17,south west,Corrugated Box L,100,1.84,0.00,Online Retailer,no
+ORD-10565,2025-04-02,Wales,Pallet Wrap,50,11.80,0.15,Enterprise,no
+ORD-10566,2025-03-30,North West,Packing Tape,20,2.40,0.10,Online Retailer,no
+ORD-10567,2025-03-18,South East,Corrugated Box L,50,1.75,0.00,Small Business,no
+ORD-10568,2025-11-03,London,Corrugated Box M,50,1.26,0.00,Small Business,no
+ORD-10569,2025-12-28,North East,Bubble Wrap Roll,2,15.23,0.15,Public Sector,no
+ORD-10570,2025-08-02,Scotland,Bubble Wrap Roll,1,15.23,0.05,Small Business,no
+ORD-10571,2025-05-16,South East,Packing Tape,20,2.40,0.20,Online Retailer,no
+ORD-10572,2025-12-18,Midlands,Label Roll,25,6.56,0.00,Enterprise,no
+ORD-10573,2025-11-11,Scotland,Packing Tape,5,2.52,0.00,Small Business,no
+ORD-10574,2025-09-10,Midlands,Pallet Wrap,2,12.39,0.00,Small Business,no
+ORD-10575,2025-11-20,North East,Packing Tape,1,2.52,0.00,Small Business,no
+ORD-10576,2025-03-12,South East,Label Roll,5,6.25,0.00,Small Business,yes
+ORD-10577,2025-02-09,London,Pallet Wrap,1,11.80,0.10,Small Business,no
+ORD-10578,2025-12-29,London,Label Roll,1,6.56,0.00,Small Business,no
+ORD-10579,2025-12-02,North West,Bubble Wrap Roll,10,15.23,0.05,Online Retailer,no
+ORD-10580,2025-10-23,North West,Label Roll,1,6.56,0.00,Small Business,no
+ORD-10581,2025-08-26,North West,Void Fill Paper,100,10.40,0.00,Enterprise,no
+ORD-10582,2025-08-24,London,Pallet Wrap,10,12.39,0.00,Online Retailer,no
+ORD-10583,2025-11-05,London,Packing Tape,1,2.52,0.10,Small Business,no
+ORD-10584,2025-09-15,Midlands,Corrugated Box L,500,1.84,0.10,Enterprise,no
+ORD-10585,2025-12-29,Midlands,Corrugated Box S,25,0.89,0.00,Small Business,no
+ORD-10586,2025-02-23,Wales,Label Roll,2,6.25,0.20,Small Business,no
+ORD-10587,2025-07-30,North East,Packing Tape,20,2.52,0.00,Small Business,yes
+ORD-10588,2025-05-24,North East,Corrugated Box S,20,0.85,0.15,Small Business,no
+ORD-10589,2025-10-28,London,Corrugated Box S,20,0.89,0.10,Online Retailer,no
+ORD-10590,2025-05-18,North East,Void Fill Paper,10,9.90,0.00,Enterprise,no
+ORD-10591,2025-10-14,London,Packing Tape,25,2.52,0.00,Small Business,no
+ORD-10592,2025-11-28,London,Bubble Wrap Roll,2,15.23,0.10,Small Business,no
+ORD-10593,2025-12-07,London,Pallet Wrap,2,12.39,0.10,Online Retailer,no
+ORD-10594,2025-01-06,Wales,Corrugated Box S,5,0.85,0.00,Small Business,no
+ORD-10595,2025-08-15,Wales,Corrugated Box S,50,0.89,0.00,Enterprise,no
+ORD-10596,2025-10-31,South East,Packing Tape,25,2.52,0.05,Public Sector,no
+ORD-10597,2025-07-05,North West,Packing Tape,100,2.52,0.00,Public Sector,no
+ORD-10598,2025-10-21,South East,Bubble Wrap Roll,20,15.23,0.10,Enterprise,no
+ORD-10599,2025-02-19,London,Packing Tape,500,2.40,0.10,Enterprise,no
+ORD-10600,2025-09-23,Midlands,Void Fill Paper,30,10.40,0.00,Online Retailer,no
+ORD-10601,2025-06-17,London,Corrugated Box M,1000,1.20,0.10,Enterprise,no
+ORD-10602,2025-11-14,North West,Void Fill Paper,5,10.40,0.00,Online Retailer,yes
+ORD-10603,2025-11-02,Midlands,Pallet Wrap,10,12.39,0.15,Public Sector,no
+ORD-10604,2025-09-23,North West,Corrugated Box M,100,1.26,0.10,Online Retailer,no
+ORD-10605,2025-04-26,North East,Corrugated Box L,10,1.75,0.00,Public Sector,no
+ORD-10606,2025-04-04,Wales,Packing Tape,200,2.40,0.10,Enterprise,no
+ORD-10607,2025-06-10,North East,Bubble Wrap Roll,2,14.50,0.10,Small Business,no
+ORD-10608,2025-05-09,South West,Void Fill Paper,50,9.90,0.05,Enterprise,no
+ORD-10609,2025-04-22,South East,Corrugated Box L,50,1.75,0.05,Small Business,no
+ORD-10610,2025-12-21,Midlands,Label Roll,2,6.56,0.05,Small Business,no
+ORD-10611,2025-02-16,Scotland,Bubble Wrap Roll,100,14.50,0.00,Enterprise,no
+ORD-10612,2025-11-11,North East,Corrugated Box M,100,1.26,0.00,Enterprise,no
+ORD-10613,2025-08-04,London,Void Fill Paper,10,10.40,0.15,Public Sector,no
+ORD-10614,2025-12-14,South West,Packing Tape,1,2.52,0.05,Small Business,no
+ORD-10615,2025-07-14,London,Corrugated Box S,2,0.89,0.10,Small Business,no
+ORD-10616,2025-07-27,South East,Corrugated Box S,25,0.89,0.10,Small Business,no
+ORD-10617,2025-04-15,London,Corrugated Box L,100,1.75,0.00,Public Sector,no
+ORD-10618,2025-09-18,North West,Bubble Wrap Roll,2,15.23,0.00,Small Business,no
+ORD-10619,2025-10-04,North West,Corrugated Box S,300,0.89,0.00,Online Retailer,no
+ORD-10620,2025-10-17,Midlands,Packing Tape,20,2.52,0.20,Small Business,no
+ORD-10621,2025-11-10,London,Corrugated Box S,5,0.89,0.00,Small Business,no
+ORD-10622,2025-10-22,London,Bubble Wrap Roll,2,15.23,0.15,Small Business,no
+ORD-10623,2025-03-20,North West,Corrugated Box S,1000,0.85,0.10,Enterprise,no
+ORD-10624,2025-09-28,North West,Pallet Wrap,1,12.39,0.00,Public Sector,no
+ORD-10625,2025-06-03,Midlands,Corrugated Box L,20,1.75,0.10,Small Business,no
+ORD-10626,2025-04-24,North East,Corrugated Box S,20,0.85,0.00,Online Retailer,no
+ORD-10627,2025-12-11,North West,Corrugated Box M,25,1.26,0.05,Small Business,no
+ORD-10628,2025-05-20,London,Packing Tape,5,2.40,0.00,Small Business,no
+ORD-10629,2025-04-26,London,Corrugated Box S,25,0.85,0.10,Public Sector,no
+ORD-10630,2025-10-21,South East,Corrugated Box L,50,1.84,0.10,Small Business,no
+ORD-10631,2025-06-02,London,Corrugated Box L,100,1.75,0.10,Online Retailer,yes
+ORD-10632,2025-09-02,Wales,Corrugated Box M,50,1.26,0.15,Online Retailer,no
+ORD-10633,2025-08-29,North West,Void Fill Paper,2,10.40,0.00,Small Business,no
+ORD-10634,2025-02-06,North West,Pallet Wrap,10,11.80,0.00,Online Retailer,no
+ORD-10635,2025-04-16,South East,Corrugated Box S,100,0.85,0.00,,yes
+ORD-10636,2025-07-05,London,Corrugated Box L,50,1.84,0.00,Small Business,no
+ORD-10637,2025-12-06,North West,Void Fill Paper,2,10.40,0.00,Small Business,yes
+ORD-10638,2025-12-31,London,Corrugated Box S,5,0.89,0.00,Small Business,no
+ORD-10639,2025-07-27,South East,Corrugated Box S,20,0.89,0.00,Online Retailer,no
+ORD-10640,2025-07-18,South East,Label Roll,1,6.56,0.00,Small Business,no
+ORD-10641,2025-11-19,South East,Corrugated Box M,50,1.26,0.00,Small Business,no
+ORD-10642,2025-12-23,Wales,Pallet Wrap,15,12.39,0.00,Online Retailer,no
+ORD-10643,2025-09-18,Scotland,Corrugated Box S,100,0.89,0.00,Online Retailer,no
+ORD-10644,2025-03-07,North West,Corrugated Box L,1,1.75,0.10,Small Business,no
+ORD-10645,2025-09-13,South East,Corrugated Box M,250,1.26,,Enterprise,no
+ORD-10646,2025-10-14,Midlands,Corrugated Box S,200,0.89,0.00,Enterprise,no
+ORD-10647,2025-01-22,London,Corrugated Box M,20,1.20,0.10,Small Business,no
+ORD-10648,2025-05-18,South East,Bubble Wrap Roll,2,14.50,0.05,Small Business,no
+ORD-10649,2025-11-05,Scotland,Corrugated Box S,10,0.89,0.00,Small Business,no
+ORD-10650,2025-12-15,North East,Packing Tape,300,2.52,0.00,Online Retailer,no
+ORD-10651,2025-12-18,Wales,Corrugated Box L,200,1.84,0.10,Enterprise,no
+ORD-10652,2025-11-16,London,Packing Tape,10,2.52,0.15,Small Business,no
+ORD-10653,2025-12-07,Wales,Corrugated Box M,200,1.26,0.10,Enterprise,no
+ORD-10654,2025-06-01,South East,Void Fill Paper,10,9.90,0.10,Enterprise,no
+ORD-10655,2025-01-09,London,Corrugated Box M,2,1.20,0.15,Small Business,no
+ORD-10656,2025-08-21,South West,Corrugated Box L,50,1.84,0.00,Small Business,no
+ORD-10657,2025-11-11,Midlands,Packing Tape,20,2.52,0.05,Online Retailer,no
+ORD-10658,2025-01-25,Midlands,Corrugated Box S,1,0.85,0.00,Small Business,no
+ORD-10659,2025-09-10,South East,Corrugated Box L,10,1.84,0.00,Small Business,no
+ORD-10660,2025-07-10,London,Label Roll,100,6.56,0.00,Enterprise,no
+ORD-10661,2025-02-14,South East,Pallet Wrap,15,11.80,0.10,Online Retailer,no
+ORD-10662,2025-06-09,South West,Pallet Wrap,1,11.80,0.00,Small Business,no
+ORD-10663,2025-05-05,London,Corrugated Box L,100,1.75,0.00,Enterprise,no
+ORD-10664,2025-08-09,South East,Corrugated Box S,20,0.89,0.00,Small Business,no
+ORD-10665,2025-07-06,South West,Corrugated Box S,150,0.89,0.00,Online Retailer,no
+ORD-10666,2025-09-20,Wales,Packing Tape,500,2.52,0.00,Enterprise,no
+ORD-10667,2025-12-22,Midlands,Bubble Wrap Roll,10,15.23,0.00,Online Retailer,no
+ORD-10668,2025-11-18,South East,Corrugated Box S,5,0.89,0.00,Small Business,no
+ORD-10669,2025-12-15,North West,Corrugated Box M,10,1.26,0.10,Public Sector,no
+ORD-10670,2025-03-02,North West,Corrugated Box L,100,1.75,0.00,Online Retailer,no
+ORD-10671,2025-05-02,North West,Corrugated Box S,25,0.85,0.00,Public Sector,no
+ORD-10672,2025-03-25,North West,Corrugated Box S,100,0.85,0.15,Public Sector,no
+ORD-10673,2025-03-19,London,Corrugated Box M,50,1.20,0.15,Small Business,no
+ORD-10674,2025-01-30,London,Corrugated Box S,150,0.85,0.00,Online Retailer,no
+ORD-10675,2025-04-12,London,Corrugated Box S,25,0.85,0.00,Small Business,no
+ORD-10676,2025-04-26,London,Corrugated Box M,1,1.20,0.10,Small Business,no
+ORD-10677,2025-10-27,North West,Corrugated Box S,100,0.89,0.10,Enterprise,no
+ORD-10678,2025-07-14,London,Label Roll,1,6.56,0.00,Small Business,no
+ORD-10679,2025-08-16,South East,Corrugated Box L,5,1.84,0.05,Small Business,no
+ORD-10680,2025-01-24,South West,Corrugated Box M,200,1.20,0.10,Enterprise,no
+ORD-10681,2025-12-06,Midlands,Corrugated Box M,250,1.26,0.20,Enterprise,no
+ORD-10682,2025-11-13,Scotland,Corrugated Box M,10,1.26,0.00,Small Business,no
+ORD-10683,2025-03-05,South East,Corrugated Box S,25,0.85,0.10,Public Sector,no
+ORD-10684,2025-05-19,North West,Corrugated Box M,150,1.20,0.00,Online Retailer,no
+ORD-10685,2025-01-11,Wales,Label Roll,100,6.25,0.10,Enterprise,no
+ORD-10686,2025-11-29,South East,Pallet Wrap,100,12.39,0.15,Enterprise,no
+ORD-10687,2025-11-23,North West,Corrugated Box L,500,1.84,0.15,Enterprise,no
+ORD-10688,2025-04-17,North West,Bubble Wrap Roll,2,14.50,0.00,Online Retailer,yes
+ORD-10689,2025-12-14,South East,Bubble Wrap Roll,2,15.23,0.15,Online Retailer,no
+ORD-10690,2025-01-19,North West,Corrugated Box S,20,0.85,0.00,Online Retailer,no
+ORD-10691,2025-03-20,North West,Packing Tape,1,2.40,0.00,Small Business,no
+ORD-10692,2025-06-11,North West,Label Roll,1,6.25,0.10,Small Business,no
+ORD-10693,2025-11-01,Wales,Label Roll,10,6.56,0.00,Online Retailer,no
+ORD-10694,2025-03-21,South East,Void Fill Paper,25,9.90,0.10,Enterprise,no
+ORD-10695,2025-05-12,North West,Corrugated Box M,2,1.20,0.00,Small Business,no
+ORD-10696,2025-10-03,South East,Bubble Wrap Roll,25,15.23,0.10,Enterprise,no
+ORD-10697,2025-11-04,North West,Label Roll,1,6.56,0.00,Small Business,no
+ORD-10698,2025-07-10,South East,Corrugated Box M,250,1.26,0.05,Enterprise,no
+ORD-10699,2025-09-11,South West,Corrugated Box S,200,0.89,0.00,Enterprise,no
+ORD-10700,2025-08-09,South East,Corrugated Box S,50,0.89,0.00,Enterprise,no
+ORD-10701,2025-06-23,London,Corrugated Box S,300,0.85,0.10,Online Retailer,no
+ORD-10702,2025-02-23,North West,Packing Tape,50,2.40,0.05,Online Retailer,no
+ORD-10703,2025-01-07,south west,Bubble Wrap Roll,20,14.50,0.00,Enterprise,no
+ORD-10704,2025-10-12,Wales,Corrugated Box S,100,0.89,0.05,Public Sector,no
+ORD-10705,2025-07-13,London,Corrugated Box M,500,1.26,0.10,Enterprise,no
+ORD-10706,2025-06-07,London,Corrugated Box S,20,0.85,0.10,Small Business,no
+ORD-10707,2025-09-11,North West,Bubble Wrap Roll,2,15.23,0.05,Small Business,no
+ORD-10708,2025-10-01,London,Bubble Wrap Roll,15,15.23,0.10,Online Retailer,no
+ORD-10709,2025-08-29,Wales,Bubble Wrap Roll,5,15.23,0.00,Small Business,no
+ORD-10710,2025-05-06,London,Corrugated Box S,50,0.85,0.10,Online Retailer,no
+ORD-10711,2025-01-11,London,Corrugated Box L,500,1.75,0.00,Enterprise,no
+ORD-10712,2025-06-30,North West,Pallet Wrap,1,11.80,0.10,Small Business,no
+ORD-10713,2025-12-25,North West,Packing Tape,50,2.52,0.05,Small Business,no
+ORD-10714,2025-12-05,London,Corrugated Box L,20,1.84,0.20,Online Retailer,no
+ORD-10715,2025-12-12,South West,Void Fill Paper,10,10.40,0.10,Enterprise,no
+ORD-10716,2025-07-05,London,Corrugated Box M,25,1.26,0.05,Small Business,no
+ORD-10717,2025-10-18,London,Corrugated Box S,10,0.89,0.10,Small Business,no
+ORD-10718,2025-07-09,South East,Corrugated Box M,100,1.26,0.00,Public Sector,no
+ORD-10719,2025-04-05,North East,Corrugated Box S,100,0.85,0.05,Online Retailer,no
+ORD-10720,2025-09-10,London,Corrugated Box M,20,1.26,0.15,Small Business,no
+ORD-10721,2025-03-22,South West,Corrugated Box L,20,1.75,0.15,Online Retailer,no
+ORD-10722,2025-01-26,Midlands,Bubble Wrap Roll,2,14.50,0.00,Online Retailer,no
+ORD-10723,2025-07-30,Midlands,Corrugated Box M,20,1.26,0.00,Online Retailer,no
+ORD-10724,2025-09-18,South East,Corrugated Box M,50,1.26,0.10,Enterprise,no
+ORD-10725,2025-01-03,South East,Packing Tape,100,2.40,0.00,Enterprise,no
+ORD-10726,2025-05-15,London,Void Fill Paper,15,9.90,0.05,Online Retailer,no
+ORD-10727,2025-04-17,North East,Void Fill Paper,2,9.90,0.00,Small Business,no
+ORD-10728,2025-04-20,North West,Bubble Wrap Roll,10,14.50,0.20,Public Sector,no
+ORD-10729,2025-10-01,South East,Corrugated Box M,500,1.26,0.15,Enterprise,no
+ORD-10730,2025-02-02,Scotland,Packing Tape,25,2.40,0.00,Small Business,no
+ORD-10731,2025-11-19,North West,Bubble Wrap Roll,2,15.23,0.10,Public Sector,no
+ORD-10732,2025-01-01,Wales,Packing Tape,50,2.40,0.10,Small Business,no
+ORD-10733,2025-11-28,North West,Corrugated Box S,5,0.89,0.10,Small Business,no
+ORD-10734,2025-03-12,North East,Void Fill Paper,25,9.90,0.15,Enterprise,no
+ORD-10735,2025-03-09,North East,Corrugated Box S,50,0.85,0.10,Small Business,no
+ORD-10736,2025-09-13,London,Corrugated Box S,300,0.89,0.00,Online Retailer,no
+ORD-10737,2025-10-29,Midlands,Bubble Wrap Roll,50,15.23,0.05,Enterprise,no
+ORD-10738,2025-04-03,North West,Corrugated Box S,300,0.85,,Online Retailer,no
+ORD-10739,2025-11-06,North West,Pallet Wrap,1,12.39,0.00,Public Sector,no
+ORD-10740,2025-04-21,South West,Corrugated Box M,300,1.20,0.00,Online Retailer,no
+ORD-10741,2025-10-25,London,Packing Tape,20,2.52,0.00,Online Retailer,yes
+ORD-10742,2025-11-26,London,Corrugated Box S,2,0.89,0.15,Small Business,no
+ORD-10743,2025-10-06,South East,Pallet Wrap,30,12.39,0.00,Online Retailer,no
+ORD-10744,2025-04-11,South West,Corrugated Box S,50,0.85,0.00,Small Business,no
+ORD-10745,2025-12-20,London,Corrugated Box L,2,1.84,0.10,Small Business,no
+ORD-10746,2025-01-09,Wales,Packing Tape,100,2.40,0.00,Enterprise,no
+ORD-10747,2025-01-09,London,Corrugated Box S,50,0.85,0.00,Small Business,no
+ORD-10748,2025-09-30,Midlands,Label Roll,1,6.56,0.00,Small Business,no
+ORD-10749,2025-04-05,North West,Corrugated Box S,20,0.85,0.20,Small Business,no
+ORD-10750,2025-06-27,Midlands,Bubble Wrap Roll,5,14.50,0.15,Online Retailer,no
+ORD-10751,2025-05-19,Scotland,Corrugated Box S,50,0.85,0.20,Public Sector,no
+ORD-10752,2025-07-24,Midlands,Pallet Wrap,10,12.39,0.05,Online Retailer,yes
+ORD-10753,2025-08-30,North West,Label Roll,2,6.56,0.00,Small Business,no
+ORD-10754,2025-09-17,North East,Corrugated Box L,1000,1.84,0.10,Enterprise,no
+ORD-10755,2025-07-31,London,Corrugated Box S,50,0.89,0.10,Public Sector,no
+ORD-10756,2025-07-11,South East,Corrugated Box M,50,1.26,0.00,Online Retailer,no
+ORD-10757,2025-01-24,South East,Corrugated Box S,100,0.85,0.10,Public Sector,no
+ORD-10758,2025-12-15,South East,Corrugated Box S,150,0.89,0.00,Online Retailer,yes
+ORD-10759,2025-04-14,North West,Corrugated Box S,25,0.85,0.00,Public Sector,no
+ORD-10760,2025-07-28,London,Corrugated Box L,1000,1.84,0.10,,no
+ORD-10761,2025-10-21,Scotland,Corrugated Box S,150,0.89,0.00,Online Retailer,no
+ORD-10762,2025-04-11,North East,Corrugated Box L,20,1.75,0.00,Small Business,no
+ORD-10763,2025-02-05,South East,Label Roll,5,6.25,0.00,Online Retailer,no
+ORD-10764,2025-09-04,South East,Packing Tape,250,2.52,0.10,Enterprise,no
+ORD-10765,2025-12-09,Midlands,Label Roll,5,6.56,0.10,Public Sector,no
+ORD-10766,2025-01-30,South East,Corrugated Box M,200,1.20,0.05,Enterprise,no
+ORD-10767,2025-02-16,North West,Corrugated Box L,1,1.75,0.15,Small Business,no
+ORD-10768,2025-06-27,London,Corrugated Box S,150,0.85,0.15,Online Retailer,no
+ORD-10769,2025-02-27,South East,Label Roll,2,6.25,0.15,Small Business,no
+ORD-10770,2025-09-02,South West,Corrugated Box L,500,1.84,0.00,Enterprise,no
+ORD-10771,2025-10-15,South West,Pallet Wrap,1,12.39,,Public Sector,no
+ORD-10772,2025-03-21,North East,Corrugated Box L,500,1.75,0.00,Enterprise,no
+ORD-10773,2025-04-14,London,Corrugated Box S,50,0.85,0.15,Small Business,no
+ORD-10774,2025-08-01,London,Label Roll,15,6.56,0.00,Online Retailer,no
+ORD-10775,2025-12-20,South East,Label Roll,2,6.56,0.05,Online Retailer,no
+ORD-10776,2025-09-15,Scotland,Corrugated Box S,50,0.89,0.10,Online Retailer,no
+ORD-10777,2025-09-03,London,Corrugated Box M,100,1.26,0.00,Online Retailer,no
+ORD-10778,2025-07-11,Midlands,Corrugated Box M,1,1.26,0.00,Small Business,no
+ORD-10779,2025-10-19,London,Corrugated Box S,50,0.89,0.00,Online Retailer,no
+ORD-10780,2025-01-22,North West,Corrugated Box M,50,1.20,0.00,Enterprise,no
+ORD-10781,2025-08-12,South West,Packing Tape,25,2.52,0.00,Public Sector,no
+ORD-10782,2025-12-16,Scotland,Corrugated Box M,20,1.26,0.05,Small Business,no
+ORD-10783,2025-10-16,South East,Pallet Wrap,2,12.39,0.05,Small Business,yes
+ORD-10784,2025-10-23,Scotland,Corrugated Box L,25,1.84,0.00,Public Sector,no
+ORD-10785,2025-10-10,Scotland,Corrugated Box S,25,0.89,0.05,Small Business,no
+ORD-10786,2025-06-12,North West,Bubble Wrap Roll,10,14.50,0.05,Public Sector,no
+ORD-10787,2025-12-16,South West,Corrugated Box S,50,0.89,0.20,Online Retailer,no
+ORD-10788,2025-04-12,N. East,Corrugated Box L,10,1.75,0.05,Public Sector,no
+ORD-10789,2025-10-10,Midlands,Packing Tape,500,2.52,0.20,Enterprise,no
+ORD-10790,2025-04-30,Midlands,Corrugated Box S,2,0.85,0.00,Small Business,no
+ORD-10791,2025-11-22,London,Corrugated Box S,1,0.89,0.00,Small Business,no
+ORD-10792,2025-06-20,South East,Label Roll,1,6.25,0.15,Public Sector,no
+ORD-10793,2025-07-25,South West,Corrugated Box S,20,0.89,0.05,Small Business,no
+ORD-10794,2025-04-21,North West,Packing Tape,2,2.40,0.20,Small Business,no
+ORD-10795,2025-12-01,Midlands,Label Roll,5,6.56,,Public Sector,no
+ORD-10796,2025-07-27,South West,Packing Tape,50,2.52,0.00,Enterprise,no
+ORD-10797,2025-05-16,South West,Packing Tape,100,2.40,0.10,Enterprise,no
+ORD-10798,2025-01-11,Midlands,Bubble Wrap Roll,2,14.50,0.05,Public Sector,no
+ORD-10799,2025-02-15,Midlands,Corrugated Box S,50,0.85,0.00,Small Business,no
+ORD-10800,2025-11-09,Midlands,Corrugated Box M,10,1.26,0.00,Small Business,no
+ORD-10801,2025-11-06,North East,Bubble Wrap Roll,1,15.23,0.00,Public Sector,no
+ORD-10802,2025-03-16,South West,Label Roll,1,6.25,0.00,Small Business,no
+ORD-10803,2025-11-20,London,Corrugated Box M,200,1.26,0.20,Enterprise,no
+ORD-10804,2025-01-10,North West,Pallet Wrap,1,11.80,0.00,Small Business,no
+ORD-10805,2025-10-29,North East,Label Roll,30,6.56,0.15,,yes
+ORD-10806,2025-09-24,South West,Corrugated Box S,10,0.89,0.00,Public Sector,no
+ORD-10807,2025-07-05,North West,Corrugated Box S,10,0.89,0.10,Public Sector,no
+ORD-10808,2025-03-17,London,Corrugated Box S,50,0.85,,Small Business,no
+ORD-10809,2025-04-07,Midlands,Corrugated Box M,2,1.20,0.10,Small Business,no
+ORD-10810,2025-05-25,London,Corrugated Box S,10,0.85,0.00,Small Business,no
+ORD-10811,2025-03-10,North West,Corrugated Box S,100,0.85,0.00,Enterprise,no
+ORD-10812,2025-04-12,London,Corrugated Box S,5,0.85,0.15,Small Business,yes
+ORD-10813,2025-07-11,London,Packing Tape,50,2.52,0.00,Enterprise,no
+ORD-10814,2025-09-25,London,Corrugated Box S,100,0.89,0.10,Online Retailer,no
+ORD-10815,2025-09-24,South East,Packing Tape,100,2.52,0.00,Public Sector,no
+ORD-10816,2025-07-27,South West,Corrugated Box M,100,1.26,0.00,Online Retailer,no
+ORD-10817,2025-07-14,Midlands,Void Fill Paper,1,10.40,0.00,Small Business,no
+ORD-10818,2025-07-07,South East,Corrugated Box M,10,1.26,0.00,Small Business,no
+ORD-10819,2025-04-13,North West,Corrugated Box S,5,0.85,0.00,Small Business,no
+ORD-10820,2025-08-25,Midlands,Corrugated Box M,25,1.26,0.00,Public Sector,no
+ORD-10821,2025-11-11,North West,Void Fill Paper,10,10.40,0.10,Public Sector,no
+ORD-10822,2025-10-06,South West,Corrugated Box S,100,0.89,0.15,Enterprise,no
+ORD-10823,2025-04-10,North West,Pallet Wrap,25,11.80,0.10,Enterprise,no
+ORD-10824,2025-07-21,South West,Corrugated Box S,50,0.89,0.00,,no
+ORD-10825,2025-06-17,London,Corrugated Box S,50,0.85,0.00,Small Business,no
+ORD-10826,2025-05-10,Midlands,Corrugated Box M,2,1.20,0.10,Small Business,no
+ORD-10827,2025-02-03,south west,Void Fill Paper,15,9.90,0.00,Online Retailer,no
+ORD-10828,2025-05-06,Midlands,Corrugated Box M,2,1.20,0.10,Small Business,no
+ORD-10829,2025-09-09,London,Corrugated Box S,300,0.89,0.10,Online Retailer,no
+ORD-10830,2025-04-11,South West,Corrugated Box S,20,0.85,0.05,Small Business,no
+ORD-10831,2025-06-12,Scotland,Label Roll,25,6.25,0.00,Enterprise,no
+ORD-10832,2025-02-28,South East,Bubble Wrap Roll,10,14.50,0.05,Online Retailer,yes
+ORD-10833,2025-05-29,Midlands,Pallet Wrap,1,11.80,0.10,Small Business,no
+ORD-10834,2025-02-28,Midlands,Corrugated Box S,200,0.85,0.10,Enterprise,no
+ORD-10835,2025-04-13,South East,Packing Tape,20,2.40,0.00,Online Retailer,no
+ORD-10836,2025-05-28,Midlands,Corrugated Box S,1,0.85,0.00,Small Business,no
+ORD-10837,2025-12-13,Midlands,Pallet Wrap,15,12.39,0.00,Online Retailer,no
+ORD-10838,2025-06-15,Midlands,Corrugated Box M,25,1.20,0.00,Public Sector,no
+ORD-10839,2025-07-10,North West,Label Roll,10,6.56,0.00,Online Retailer,yes
+ORD-10840,2025-09-08,South East,Corrugated Box S,150,0.89,0.00,Online Retailer,no
+ORD-10841,2025-11-16,South West,Bubble Wrap Roll,2,15.23,0.20,Small Business,yes
+ORD-10842,2025-09-18,South West,Corrugated Box M,500,1.26,0.10,Enterprise,yes
+ORD-10843,2025-09-11,Midlands,Corrugated Box M,100,1.26,0.00,Online Retailer,yes
+ORD-10844,2025-10-28,Midlands,Corrugated Box M,50,1.26,0.05,Enterprise,no
+ORD-10845,2025-03-05,South East,Label Roll,20,6.25,0.10,Enterprise,no
+ORD-10846,2025-09-22,Wales,Void Fill Paper,10,10.40,0.00,Public Sector,no
+ORD-10847,2025-01-15,London,Corrugated Box S,500,0.85,0.15,Enterprise,no
+ORD-10848,2025-06-05,London,Corrugated Box M,20,1.20,0.00,Small Business,no
+ORD-10849,2025-11-10,South East,Void Fill Paper,10,10.40,0.10,Enterprise,no
+ORD-10850,2025-03-01,South East,Corrugated Box L,150,1.75,0.05,Online Retailer,no
+ORD-10851,2025-04-18,South East,Void Fill Paper,20,9.90,0.10,Enterprise,no
+ORD-10852,2025-11-15,South East,Corrugated Box S,50,0.89,0.00,Small Business,no
+ORD-10853,2025-03-10,North East,Corrugated Box M,50,1.20,0.00,Public Sector,no
+ORD-10854,2025-01-11,Midlands,Corrugated Box M,20,1.20,0.15,Online Retailer,no
+ORD-10855,2025-09-23,South West,Packing Tape,150,2.52,0.05,Online Retailer,no
+ORD-10856,2025-11-04,South East,Packing Tape,25,2.52,0.10,Public Sector,no
+ORD-10857,2025-06-23,South East,Void Fill Paper,2,9.90,0.00,Small Business,no
+ORD-10858,2025-02-07,London,Corrugated Box L,100,1.75,0.10,Public Sector,no
+ORD-10859,2025-09-15,North West,Pallet Wrap,1,12.39,0.05,Public Sector,no
+ORD-10860,2025-07-26,South West,Pallet Wrap,10,12.39,0.10,Enterprise,no
+ORD-10861,2025-11-19,North West,Corrugated Box M,100,1.26,0.00,Online Retailer,no
+ORD-10862,2025-12-19,London,Bubble Wrap Roll,10,15.23,0.00,Online Retailer,yes
+ORD-10863,2025-11-01,North West,Corrugated Box M,100,1.26,0.10,Enterprise,no
+ORD-10864,2025-01-16,London,Corrugated Box L,100,1.75,0.10,Enterprise,no
+ORD-10865,2025-01-24,South East,Bubble Wrap Roll,1,14.50,0.00,Small Business,no
+ORD-10866,2025-12-15,London,Void Fill Paper,30,10.40,0.05,Online Retailer,yes
+ORD-10867,2025-09-19,South West,Label Roll,30,6.56,0.15,Online Retailer,no
+ORD-10868,2025-01-24,London,Packing Tape,10,2.40,0.00,Small Business,no
+ORD-10869,2025-01-27,North East,Bubble Wrap Roll,30,14.50,0.10,Online Retailer,no
+ORD-10870,2025-04-22,South West,Pallet Wrap,100,11.80,0.10,Enterprise,no
+ORD-10871,2025-02-28,South East,Corrugated Box M,1,1.20,0.05,Small Business,no
+ORD-10872,2025-06-07,London,Pallet Wrap,5,11.80,0.05,Small Business,yes
+ORD-10873,2025-04-06,South East,Void Fill Paper,2,9.90,0.00,Small Business,no
+ORD-10874,2025-06-12,South East,Packing Tape,50,2.40,0.10,Public Sector,no
+ORD-10875,2025-03-30,Scotland,Corrugated Box S,1000,0.85,0.00,Enterprise,no
+ORD-10876,2025-11-10,London,Corrugated Box M,300,1.26,0.05,Online Retailer,no
+ORD-10877,2025-12-15,North East,Corrugated Box S,20,0.89,0.00,Online Retailer,no
+ORD-10878,2025-11-23,London,Corrugated Box M,50,1.26,0.05,Public Sector,no
+ORD-10879,2025-06-21,North West,Corrugated Box L,2,1.75,0.05,Small Business,no
+ORD-10880,2025-10-19,South East,Pallet Wrap,2,12.39,0.10,Small Business,no
+ORD-10881,2025-12-04,London,Bubble Wrap Roll,2,15.23,0.20,Public Sector,no
+ORD-10882,2025-07-08,South West,Corrugated Box L,50,1.84,0.00,Small Business,no
+ORD-10883,2025-08-27,London,Bubble Wrap Roll,2,15.23,0.00,Small Business,yes
+ORD-10884,2025-04-14,North West,Pallet Wrap,5,11.80,0.05,Public Sector,no
+ORD-10885,2025-06-26,Midlands,Pallet Wrap,20,11.80,0.10,Enterprise,no
+ORD-10886,2025-01-12,South East,Corrugated Box S,25,0.85,0.00,Small Business,no
+ORD-10887,2025-10-11,North East,Corrugated Box M,25,1.26,0.15,Public Sector,no
+ORD-10888,2025-04-23,North West,Corrugated Box S,25,0.85,0.05,Small Business,no
+ORD-10889,2025-01-14,Midlands,Pallet Wrap,5,11.80,0.10,Enterprise,no
+ORD-10890,2025-05-24,South East,Bubble Wrap Roll,50,14.50,0.10,Enterprise,no
+ORD-10891,2025-07-09,South West,Corrugated Box S,50,0.89,0.00,Small Business,no
+ORD-10892,2025-10-19,North West,Corrugated Box M,5,1.26,0.10,Small Business,no
+ORD-10893,2025-05-29,South East,Corrugated Box L,25,1.75,0.10,Small Business,no
+ORD-10894,2025-12-19,South East,Corrugated Box M,2,1.26,0.15,Small Business,no
+ORD-10895,2025-11-29,Wales,Corrugated Box M,50,1.26,0.15,Online Retailer,no
+ORD-10896,2025-12-08,Wales,Corrugated Box M,50,1.26,0.00,Small Business,no
+ORD-10897,2025-07-10,London,Bubble Wrap Roll,50,15.23,0.10,Enterprise,no
+ORD-10898,2025-04-04,North West,Corrugated Box S,1,0.85,0.05,Small Business,no
+ORD-10899,2025-11-09,South East,Void Fill Paper,2,10.40,0.10,Online Retailer,no
+ORD-10900,2025-12-12,North East,Packing Tape,50,2.52,0.00,Public Sector,no
+ORD-10901,2025-03-15,midlands,Corrugated Box L,5,1.75,0.00,Small Business,no
+ORD-10902,2025-11-25,Midlands,Corrugated Box M,100,1.26,0.00,Public Sector,no
+ORD-10903,2025-01-05,South West,Label Roll,50,6.25,0.20,Enterprise,no
+ORD-10904,2025-07-10,South East,Packing Tape,50,2.52,0.15,Public Sector,no
+ORD-10905,2025-03-09,North West,Corrugated Box M,25,1.20,0.00,Public Sector,no
+ORD-10906,2025-01-13,North West,Corrugated Box S,300,0.85,0.05,Online Retailer,no
+ORD-10907,2025-06-24,Wales,Pallet Wrap,25,11.80,0.05,Enterprise,no
+ORD-10908,2025-12-14,Midlands,Bubble Wrap Roll,1,15.23,0.05,Small Business,no
+ORD-10909,2025-02-06,London,Corrugated Box L,100,1.75,0.05,Online Retailer,no
+ORD-10910,2025-05-18,North East,Bubble Wrap Roll,1,14.50,0.05,Small Business,no
+ORD-10911,2025-02-20,South West,Packing Tape,25,2.40,0.10,Small Business,no
+ORD-10912,2025-11-10,South East,Corrugated Box S,100,0.89,0.10,Online Retailer,no
+ORD-10913,2025-10-30,South East,Corrugated Box L,50,1.84,0.00,Small Business,no
+ORD-10914,2025-06-06,South East,Corrugated Box M,300,1.20,0.00,Online Retailer,no
+ORD-10915,2025-09-26,South East,Corrugated Box S,5,0.89,0.10,Small Business,no
+ORD-10916,2025-06-30,North West,Packing Tape,25,2.40,0.10,Small Business,no
+ORD-10917,2025-01-03,South East,Corrugated Box M,20,1.20,0.05,Small Business,yes
+ORD-10918,2025-12-11,Midlands,Void Fill Paper,1,10.40,0.10,Small Business,no
+ORD-10919,2025-08-23,North East,Label Roll,15,6.56,0.00,Online Retailer,yes
+ORD-10920,2025-05-28,South East,Pallet Wrap,5,11.80,0.00,Public Sector,no
+ORD-10921,2025-12-20,Midlands,Bubble Wrap Roll,5,15.23,0.00,Public Sector,no
+ORD-10922,2025-01-14,Midlands,Corrugated Box S,25,0.85,0.00,Public Sector,no
+ORD-10923,2025-12-06,South West,Bubble Wrap Roll,5,15.23,0.00,Public Sector,no
+ORD-10924,2025-10-27,North West,Corrugated Box L,1,1.84,0.00,Small Business,no
+ORD-10925,2025-05-31,North East,Label Roll,1,6.25,0.05,Public Sector,no
+ORD-10926,2025-06-05,Midlands,Corrugated Box S,50,0.85,0.00,Online Retailer,no
+ORD-10927,2025-12-19,North West,Label Roll,5,6.56,0.10,Online Retailer,no
+ORD-10928,2025-10-27,South East,Corrugated Box S,1000,0.89,0.00,Enterprise,no
+ORD-10929,2025-02-27,South East,Label Roll,5,6.25,0.05,,no
+ORD-10930,2025-09-27,Midlands,Bubble Wrap Roll,5,15.23,0.00,Online Retailer,no
+ORD-10931,2025-05-22,Midlands,Packing Tape,500,2.40,0.10,Enterprise,no
+ORD-10932,2025-02-23,North West,Packing Tape,2,2.40,0.05,Small Business,no
+ORD-10933,2025-09-13,South East,Bubble Wrap Roll,5,15.23,0.00,Public Sector,no
+ORD-10934,2025-12-04,South East,Corrugated Box M,50,1.26,0.05,Enterprise,no
+ORD-10935,2025-12-06,South West,Corrugated Box S,50,0.89,0.05,Small Business,no
+ORD-10936,2025-02-13,South East,Corrugated Box S,25,0.85,0.00,Public Sector,no
+ORD-10937,2025-11-11,London,Label Roll,5,6.56,0.05,Online Retailer,no
+ORD-10938,2025-01-28,Scotland,Corrugated Box M,20,1.20,0.10,Small Business,no
+ORD-10939,2025-01-12,South East,Corrugated Box M,50,1.20,0.15,Enterprise,no
+ORD-10940,2025-02-24,North East,Corrugated Box L,100,1.75,0.10,Online Retailer,yes
+ORD-10941,2025-02-02,Midlands,Corrugated Box S,50,0.85,0.05,Online Retailer,no
+ORD-10942,2025-01-31,South East,Pallet Wrap,10,11.80,,Public Sector,no
+ORD-10943,2025-12-18,London,Corrugated Box S,10,0.89,0.00,Small Business,no
+ORD-10944,2025-01-09,South East,Corrugated Box L,50,1.75,0.05,Online Retailer,no
+ORD-10945,2025-10-17,Scotland,Packing Tape,100,2.52,0.00,Public Sector,no
+ORD-10946,2025-04-28,Midlands,Bubble Wrap Roll,5,14.50,0.00,Public Sector,no
+ORD-10947,2025-12-22,North East,Corrugated Box M,200,1.26,0.15,Enterprise,no
+ORD-10948,2025-05-22,South East,Pallet Wrap,2,11.80,,Small Business,no
+ORD-10949,2025-09-18,Midlands,Void Fill Paper,1,10.40,0.00,Small Business,no
+ORD-10950,2025-01-29,South East,Corrugated Box S,300,0.85,0.20,Online Retailer,no
+ORD-10951,2025-09-18,South East,Corrugated Box S,20,0.89,0.00,Small Business,no
+ORD-10952,2025-07-01,North East,Label Roll,5,6.56,0.00,Enterprise,no
+ORD-10953,2025-10-09,Midlands,Corrugated Box S,100,0.89,0.15,Public Sector,no
+ORD-10954,2025-06-07,North East,Corrugated Box L,100,1.75,0.00,Online Retailer,no
+ORD-10955,2025-08-16,London,Corrugated Box M,5,1.26,0.15,Small Business,no
+ORD-10956,2025-07-01,Midlands,Void Fill Paper,5,10.40,0.10,Public Sector,no
+ORD-10957,2025-12-23,North West,Label Roll,5,6.56,0.10,Small Business,no
+ORD-10958,2025-10-26,Midlands,Pallet Wrap,2,12.39,0.00,Online Retailer,yes
+ORD-10959,2025-09-11,South West,Corrugated Box S,1,0.89,0.00,Small Business,no
+ORD-10960,2025-11-17,South East,Label Roll,1,6.56,0.00,Small Business,no
+ORD-10961,2025-05-23,South West,Corrugated Box S,10,0.85,0.00,Small Business,no
+ORD-10962,2025-06-25,Scotland,Packing Tape,200,2.40,0.20,Enterprise,no
+ORD-10963,2025-02-11,South West,Corrugated Box L,20,1.75,0.10,Small Business,no
+ORD-10964,2025-05-18,South East,Corrugated Box M,50,1.20,0.15,Small Business,no
+ORD-10965,2025-06-06,Midlands,Pallet Wrap,5,11.80,0.00,,no
+ORD-10966,2025-08-12,South East,Label Roll,5,6.56,0.10,Enterprise,no
+ORD-10967,2025-03-17,North East,Bubble Wrap Roll,5,14.50,0.00,Public Sector,no
+ORD-10968,2025-07-07,Midlands,Packing Tape,1,2.52,0.10,Small Business,no
+ORD-10969,2025-12-28,North West,Corrugated Box M,100,1.26,0.00,Enterprise,no
+ORD-10970,2025-10-08,North West,Corrugated Box M,50,1.26,0.10,Public Sector,no
+ORD-10971,2025-05-18,Scotland,Label Roll,5,6.25,0.00,Public Sector,no
+ORD-10972,2025-05-31,Scotland,Corrugated Box S,100,0.85,0.10,Public Sector,no
+ORD-10973,2025-12-09,Wales,Corrugated Box M,100,1.26,0.05,Online Retailer,no
+ORD-10974,2025-05-22,South West,Packing Tape,20,2.40,0.10,Online Retailer,no
+ORD-10975,2025-04-21,South East,Bubble Wrap Roll,15,14.50,0.05,Online Retailer,no
+ORD-10976,2025-04-30,North East,Packing Tape,50,2.40,0.00,Small Business,yes
+ORD-10977,2025-12-10,Scotland,Bubble Wrap Roll,1,15.23,0.05,Small Business,no
+ORD-10978,2025-03-02,London,Corrugated Box M,20,1.20,0.15,Small Business,no
+ORD-10979,2025-08-25,South East,Corrugated Box M,20,1.26,0.00,Small Business,no
+ORD-10980,2025-10-28,London,Corrugated Box L,1,1.84,0.00,Small Business,no
+ORD-10981,2025-10-26,North East,Corrugated Box S,25,0.89,0.00,Small Business,no
+ORD-10982,2025-08-25,London,Packing Tape,5,2.52,0.00,Small Business,no
+ORD-10983,2025-11-26,Wales,Corrugated Box S,300,0.89,0.00,Online Retailer,no
+ORD-10984,2025-08-26,Midlands,Corrugated Box S,2,0.89,0.15,Small Business,no
+ORD-10985,2025-08-31,London,Packing Tape,100,2.52,0.10,Online Retailer,no
+ORD-10986,2025-08-07,North West,Packing Tape,300,2.52,0.05,Online Retailer,no
+ORD-10987,2025-11-24,London,Corrugated Box S,20,0.89,,Online Retailer,no
+ORD-10988,2025-11-28,London,Label Roll,1,6.56,0.00,Small Business,no
+ORD-10989,2025-07-29,South West,Pallet Wrap,1,12.39,0.00,Small Business,no
+ORD-10990,2025-04-02,South East,Bubble Wrap Roll,5,14.50,0.00,Public Sector,no
+ORD-10991,2025-06-11,South East,Corrugated Box S,20,0.85,0.10,Online Retailer,yes
+ORD-10992,2025-11-27,South East,Corrugated Box S,20,0.89,0.15,Small Business,no
+ORD-10993,2025-07-02,Midlands,Packing Tape,1000,2.52,0.00,Enterprise,no
+ORD-10994,2025-11-28,Midlands,Corrugated Box S,1000,0.89,0.00,Enterprise,no
+ORD-10995,2025-07-02,Scotland,Void Fill Paper,2,10.40,0.05,Online Retailer,no
+ORD-10996,2025-01-28,Scotland,Label Roll,1,6.25,0.00,Small Business,no
+ORD-10997,2025-03-21,London,Packing Tape,20,2.40,0.00,Online Retailer,no
+ORD-10998,2025-09-15,South East,Corrugated Box M,20,1.26,0.00,Online Retailer,no
+ORD-10999,2025-04-28,South East,Pallet Wrap,15,11.80,0.10,Online Retailer,no
+ORD-11000,2025-12-24,London,Bubble Wrap Roll,5,15.23,0.00,Small Business,no
+ORD-11001,2025-06-29,Scotland,Corrugated Box S,5,0.85,0.15,Small Business,no
+ORD-11002,2025-01-07,LONDON,Corrugated Box M,50,1.20,0.10,Small Business,no
+ORD-11003,2025-06-09,North East,Pallet Wrap,10,11.80,0.15,Public Sector,no
+ORD-11004,2025-07-15,London,Corrugated Box S,500,0.89,0.10,Enterprise,no
+ORD-11005,2025-04-04,South West,Pallet Wrap,1,11.80,0.20,Small Business,no
+ORD-11006,2025-07-30,south east,Void Fill Paper,30,10.40,0.20,Online Retailer,no
+ORD-11007,2025-08-03,North West,Bubble Wrap Roll,1,15.23,0.00,Small Business,no
+ORD-11008,2025-02-23,South East,Corrugated Box S,20,0.85,0.00,Small Business,no
+ORD-11009,2025-11-29,North West,Packing Tape,50,2.52,0.10,Enterprise,no
+ORD-11010,2025-11-06,London,Corrugated Box S,20,0.89,0.20,Small Business,no
+ORD-11011,2025-12-14,South West,Packing Tape,2,2.52,0.05,Small Business,no
+ORD-11012,2025-06-27,south east,Corrugated Box L,50,1.75,0.00,Public Sector,no
+ORD-11013,2025-11-06,South East,Bubble Wrap Roll,5,15.23,0.00,Online Retailer,no
+ORD-11014,2025-11-19,London,Corrugated Box S,250,0.89,0.10,Enterprise,no
+ORD-11015,2025-07-16,Midlands,Label Roll,30,6.56,0.00,Online Retailer,no
+ORD-11016,2025-12-03,North East,Corrugated Box S,100,0.89,0.00,Online Retailer,no
+ORD-11017,2025-05-02,Scotland,Corrugated Box M,100,1.20,0.00,Enterprise,yes
+ORD-11018,2025-06-04,Scotland,Bubble Wrap Roll,1,14.50,0.00,Small Business,no
+ORD-11019,2025-11-28,London,Corrugated Box S,50,0.89,0.00,Online Retailer,yes
+ORD-11020,2025-08-11,South West,Corrugated Box M,20,1.26,0.00,Small Business,no
+ORD-11021,2025-09-04,Midlands,Label Roll,1,6.56,0.00,Public Sector,no
+ORD-11022,2025-09-11,Midlands,Label Roll,1,6.56,0.00,Small Business,no
+ORD-11023,2025-04-10,North West,Void Fill Paper,5,9.90,0.00,Small Business,no
+ORD-11024,2025-07-03,South West,Corrugated Box M,300,1.26,0.00,Online Retailer,no
+ORD-11025,2025-07-16,Wales,Corrugated Box L,100,1.84,0.10,Enterprise,no
+ORD-11026,2025-05-03,North West,Corrugated Box M,10,1.20,0.00,Small Business,no
+ORD-11027,2025-01-10,North East,Void Fill Paper,5,9.90,0.15,Public Sector,no
+ORD-11028,2025-06-25,North West,Void Fill Paper,2,9.90,0.00,Small Business,no
+ORD-11029,2025-02-28,Midlands,Corrugated Box S,300,0.85,0.10,Online Retailer,no
+ORD-11030,2025-03-03,South East,Corrugated Box L,5,1.75,0.05,Small Business,no
+ORD-11031,2025-09-07,Midlands,Corrugated Box M,150,1.26,0.15,Online Retailer,no
+ORD-11032,2025-05-02,S. East,Bubble Wrap Roll,10,14.50,0.20,Enterprise,no
+ORD-11033,2025-11-28,North East,Bubble Wrap Roll,5,15.23,0.10,Public Sector,no
+ORD-11034,2025-11-24,London,Corrugated Box M,200,1.26,0.10,Enterprise,no
+ORD-11035,2025-03-14,South East,Bubble Wrap Roll,5,14.50,0.00,Small Business,no
+ORD-11036,2025-04-16,Scotland,Corrugated Box S,20,0.85,0.00,Online Retailer,no
+ORD-11037,2025-04-30,London,Corrugated Box M,50,1.20,0.10,Enterprise,no
+ORD-11038,2025-11-19,London,Corrugated Box S,50,0.89,0.00,Online Retailer,no
+ORD-11039,2025-12-23,London,Void Fill Paper,1,10.40,0.00,Small Business,no
+ORD-11040,2025-05-03,London,Packing Tape,50,2.40,0.00,Enterprise,no
+ORD-11041,2025-03-06,Midlands,Corrugated Box M,100,1.20,0.00,Online Retailer,no
+ORD-11042,2025-07-19,South East,Corrugated Box S,50,0.89,0.00,Public Sector,no
+ORD-11043,2025-11-05,North East,Packing Tape,20,2.52,0.00,Small Business,no
+ORD-11044,2025-05-04,South West,Corrugated Box M,10,1.20,0.10,Small Business,no
+ORD-11045,2025-04-23,Scotland,Packing Tape,150,2.40,0.00,Online Retailer,no
+ORD-11046,2025-08-01,London,Pallet Wrap,20,12.39,0.05,Enterprise,no
+ORD-11047,2025-06-01,Midlands,Corrugated Box M,100,1.20,0.00,Online Retailer,no
+ORD-11048,2025-04-14,Wales,Corrugated Box S,300,0.85,0.00,Online Retailer,no
+ORD-11049,2025-12-12,North West,Corrugated Box M,50,1.26,0.05,Online Retailer,no
+ORD-11050,2025-09-15,North East,Corrugated Box M,10,1.26,0.15,Small Business,no
+ORD-11051,2025-07-13,North West,Void Fill Paper,2,10.40,0.00,Small Business,no
+ORD-11052,2025-03-03,London,Packing Tape,10,2.40,0.00,Small Business,no
+ORD-11053,2025-07-29,North East,Packing Tape,2,2.52,0.05,Small Business,no
+ORD-11054,2025-05-04,London,Corrugated Box S,300,0.85,0.20,Online Retailer,yes
+ORD-11055,2025-10-15,London,Corrugated Box M,100,1.26,0.10,Enterprise,no
+ORD-11056,2025-11-04,South East,Corrugated Box S,1,0.89,0.00,Small Business,no
+ORD-11057,2025-06-23,Midlands,Pallet Wrap,1,11.80,0.20,Public Sector,no
+ORD-11058,2025-11-23,Midlands,Corrugated Box S,20,0.89,0.00,Online Retailer,no
+ORD-11059,2025-11-14,South East,Bubble Wrap Roll,25,15.23,0.00,Enterprise,no
+ORD-11060,2025-01-12,North West,Packing Tape,50,2.40,0.10,Enterprise,no
+ORD-11061,2025-10-27,South West,Corrugated Box L,250,1.84,0.00,Enterprise,no
+ORD-11062,2025-07-06,North East,Label Roll,100,6.56,0.10,Enterprise,no
+ORD-11063,2025-03-17,Wales,Corrugated Box M,500,1.20,0.00,Enterprise,no
+ORD-11064,2025-12-25,South West,Corrugated Box S,100,0.89,0.00,Online Retailer,yes
+ORD-11065,2025-02-09,London,Packing Tape,50,2.40,0.00,Public Sector,no
+ORD-11066,2025-03-05,North East,Corrugated Box M,200,1.20,0.10,Enterprise,no
+ORD-11067,2025-02-27,South West,Packing Tape,5,2.40,0.10,Small Business,no
+ORD-11068,2025-09-02,London,Packing Tape,50,2.52,0.10,Enterprise,no
+ORD-11069,2025-10-29,North West,Packing Tape,25,2.52,0.00,Public Sector,no
+ORD-11070,2025-01-31,North East,Corrugated Box S,50,0.85,0.10,Online Retailer,no
+ORD-11071,2025-06-22,South West,Pallet Wrap,5,11.80,0.00,Online Retailer,no
+ORD-11072,2025-03-28,Wales,Pallet Wrap,1,11.80,0.05,Small Business,no
+ORD-11073,2025-03-29,South East,Corrugated Box M,200,1.20,0.05,Enterprise,no
+ORD-11074,2025-10-04,London,Void Fill Paper,10,10.40,0.20,Public Sector,no
+ORD-11075,2025-01-22,North West,Packing Tape,10,2.40,0.00,Small Business,no
+ORD-11076,2025-10-22,South West,Corrugated Box M,200,1.26,0.10,Enterprise,no
+ORD-11077,2025-02-24,Midlands ,Void Fill Paper,1,9.90,0.00,Small Business,no
+ORD-11078,2025-06-30,Midlands,Corrugated Box S,200,0.85,0.10,Enterprise,no
+ORD-11079,2025-11-01,Wales,Void Fill Paper,5,10.40,0.10,Enterprise,no
+ORD-11080,2025-03-06,South East,Corrugated Box S,25,0.85,0.00,Small Business,no
+ORD-11081,2025-04-06,North East,Corrugated Box S,50,0.85,0.00,Online Retailer,no
+ORD-11082,2025-09-02,North West,Corrugated Box S,100,0.89,0.05,Public Sector,no
+ORD-11083,2025-01-19,London,Bubble Wrap Roll,1,14.50,0.00,Public Sector,no
+ORD-11084,2025-01-24,Midlands,Packing Tape,10,2.40,0.00,Small Business,no
+ORD-11085,2025-06-28,North West,Corrugated Box S,10,0.85,0.20,Small Business,no
+ORD-11086,2025-03-13,London,Label Roll,2,6.25,0.05,Small Business,no
+ORD-11087,2025-04-06,North East,Pallet Wrap,2,11.80,0.20,Small Business,no
+ORD-11088,2025-04-01,North East,Pallet Wrap,5,11.80,0.15,Small Business,no
+ORD-11089,2025-08-29,Midlands,Pallet Wrap,5,12.39,0.10,Small Business,no
+ORD-11090,2025-09-16,North East,Corrugated Box L,10,1.84,0.05,Small Business,no
+ORD-11091,2025-06-11,North East,Corrugated Box S,1000,0.85,0.15,Enterprise,no
+ORD-11092,2025-09-05,Midlands,Packing Tape,25,2.52,0.00,Public Sector,no
+ORD-11093,2025-02-26,London,Corrugated Box S,20,0.85,0.10,Online Retailer,no
+ORD-11094,2025-03-22,Scotland,Pallet Wrap,10,11.80,0.05,Online Retailer,no
+ORD-11095,2025-10-07,London,Corrugated Box S,1000,0.89,0.15,Enterprise,no
+ORD-11096,2025-10-10,London,Corrugated Box M,5,1.26,0.00,Small Business,no
+ORD-11097,2025-08-22,North West,Corrugated Box M,5,1.26,0.00,Small Business,no
+ORD-11098,2025-08-03,South East,Corrugated Box M,300,1.26,0.05,Online Retailer,yes
+ORD-11099,2025-12-08,London,Bubble Wrap Roll,50,15.23,0.10,Enterprise,no
+ORD-11100,2025-06-22,South West,Packing Tape,5,2.40,0.00,Small Business,no
+ORD-11101,2025-03-29,North West,Corrugated Box S,10,0.85,0.00,Public Sector,no
+ORD-11102,2025-08-18,Midlands,Void Fill Paper,2,10.40,0.10,Online Retailer,yes
+ORD-11103,2025-02-25,Scotland,Corrugated Box M,5,1.20,0.15,Small Business,no
+ORD-11104,2025-11-01,London,Corrugated Box M,1,1.26,0.10,Small Business,no
+ORD-11105,2025-11-01,South East,Label Roll,1,6.56,0.20,Small Business,no
+ORD-11106,2025-02-19,London,Corrugated Box M,2,1.20,0.00,Small Business,yes
+ORD-11107,2025-01-09,Midlands,Corrugated Box S,100,0.85,0.00,Online Retailer,no
+ORD-11108,2025-09-28,Midlands,Void Fill Paper,5,10.40,0.15,Small Business,no
+ORD-11109,2025-05-27,Scotland,Corrugated Box L,5,1.75,0.00,Small Business,no
+ORD-11110,2025-10-08,South East,Corrugated Box S,1000,0.89,0.10,Enterprise,no
+ORD-11111,2025-11-13,South East,Label Roll,50,6.56,0.10,Enterprise,no
+ORD-11112,2025-10-26,South West,Label Roll,1,6.56,0.00,Small Business,no
+ORD-11113,2025-12-19,South West,Void Fill Paper,1,10.40,0.05,Small Business,no
+ORD-11114,2025-10-23,London,Pallet Wrap,5,12.39,0.10,Online Retailer,no
+ORD-11115,2025-04-03,South West,Corrugated Box S,10,0.85,0.20,Public Sector,no
+ORD-11116,2025-03-23,Midlands,Corrugated Box S,1000,0.85,0.05,Enterprise,yes
+ORD-11117,2025-10-09,South East,Corrugated Box S,10,0.89,0.05,Small Business,no
+ORD-11118,2025-12-13,South West,Packing Tape,5,2.52,0.00,Small Business,no
+ORD-11119,2025-12-12,North West,Bubble Wrap Roll,10,15.23,0.00,Online Retailer,no
+ORD-11120,2025-12-31,Scotland,Corrugated Box S,10,0.89,0.00,Public Sector,no
+ORD-11121,2025-04-21,South East,Corrugated Box M,10,1.20,0.00,Small Business,no
+ORD-11122,2025-11-26,London,Corrugated Box S,50,0.89,0.15,Public Sector,no
+ORD-11123,2025-10-07,South East,Corrugated Box S,20,0.89,0.05,Online Retailer,no
+ORD-11124,2025-07-04,Midlands,Corrugated Box S,100,0.89,0.00,Online Retailer,no
+ORD-11125,2025-11-23,South East,Pallet Wrap,10,12.39,0.00,Online Retailer,no
+ORD-11126,2025-12-06,Midlands,Corrugated Box S,150,0.89,0.00,Online Retailer,no
+ORD-11127,2025-11-19,Scotland,Bubble Wrap Roll,25,15.23,0.05,Enterprise,no
+ORD-11128,2025-07-07,London,Packing Tape,5,2.52,0.10,Small Business,no
+ORD-11129,2025-01-07,North East,Corrugated Box M,5,1.20,0.10,Small Business,no
+ORD-11130,2025-08-03,South East,Corrugated Box L,1,1.84,0.10,Small Business,no
+ORD-11131,2025-03-21,South East,Packing Tape,100,2.40,0.10,Online Retailer,no
+ORD-11132,2025-12-23,South West,Packing Tape,1,2.52,0.00,Small Business,no
+ORD-11133,2025-12-29,North East,Packing Tape,10,2.52,0.05,Small Business,no
+ORD-11134,2025-05-13,Scotland,Label Roll,10,6.25,0.05,Public Sector,no
+ORD-11135,2025-12-10,London,Corrugated Box S,50,0.89,0.00,Small Business,no
+ORD-11136,2025-10-01,South West,Pallet Wrap,2,12.39,0.10,Online Retailer,no
+ORD-11137,2025-09-22,South West,Packing Tape,500,2.52,0.10,Enterprise,no
+ORD-11138,2025-02-06,South East,Void Fill Paper,2,9.90,0.10,Small Business,no
+ORD-11139,2025-05-24,South East,Bubble Wrap Roll,10,14.50,0.20,Public Sector,no
+ORD-11140,2025-07-26,South East,Pallet Wrap,1,12.39,0.00,Small Business,no
+ORD-11141,2025-07-06,Midlands,Void Fill Paper,10,10.40,0.20,Enterprise,no
+ORD-11142,2025-12-10,Midlands,Corrugated Box M,25,1.26,0.05,Small Business,no
+ORD-11143,2025-03-09,North West,Corrugated Box S,150,0.85,0.00,Online Retailer,no
+ORD-11144,2025-02-24,South East,Corrugated Box L,1,1.75,0.00,Small Business,no
+ORD-11145,2025-12-01,South East,Corrugated Box M,10,1.26,0.00,Public Sector,no
+ORD-11146,2025-06-12,Scotland,Bubble Wrap Roll,1,14.50,0.00,Small Business,no
+ORD-11147,2025-11-08,London,Void Fill Paper,2,10.40,0.00,Public Sector,no
+ORD-11148,2025-09-02,London,Corrugated Box L,20,1.84,0.05,Small Business,no
+ORD-11149,2025-05-22,North East,Label Roll,2,6.25,0.00,Online Retailer,no
+ORD-11150,2025-07-22,North West,Label Roll,5,6.56,0.05,Public Sector,no
+ORD-11151,2025-07-17,North East,Corrugated Box M,10,1.26,0.20,Public Sector,no
+ORD-11152,2025-12-25,Midlands,Corrugated Box L,20,1.84,0.05,Small Business,no
+ORD-11153,2025-12-03,London,Corrugated Box M,10,1.26,0.10,Public Sector,no
+ORD-11154,2025-05-16,London,Label Roll,1,6.25,0.00,Small Business,no
+ORD-11155,2025-09-21,South East,Corrugated Box M,20,1.26,0.00,Online Retailer,no
+ORD-11156,2025-11-01,South West,Corrugated Box L,2,1.84,0.00,Small Business,no
+ORD-11157,2025-10-15,Wales,Bubble Wrap Roll,5,15.23,0.00,Online Retailer,no
+ORD-11158,2025-06-07,North East,Label Roll,1,6.25,0.05,Small Business,no
+ORD-11159,2025-10-10,midlands,Pallet Wrap,50,12.39,0.15,Enterprise,no
+ORD-11160,2025-05-28,South East,Packing Tape,100,2.40,0.00,Online Retailer,no
+ORD-11161,2025-01-04,London,Corrugated Box S,20,0.85,0.00,Online Retailer,no
+ORD-11162,2025-10-30,Midlands,Label Roll,1,6.56,0.00,Small Business,no
+ORD-11163,2025-01-24,North East,Corrugated Box S,1,0.85,0.15,Small Business,no
+ORD-11164,2025-02-04,South East,Pallet Wrap,2,11.80,0.05,Small Business,no
+ORD-11165,2025-01-26,London,Corrugated Box S,100,0.85,0.05,Public Sector,no
+ORD-11166,2025-01-12,North West,Void Fill Paper,1,9.90,0.10,Public Sector,no
+ORD-11167,2025-07-25,South East,Corrugated Box L,10,1.84,0.00,Public Sector,no
+ORD-11168,2025-03-09,South East,Bubble Wrap Roll,5,14.50,0.00,Public Sector,no
+ORD-11169,2025-01-24,Midlands,Packing Tape,500,2.40,0.00,Enterprise,no
+ORD-11170,2025-09-29,North West,Corrugated Box M,100,1.26,0.00,Public Sector,no
+ORD-11171,2025-03-26,Midlands,Corrugated Box M,10,1.20,0.10,Small Business,no
+ORD-11172,2025-12-18,London,Corrugated Box S,1000,0.89,0.10,Enterprise,no
+ORD-11173,2025-10-22,Scotland,Corrugated Box M,50,1.26,0.00,Online Retailer,no
+ORD-11174,2025-06-03,Midlands,Corrugated Box L,20,1.75,0.05,Small Business,no
+ORD-11175,2025-12-31,North East,Corrugated Box L,1,1.84,0.00,Small Business,no
+ORD-11176,2025-10-13,South West,Packing Tape,1000,2.52,0.10,Enterprise,no
+ORD-11177,2025-05-17,Midlands,Bubble Wrap Roll,1,14.50,0.05,Small Business,no
+ORD-11178,2025-12-31,London,Corrugated Box L,2,1.84,0.00,Small Business,yes
+ORD-11179,2025-02-18,South West,Bubble Wrap Roll,10,14.50,0.10,Enterprise,no
+ORD-11180,2025-07-13,South West,Pallet Wrap,2,12.39,0.00,Small Business,no
+ORD-11181,2025-09-03,South East,Pallet Wrap,5,12.39,0.10,Small Business,no
+ORD-11182,2025-12-26,Midlands,Packing Tape,50,2.52,0.15,Public Sector,no
+ORD-11183,2025-03-18,North East,Corrugated Box L,25,1.75,0.15,Small Business,no
+ORD-11184,2025-11-30,London,Bubble Wrap Roll,10,15.23,0.00,Public Sector,no
+ORD-11185,2025-06-03,South West,Label Roll,10,6.25,0.05,Enterprise,yes
+ORD-11186,2025-05-06,Midlands,Corrugated Box S,50,0.85,0.00,Public Sector,no
+ORD-11187,2025-02-14,Midlands,Pallet Wrap,30,11.80,0.00,Online Retailer,no
+ORD-11188,2025-01-30,London,Corrugated Box L,2,1.75,0.10,Small Business,no
+ORD-11189,2025-11-03,South East,Corrugated Box L,50,1.84,0.00,Online Retailer,no
+ORD-11190,2025-07-29,South West,Corrugated Box M,50,1.26,0.20,Public Sector,no
+ORD-11191,2025-11-24,London,Corrugated Box L,100,1.84,0.00,Online Retailer,no
+ORD-11192,2025-02-18,South West,Corrugated Box M,2,1.20,0.00,Small Business,no
+ORD-11193,2025-07-02,London,Void Fill Paper,1,10.40,0.05,Small Business,no
+ORD-11194,2025-04-10,North West,Packing Tape,50,2.40,0.20,Enterprise,no
+ORD-11195,2025-11-23,Wales,Void Fill Paper,5,10.40,0.10,Enterprise,no
+ORD-11196,2025-11-04,North West,Corrugated Box M,10,1.26,0.10,Public Sector,no
+ORD-11197,2025-11-06,South East,Corrugated Box S,25,0.89,0.20,Public Sector,no
+ORD-11198,2025-11-30,South East,Bubble Wrap Roll,10,15.23,0.00,Online Retailer,no
+ORD-11199,2025-06-17,South East,Corrugated Box M,300,1.20,0.10,Online Retailer,no
+ORD-11200,2025-12-12,North West,Corrugated Box L,200,1.84,0.10,Enterprise,no
+ORD-11201,2025-04-26,North West,Bubble Wrap Roll,1,14.50,0.05,Small Business,no
+ORD-11202,2025-11-12,South East,Bubble Wrap Roll,5,15.23,0.05,Online Retailer,no
+ORD-11203,2025-11-09,Midlands,Corrugated Box M,300,1.26,0.05,Online Retailer,no
+ORD-11204,2025-10-28,South East,Corrugated Box M,100,1.26,0.15,Online Retailer,no
+ORD-11205,2025-02-05,South West,Bubble Wrap Roll,2,14.50,0.00,Public Sector,no
+ORD-11206,2025-01-11,London,Label Roll,30,6.25,0.20,Online Retailer,no
+ORD-11207,2025-12-31,London,Corrugated Box L,20,1.84,0.05,Small Business,no
+ORD-11208,2025-01-13,North West,Label Roll,5,6.25,0.20,Online Retailer,no
+ORD-11209,2025-09-17,London,Corrugated Box M,100,1.26,0.00,Public Sector,no
+ORD-11210,2025-12-13,London,Label Roll,10,6.56,0.15,Public Sector,no
+ORD-11211,2025-03-01,South West,Pallet Wrap,15,11.80,0.10,Online Retailer,yes
+ORD-11212,2025-06-30,London,Corrugated Box S,50,0.85,0.00,Online Retailer,no
+ORD-11213,2025-03-05,London,Corrugated Box L,100,1.75,0.20,Online Retailer,no
+ORD-11214,2025-02-25,South East,Corrugated Box M,2,1.20,0.20,Small Business,no
+ORD-11215,2025-12-19,London,Label Roll,1,6.56,0.00,Small Business,no
+ORD-11216,2025-03-07,South East,Corrugated Box M,150,1.20,0.05,Online Retailer,no
+ORD-11217,2025-09-13,South West,Corrugated Box L,25,1.84,0.05,Small Business,no
+ORD-11218,2025-01-30,London,Corrugated Box S,10,0.85,0.10,Public Sector,no
+ORD-11219,2025-04-28,London,Corrugated Box S,5,0.85,0.05,Small Business,no
+ORD-11220,2025-11-02,South West,Packing Tape,20,2.52,0.10,Online Retailer,no
+ORD-11221,2025-11-23,North West,Packing Tape,20,2.52,0.05,Small Business,no
+ORD-11222,2025-05-31,South West,Corrugated Box L,2,1.75,0.05,Small Business,no
+ORD-11223,2025-09-20,London,Corrugated Box S,5,0.89,0.00,Small Business,no
+ORD-11224,2025-12-10,North West,Bubble Wrap Roll,15,15.23,0.00,Online Retailer,no
+ORD-11225,2025-12-15,South West,Bubble Wrap Roll,2,15.23,0.10,Online Retailer,no
+ORD-11226,2025-05-11,London,Label Roll,1,6.25,0.00,Small Business,no
+ORD-11227,2025-07-15,Midlands,Corrugated Box S,300,0.89,0.05,Online Retailer,no
+ORD-11228,2025-10-20,North East,Label Roll,25,6.56,0.10,Enterprise,no
+ORD-11229,2025-09-06,Wales,Bubble Wrap Roll,1,15.23,0.10,Small Business,yes
+ORD-11230,2025-10-26,Scotland,Label Roll,2,6.56,0.15,Public Sector,no
+ORD-11231,2025-04-26,London,Corrugated Box S,50,0.85,0.20,Enterprise,no
+ORD-11232,2025-06-02,South East,Void Fill Paper,10,9.90,0.20,Enterprise,no
+ORD-11233,2025-12-14,Scotland,Corrugated Box S,25,0.89,0.00,Public Sector,no
+ORD-11234,2025-07-06,South East,Bubble Wrap Roll,1,15.23,0.10,Small Business,no
+ORD-11235,2025-08-31,South East,Label Roll,1,6.56,0.00,Small Business,no
+ORD-11236,2025-11-11,Midlands,Corrugated Box L,10,1.84,0.15,Small Business,yes
+ORD-11514,2025-05-30,Midlands,Corrugated Box S,25,0.85,0.00,Public Sector,no
+ORD-11237,2025-03-27,London,Pallet Wrap,2,11.80,0.00,Online Retailer,no
+ORD-11238,2025-12-27,London,Corrugated Box S,20,0.89,0.00,Small Business,no
+ORD-11239,2025-10-22,South East,Corrugated Box L,2,1.84,0.15,Small Business,no
+ORD-11240,2025-01-30,London,Corrugated Box S,25,0.85,0.00,Small Business,no
+ORD-11241,2025-07-29,Wales,Corrugated Box L,2,1.84,0.15,Small Business,no
+ORD-11242,2025-07-11,Midlands,Pallet Wrap,1,12.39,0.05,Small Business,no
+ORD-11243,2025-09-17,North West,Corrugated Box S,5,0.89,0.00,Small Business,no
+ORD-11244,2025-08-29,South East,Label Roll,1,6.56,0.05,Public Sector,no
+ORD-11245,2025-07-29,South West,Corrugated Box L,25,1.84,0.05,Public Sector,no
+ORD-11246,2025-05-24,North West,Corrugated Box M,20,1.20,0.15,Small Business,no
+ORD-11247,2025-07-26,South West,Corrugated Box M,50,1.26,0.15,Online Retailer,no
+ORD-11248,2025-06-20,South East,Pallet Wrap,15,11.80,0.00,Online Retailer,yes
+ORD-11249,2025-05-25,South East,Corrugated Box M,5,1.20,0.15,,no
+ORD-11250,2025-09-24,South West,Corrugated Box L,1,1.84,0.05,Small Business,no
+ORD-11251,2025-11-25,South West,Corrugated Box M,100,1.26,0.00,Online Retailer,no
+ORD-11252,2025-01-23,Wales,Packing Tape,250,2.40,0.00,Enterprise,no
+ORD-11253,2025-12-25,Midlands,Bubble Wrap Roll,2,15.23,0.05,Small Business,no
+ORD-11254,2025-08-31,North West,Corrugated Box M,50,1.26,0.10,Enterprise,no
+ORD-11255,2025-12-22,South East,Void Fill Paper,1,10.40,0.00,Small Business,no
+ORD-11256,2025-06-21,South East,Corrugated Box S,50,0.85,0.00,Small Business,no
+ORD-11257,2025-10-21,North West,Corrugated Box S,50,0.89,0.15,Online Retailer,no
+ORD-11258,2025-11-20,london,Corrugated Box M,50,1.26,0.00,Online Retailer,no
+ORD-11259,2025-12-06,Midlands,Corrugated Box M,25,1.26,0.00,Public Sector,no
+ORD-11260,2025-05-09,Midlands,Corrugated Box L,2,1.75,0.00,Small Business,no
+ORD-11261,2025-09-21,London,Bubble Wrap Roll,2,15.23,0.10,Small Business,no
+ORD-11262,2025-10-26,Midlands,Label Roll,1,6.56,0.00,Small Business,no
+ORD-11263,2025-07-21,London,Pallet Wrap,5,12.39,0.05,Public Sector,no
+ORD-11264,2025-12-11,London,Void Fill Paper,1,10.40,0.15,Small Business,no
+ORD-11265,2025-04-24,Midlands,Corrugated Box L,25,1.75,0.15,Public Sector,no
+ORD-11266,2025-09-23,South West,Corrugated Box S,2,0.89,0.00,Small Business,no
+ORD-11267,2025-08-22,Midlands,Label Roll,1,6.56,0.00,Public Sector,no
+ORD-11268,2025-02-25,North West,Void Fill Paper,10,9.90,0.10,Public Sector,no
+ORD-11269,2025-11-07,London,Corrugated Box M,-3,1.26,0.10,Enterprise,yes
+ORD-11270,2025-01-29,North West,Corrugated Box S,150,0.85,0.10,Online Retailer,no
+ORD-11271,2025-03-07,Scotland,Packing Tape,50,2.40,0.10,Online Retailer,no
+ORD-11272,2025-12-28,London,Corrugated Box M,25,1.26,0.05,Small Business,no
+ORD-11273,2025-10-21,London,Corrugated Box M,100,1.26,0.10,Public Sector,no
+ORD-11274,2025-11-14,North East,Corrugated Box M,25,1.26,0.10,Small Business,yes
+ORD-11275,2025-07-02,London,Packing Tape,20,2.52,0.15,Online Retailer,no
+ORD-11276,2025-04-24,Scotland,Corrugated Box S,250,0.85,0.10,Enterprise,no
+ORD-11277,2025-04-27,London,Corrugated Box S,100,0.85,0.05,Enterprise,no
+ORD-11278,2025-09-17,Midlands,Corrugated Box M,2,1.26,0.00,Small Business,no
+ORD-11279,2025-03-28,Wales,Bubble Wrap Roll,5,14.50,0.00,Small Business,no
+ORD-11280,2025-09-27,South East,Bubble Wrap Roll,100,15.23,0.00,Enterprise,no
+ORD-11281,2025-01-01,South West,Corrugated Box M,25,1.20,0.10,Public Sector,no
+ORD-11282,2025-10-25,Wales,Packing Tape,100,2.52,0.10,Enterprise,no
+ORD-11283,2025-06-13,London,Corrugated Box S,100,0.85,0.10,Enterprise,no
+ORD-11284,2025-10-30,London,Packing Tape,1,2.52,0.00,Small Business,no
+ORD-11285,2025-11-27,Midlands,Corrugated Box L,2,1.84,0.00,Small Business,no
+ORD-11286,2025-09-26,London,Corrugated Box M,150,1.26,0.00,Online Retailer,no
+ORD-11287,2025-01-03,Midlands,Corrugated Box M,50,1.20,0.15,Small Business,no
+ORD-11288,2025-02-06,Wales,Corrugated Box S,10,0.85,0.10,Small Business,no
+ORD-11289,2025-01-02,North West,Corrugated Box L,5,1.75,0.15,Small Business,no
+ORD-11290,2025-08-22,London,Corrugated Box S,200,0.89,0.05,Enterprise,no
+ORD-11291,2025-11-11,South East,Void Fill Paper,5,10.40,0.15,Online Retailer,no
+ORD-11292,2025-02-15,Midlands,Void Fill Paper,2,9.90,0.05,Public Sector,no
+ORD-11293,2025-11-25,South East,Corrugated Box S,1,0.89,0.10,Small Business,no
+ORD-11294,2025-07-16,South East,Packing Tape,50,2.52,0.05,Public Sector,no
+ORD-11295,2025-01-17,London,Packing Tape,150,2.40,0.00,Online Retailer,yes
+ORD-11296,2025-08-08,Scotland,Bubble Wrap Roll,10,15.23,0.15,Online Retailer,no
+ORD-11297,2025-02-02,South West,Bubble Wrap Roll,1,14.50,0.10,Small Business,no
+ORD-11298,2025-10-17,North East,Bubble Wrap Roll,1,15.23,0.05,Public Sector,no
+ORD-11299,2025-08-30,North East,Corrugated Box L,10,1.84,0.20,Public Sector,no
+ORD-11300,2025-12-04,London,Bubble Wrap Roll,1,15.23,0.10,Small Business,no
+ORD-11301,2025-02-15,Scotland,Corrugated Box M,50,1.20,0.15,Online Retailer,no
+ORD-11302,2025-06-30,South East,Corrugated Box S,100,0.85,0.05,Online Retailer,no
+ORD-11303,2025-12-07,South East,Corrugated Box S,5,0.89,0.15,Small Business,no
+ORD-11304,2025-11-16,Scotland,Corrugated Box S,150,0.89,0.05,Online Retailer,no
+ORD-11305,2025-03-02,South West,Packing Tape,2,2.40,0.00,Small Business,no
+ORD-11306,2025-09-21,North East,Label Roll,2,6.56,0.00,Online Retailer,no
+ORD-11307,2025-10-08,London,Corrugated Box M,1000,1.26,0.15,Enterprise,no
+ORD-11308,2025-09-16,South West,Corrugated Box S,25,0.89,0.00,Small Business,no
+ORD-11309,2025-01-11,South West,Corrugated Box M,2,1.20,0.00,Small Business,no
+ORD-11310,2025-10-24,Midlands,Pallet Wrap,1,12.39,0.05,Small Business,no
+ORD-11311,2025-11-29,London,Void Fill Paper,2,10.40,0.20,Public Sector,no
+ORD-11312,2025-01-28,London,Void Fill Paper,30,9.90,0.00,Online Retailer,no
+ORD-11313,2025-09-27,London,Packing Tape,100,2.52,0.15,Public Sector,no
+ORD-11314,2025-03-27,London,Corrugated Box L,150,1.75,0.00,Online Retailer,no
+ORD-11315,2025-09-09,Scotland,Packing Tape,20,2.52,0.05,Small Business,no
+ORD-11316,2025-08-08,Midlands,Packing Tape,10,2.52,0.15,Public Sector,no
+ORD-11317,2025-06-10,London,Corrugated Box L,50,1.75,0.10,Online Retailer,no
+ORD-11318,2025-04-29,North West,Pallet Wrap,2,11.80,0.00,Small Business,no
+ORD-11319,2025-08-16,Scotland,Pallet Wrap,1,12.39,0.15,Small Business,no
+ORD-11320,2025-10-05,North East,Corrugated Box S,300,0.89,0.05,Online Retailer,yes
+ORD-11321,2025-01-27,Midlands,Label Roll,2,6.25,0.20,Online Retailer,no
+ORD-11322,2025-05-19,North West,Corrugated Box S,250,0.85,0.10,Enterprise,no
+ORD-11323,2025-10-06,South East,Pallet Wrap,50,12.39,0.00,Enterprise,no
+ORD-11324,2025-05-14,north east,Corrugated Box M,1000,1.20,0.10,Enterprise,no
+ORD-11325,2025-07-28,Scotland,Packing Tape,200,2.52,0.10,Enterprise,no
+ORD-11326,2025-06-26,London,Void Fill Paper,1,9.90,0.05,Small Business,no
+ORD-11327,2025-03-03,South East,Packing Tape,1000,2.40,0.10,Enterprise,no
+ORD-11328,2025-10-11,London,Corrugated Box M,50,1.26,0.00,Small Business,no
+ORD-11329,2025-06-13,North West,Corrugated Box S,200,0.85,0.10,Enterprise,no
+ORD-11330,2025-09-10,South East,Corrugated Box L,25,1.84,0.10,Small Business,no
+ORD-11331,2025-11-26,North West,Corrugated Box S,2,0.89,0.10,Small Business,no
+ORD-11332,2025-01-11,North West,Label Roll,5,6.25,,Enterprise,no
+ORD-11333,2025-09-06,London,Corrugated Box M,100,1.26,0.15,Online Retailer,no
+ORD-11334,2025-02-24,London,Corrugated Box S,5,0.85,0.00,Small Business,no
+ORD-11335,2025-02-24,Scotland,Corrugated Box S,250,0.85,0.00,Enterprise,no
+ORD-11336,2025-10-06,London,Corrugated Box S,5,0.89,0.00,Small Business,no
+ORD-11337,2025-10-26,London,Void Fill Paper,100,10.40,0.00,Enterprise,no
+ORD-11338,2025-10-14,Wales,Packing Tape,150,2.52,0.00,Online Retailer,no
+ORD-11339,2025-04-03,North West,Corrugated Box S,50,0.85,0.05,Enterprise,no
+ORD-11340,2025-11-18,Midlands,Corrugated Box L,25,1.84,0.00,Small Business,no
+ORD-11341,2025-10-23,Midlands,Label Roll,5,6.56,0.10,Small Business,no
+ORD-11342,2025-11-02,London,Corrugated Box S,100,0.89,0.00,Online Retailer,no
+ORD-11343,2025-09-16,Scotland,Corrugated Box S,5,0.89,0.10,Small Business,no
+ORD-11344,2025-12-03,North East,Void Fill Paper,100,10.40,0.00,Enterprise,no
+ORD-11345,2025-04-29,London,Corrugated Box M,50,1.20,0.10,Public Sector,no
+ORD-11346,2025-09-28,South East,Corrugated Box L,250,1.84,0.15,Enterprise,no
+ORD-11347,2025-11-06,Scotland,Corrugated Box M,50,1.26,0.10,Online Retailer,no
+ORD-11348,2025-12-05,South East,Label Roll,50,6.56,0.10,Enterprise,no
+ORD-11349,2025-08-24,London,Pallet Wrap,1,12.39,0.10,Small Business,no
+ORD-11350,2025-08-25,London,Corrugated Box M,10,1.26,0.05,Public Sector,no
+ORD-11351,2025-05-28,North West,Bubble Wrap Roll,10,14.50,0.00,Public Sector,no
+ORD-11352,2025-03-13,South West,Corrugated Box M,50,1.20,0.05,Public Sector,no
+ORD-11353,2025-01-29,South West,Bubble Wrap Roll,5,14.50,0.05,Enterprise,no
+ORD-11354,2025-08-25,North West,Bubble Wrap Roll,10,15.23,0.00,Public Sector,no
+ORD-11355,2025-09-03,London,Corrugated Box S,200,0.89,0.10,Enterprise,no
+ORD-11356,2025-05-26,South West,Pallet Wrap,1,11.80,0.00,Small Business,no
+ORD-11357,2025-09-08,South East,Packing Tape,150,2.52,0.05,Online Retailer,no
+ORD-11358,2025-12-04,Wales,Corrugated Box L,50,1.84,0.05,Online Retailer,no
+ORD-11359,2025-10-27,South West,Pallet Wrap,5,12.39,0.10,Enterprise,no
+ORD-11360,2025-12-26,London,Corrugated Box M,10,1.26,0.00,Public Sector,no
+ORD-11361,2025-11-07,London,Corrugated Box M,150,1.26,0.00,Online Retailer,no
+ORD-11362,2025-06-21,South West,Packing Tape,50,2.40,0.00,Small Business,no
+ORD-11363,2025-12-11,North West,Pallet Wrap,1,12.39,0.00,Public Sector,no
+ORD-11364,2025-12-19,London,Void Fill Paper,1,10.40,0.00,Small Business,no
+ORD-11365,2025-06-23,North East,Corrugated Box M,20,1.20,0.15,Online Retailer,no
+ORD-11366,2025-03-11,Wales,Corrugated Box S,200,0.85,0.10,Enterprise,no
+ORD-11367,2025-09-24,Scotland,Void Fill Paper,1,10.40,0.00,Small Business,no
+ORD-11368,2025-02-19,South West,Packing Tape,25,2.40,0.05,Public Sector,no
+ORD-11369,2025-06-26,South East,Corrugated Box L,100,1.75,0.10,Enterprise,no
+ORD-11370,2025-11-30,Midlands,Void Fill Paper,30,10.40,0.00,Online Retailer,no
+ORD-11371,2025-09-03,Midlands,Label Roll,15,6.56,0.20,Online Retailer,yes
+ORD-11372,2025-01-08,South East,Corrugated Box S,50,0.85,0.00,Public Sector,no
+ORD-11373,2025-08-01,London,Corrugated Box S,50,0.89,0.10,Enterprise,no
+ORD-11374,2025-08-17,South West,Corrugated Box S,500,0.89,0.10,Enterprise,no
+ORD-11375,2025-09-03,London,Label Roll,5,6.56,0.00,Online Retailer,no
+ORD-11376,2025-07-07,South West,Packing Tape,50,2.52,0.05,Small Business,no
+ORD-11377,2025-11-08,Wales,Corrugated Box S,300,0.89,0.00,Online Retailer,no
+ORD-11378,2025-02-03,Wales,Corrugated Box S,2,0.85,0.10,Small Business,no
+ORD-11379,2025-11-12,Wales,Corrugated Box M,50,1.26,0.05,Small Business,no
+ORD-11380,2025-05-05,North West,Packing Tape,5,2.40,0.00,Small Business,no
+ORD-11381,2025-01-18,South East,Corrugated Box S,100,0.85,0.10,Enterprise,no
+ORD-11382,2025-09-08,Scotland,Corrugated Box L,25,1.84,0.15,Small Business,no
+ORD-11383,2025-12-15,London,Corrugated Box S,300,0.89,0.05,Online Retailer,no
+ORD-11384,2025-11-16,North East,Corrugated Box S,100,0.89,0.10,Enterprise,no
+ORD-11385,2025-10-29,LONDON,Packing Tape,100,2.52,0.05,Online Retailer,yes
+ORD-11386,2025-03-10,Scotland,Void Fill Paper,10,9.90,0.10,Enterprise,no
+ORD-11387,2025-11-26,North West,Corrugated Box M,300,1.26,0.00,Online Retailer,yes
+ORD-11388,2025-09-04,South East,Corrugated Box M,10,1.26,0.00,Small Business,no
+ORD-11389,2025-02-06,North West,Corrugated Box S,1000,0.85,0.10,Enterprise,no
+ORD-11390,2025-01-28,South West,Label Roll,2,6.25,0.15,Online Retailer,no
+ORD-11391,2025-11-01,South West,Corrugated Box L,5,1.84,0.10,Small Business,no
+ORD-11392,2025-07-15,South East,Packing Tape,300,2.52,0.10,Online Retailer,no
+ORD-11393,2025-11-24,London,Corrugated Box L,1,1.84,0.00,Small Business,no
+ORD-11394,2025-06-03,London,Corrugated Box S,250,0.85,0.10,Enterprise,no
+ORD-11395,2025-12-12,Midlands,Corrugated Box S,50,0.89,0.00,Public Sector,no
+ORD-11396,2025-10-31,South East,Corrugated Box S,5,0.89,0.05,Small Business,no
+ORD-11397,2025-11-23,Midlands,Bubble Wrap Roll,25,15.23,,Enterprise,no
+ORD-11398,2025-12-24,S. West,Corrugated Box S,100,0.89,0.00,Public Sector,no
+ORD-11399,2025-09-13,London,Corrugated Box M,25,1.26,0.10,Public Sector,no
+ORD-11400,2025-11-02,London,Void Fill Paper,5,10.40,0.00,Small Business,no
+ORD-11401,2025-02-23,London,Corrugated Box L,150,1.75,0.00,Online Retailer,no
+ORD-11402,2025-07-06,London,Corrugated Box S,500,0.89,0.10,Enterprise,no
+ORD-11403,2025-12-07,South West,Corrugated Box M,50,1.26,0.00,Public Sector,no
+ORD-11404,2025-10-27,South West,Packing Tape,100,2.52,0.00,Enterprise,no
+ORD-11405,2025-11-05,North West,Label Roll,20,6.56,0.10,Enterprise,no
+ORD-11406,2025-01-25,North West,Packing Tape,250,2.40,0.15,Enterprise,no
+ORD-11407,2025-10-26,London,Corrugated Box L,150,1.84,0.05,Online Retailer,no
+ORD-11408,2025-10-10,Midlands,Corrugated Box M,50,1.26,0.00,Small Business,no
+ORD-11409,2025-04-18,London,Packing Tape,10,2.40,,Public Sector,no
+ORD-11410,2025-04-17,North East,Corrugated Box M,1,1.20,0.10,Small Business,no
+ORD-11411,2025-03-29,Midlands,Packing Tape,2,2.40,0.05,Small Business,no
+ORD-11412,2025-03-09,North West,Pallet Wrap,5,11.80,0.20,Enterprise,no
+ORD-11413,2025-05-24,Midlands,Pallet Wrap,5,11.80,0.05,Small Business,no
+ORD-11414,2025-11-24,North West,Corrugated Box S,300,0.89,0.00,Online Retailer,no
+ORD-11415,2025-02-24,South West,Packing Tape,5,2.40,0.00,Small Business,yes
+ORD-11416,2025-02-05,South East,Corrugated Box L,50,1.75,0.05,Small Business,no
+ORD-11417,2025-07-24,North East,Packing Tape,500,2.52,0.10,Enterprise,no
+ORD-11418,2025-10-31,Midlands,Corrugated Box M,300,1.26,0.00,Online Retailer,no
+ORD-11419,2025-01-10,North West,Corrugated Box S,50,0.85,0.00,Online Retailer,no
+ORD-11420,2025-04-02,Midlands,Corrugated Box S,10,0.85,0.05,Small Business,no
+ORD-11421,2025-12-24,London,Corrugated Box S,50,0.89,0.10,Online Retailer,no
+ORD-11422,2025-04-06,Wales,Corrugated Box M,20,1.20,0.00,Online Retailer,no
+ORD-11423,2025-09-03,London,Label Roll,50,6.56,0.10,Enterprise,no
+ORD-11424,2025-02-18,South West,Corrugated Box S,20,0.85,0.00,Small Business,no
+ORD-11425,2025-10-31,Midlands,Label Roll,50,6.56,0.15,Enterprise,no
+ORD-11426,2025-12-29,London,Corrugated Box M,300,1.26,0.00,Online Retailer,no
+ORD-11427,2025-02-09,Wales,Corrugated Box M,50,1.20,0.00,Small Business,no
+ORD-11428,2025-12-19,Midlands,Packing Tape,100,2.52,0.10,Enterprise,no
+ORD-11429,2025-09-26,North West,Label Roll,100,6.56,0.00,Enterprise,yes
+ORD-11430,2025-03-24,South East,Pallet Wrap,15,11.80,0.05,Online Retailer,no
+ORD-11431,2025-12-14,London,Corrugated Box L,100,1.84,0.10,Online Retailer,no
+ORD-11432,2025-12-26,Midlands,Corrugated Box L,50,1.84,0.00,Online Retailer,no
+ORD-11433,2025-09-03,London,Void Fill Paper,15,10.40,0.10,Online Retailer,no
+ORD-11434,2025-07-06,Midlands,Void Fill Paper,1,10.40,0.10,Small Business,no
+ORD-11435,2025-11-28,London,Corrugated Box S,100,0.89,0.00,Online Retailer,no
+ORD-11436,2025-10-21,North West,Corrugated Box M,50,1.26,0.05,Enterprise,no
+ORD-11437,2025-12-30,London,Packing Tape,5,2.52,0.20,Small Business,no
+ORD-11438,2025-05-19,North East,Corrugated Box L,10,1.75,0.00,Small Business,no
+ORD-11439,2025-05-12,Midlands,Corrugated Box S,1000,0.85,0.10,Enterprise,yes
+ORD-11440,2025-02-03,North West,Pallet Wrap,100,11.80,0.10,Enterprise,no
+ORD-11441,2025-02-26,South West,Pallet Wrap,2,11.80,0.10,Small Business,no
+ORD-11442,2025-11-25,North West,Corrugated Box S,2,0.89,0.05,Small Business,no
+ORD-11443,2025-05-02,London,Packing Tape,500,2.40,0.05,Enterprise,no
+ORD-11444,2025-07-31,South East,Corrugated Box M,20,1.26,0.15,Small Business,no
+ORD-11445,2025-04-11,North West,Packing Tape,150,2.40,0.00,Online Retailer,no
+ORD-11446,2025-09-24,Midlands,Corrugated Box M,50,1.26,0.00,Public Sector,no
+ORD-11447,2025-07-23,South East,Label Roll,2,6.56,0.10,Small Business,no
+ORD-11448,2025-08-13,South East,Corrugated Box L,20,1.84,0.05,Online Retailer,yes
+ORD-11449,2025-12-02,Midlands,Corrugated Box S,150,0.89,0.00,Online Retailer,yes
+ORD-11450,2025-11-06,South East,Corrugated Box L,25,1.84,0.00,Public Sector,no
+ORD-11451,2025-09-20,N. East,Label Roll,10,6.56,0.00,Public Sector,no
+ORD-11452,2025-01-23,South East,Corrugated Box M,50,1.20,0.15,Enterprise,no
+ORD-11453,2025-07-29,North West,Void Fill Paper,30,10.40,0.05,Online Retailer,no
+ORD-11454,2025-04-01,Midlands,Label Roll,1,6.25,0.00,Public Sector,no
+ORD-11455,2025-12-23,South East,Bubble Wrap Roll,20,15.23,0.10,Enterprise,no
+ORD-11456,2025-12-26,North West,Corrugated Box S,20,0.89,0.00,Small Business,no
+ORD-11457,2025-09-03,South West,Void Fill Paper,1,10.40,0.00,Small Business,no
+ORD-11458,2025-09-01,South East,Pallet Wrap,2,12.39,0.15,Small Business,no
+ORD-11459,2025-08-05,Midlands,Bubble Wrap Roll,10,15.23,0.00,Online Retailer,no
+ORD-11460,2025-12-17,North West,Corrugated Box S,10,0.89,0.00,Small Business,no
+ORD-11461,2025-11-14,Midlands,Label Roll,5,6.56,0.05,Small Business,no
+ORD-11462,2025-05-26,South East,Corrugated Box S,50,0.85,0.10,Enterprise,no
+ORD-11463,2025-06-09,London,Packing Tape,20,2.40,0.10,Online Retailer,no
+ORD-11464,2025-08-22,North East,Packing Tape,1000,2.52,0.00,Enterprise,no
+ORD-11465,2025-07-11,North East,Label Roll,2,6.56,0.00,Small Business,no
+ORD-11466,2025-01-27,London,Packing Tape,1,2.40,0.10,Small Business,no
+ORD-11467,2025-12-04,London,Corrugated Box S,300,0.89,0.20,Online Retailer,no
+ORD-11468,2025-11-01,South West,Corrugated Box L,100,1.84,0.10,Enterprise,no
+ORD-11469,2025-10-14,South East,Corrugated Box M,100,1.26,0.00,Enterprise,no
+ORD-11470,2025-03-14,North East,Corrugated Box S,300,0.85,0.00,Online Retailer,no
+ORD-11471,2025-02-26,Wales,Corrugated Box S,50,0.85,0.10,Enterprise,no
+ORD-11472,2025-12-05,London,Corrugated Box S,300,0.89,0.00,Online Retailer,no
+ORD-11473,2025-06-18,South East,Corrugated Box L,50,1.75,0.00,Online Retailer,yes
+ORD-11474,2025-12-09,Midlands,Label Roll,10,6.56,0.10,Public Sector,no
+ORD-11475,2025-08-05,South West,Corrugated Box M,100,1.26,0.15,Enterprise,no
+ORD-11476,2025-12-07,South East,Corrugated Box L,100,1.84,0.05,Online Retailer,no
+ORD-11477,2025-07-17,North West,Corrugated Box S,1,0.89,0.05,Small Business,no
+ORD-11478,2025-11-29,North West,Corrugated Box M,250,1.26,0.05,Enterprise,no
+ORD-11479,2025-11-10,North West,Corrugated Box S,100,0.89,0.05,Online Retailer,no
+ORD-11480,2025-05-07,South West,Label Roll,2,6.25,0.00,Small Business,no
+ORD-11481,2025-03-17,South East,Corrugated Box M,10,1.20,0.10,Small Business,no
+ORD-11482,2025-09-08,North West,Corrugated Box M,20,1.26,0.05,Small Business,no
+ORD-11483,2025-04-05,Scotland,Label Roll,1,6.25,0.20,Small Business,no
+ORD-11484,2025-09-09,Wales,Corrugated Box S,2,0.89,0.00,Small Business,no
+ORD-11485,2025-10-28,South East,Label Roll,5,6.56,0.00,Online Retailer,no
+ORD-11486,2025-11-29,North East,Packing Tape,1,2.52,0.00,Small Business,no
+ORD-11487,2025-07-08,Scotland,Corrugated Box M,300,1.26,0.05,Online Retailer,no
+ORD-11488,2025-12-21,London,Corrugated Box M,20,1.26,0.00,Online Retailer,no
+ORD-11489,2025-01-09,London,Corrugated Box L,100,1.75,0.15,Enterprise,no
+ORD-11490,2025-05-05,Wales,Pallet Wrap,30,11.80,0.00,Online Retailer,no
+ORD-11491,2025-05-29,London,Pallet Wrap,10,11.80,0.05,Online Retailer,no
+ORD-11492,2025-02-13,Midlands,Packing Tape,2,2.40,0.00,Small Business,no
+ORD-11493,2025-12-23,Midlands,Corrugated Box M,150,1.26,0.05,Online Retailer,no
+ORD-11494,2025-09-22,South West,Packing Tape,5,2.52,0.20,Small Business,no
+ORD-11495,2025-05-20,North East,Corrugated Box L,200,1.75,0.10,Enterprise,no
+ORD-11496,2025-06-19,North West,Corrugated Box S,20,0.85,0.00,Online Retailer,no
+ORD-11497,2025-07-14,North West,Bubble Wrap Roll,100,15.23,0.10,Enterprise,no
+ORD-11498,2025-12-22,North West,Label Roll,100,6.56,0.00,Enterprise,no
+ORD-11499,2025-10-16,South East,Corrugated Box S,100,0.89,0.00,Enterprise,no
+ORD-11500,2025-07-31,Wales,Corrugated Box L,10,1.84,0.00,Small Business,no
+ORD-11501,2025-07-19,Wales,Corrugated Box L,20,1.84,0.10,Online Retailer,no
+ORD-11502,2025-05-01,South East,Packing Tape,2,2.40,0.10,Small Business,no
+ORD-11503,2025-05-04,Scotland,Packing Tape,150,2.40,0.00,Online Retailer,no
+ORD-11504,2025-03-20,London,Corrugated Box M,2,1.20,0.05,Small Business,no
+ORD-11505,2025-06-11,Midlands,Corrugated Box M,2,1.20,0.05,Small Business,no
+ORD-11506,2025-11-08,Midlands,Corrugated Box S,100,0.89,0.15,Enterprise,no
+ORD-11507,2025-11-29,Midlands,Packing Tape,100,2.52,0.00,Public Sector,no
+ORD-11508,2025-04-17,North West,Corrugated Box S,300,0.85,0.00,Online Retailer,no
+ORD-11509,2025-05-15,North East,Corrugated Box M,100,1.20,0.00,Online Retailer,no
+ORD-11510,2025-04-28,Midlands,Packing Tape,200,2.40,0.20,Enterprise,no
+ORD-11511,2025-12-05,London,Corrugated Box L,100,1.84,0.10,Public Sector,yes
+ORD-11512,2025-10-22,North East,Corrugated Box S,300,0.89,0.10,Online Retailer,no
+ORD-11513,2025-01-28,Midlands,Corrugated Box S,20,0.85,0.00,Small Business,yes
+ORD-11514,2025-05-30,Midlands,Corrugated Box S,25,0.85,0.00,Public Sector,no
+ORD-11515,2025-03-17,North West,Label Roll,1,6.25,0.05,Small Business,no
+ORD-11516,2025-07-11,North West,Packing Tape,500,2.52,0.20,Enterprise,no
+ORD-11517,2025-10-01,Scotland,Packing Tape,50,2.52,0.00,Small Business,no
+ORD-11518,2025-10-29,North East,Pallet Wrap,1,12.39,0.05,Small Business,no
+ORD-11519,2025-09-12,South East,Corrugated Box S,10,0.89,0.10,Public Sector,no
+ORD-11520,2025-07-07,London,Corrugated Box L,250,1.84,0.10,Enterprise,no
+ORD-11521,2025-01-13,Wales,Pallet Wrap,20,11.80,0.20,Enterprise,yes
+ORD-11522,2025-07-18,Wales,Corrugated Box M,250,1.26,0.15,Enterprise,no
+ORD-11523,2025-11-12,South East,Bubble Wrap Roll,5,15.23,0.00,Small Business,no
+ORD-11524,2025-11-20,Midlands,Corrugated Box S,20,0.89,0.00,Small Business,no
+ORD-11525,2025-11-16,London,Corrugated Box M,100,1.26,0.10,Enterprise,no
+ORD-11526,2025-10-30,North West,Packing Tape,100,2.52,0.00,Online Retailer,no
+ORD-11527,2025-06-07,Midlands,Corrugated Box M,20,1.20,0.00,Online Retailer,no
+ORD-11528,2025-09-30,North West,Bubble Wrap Roll,10,15.23,0.20,Online Retailer,no
+ORD-11529,2025-03-11,Midlands,Corrugated Box L,20,1.75,0.00,Online Retailer,no
+ORD-11530,2025-09-18,London,Corrugated Box S,300,0.89,0.00,Online Retailer,no
+ORD-11531,2025-09-10,Midlands,Corrugated Box S,50,0.89,0.00,Small Business,no
+ORD-11532,2025-12-16,North West,Corrugated Box S,25,0.89,0.10,Public Sector,no
+ORD-11533,2025-11-21,Midlands,Packing Tape,50,2.52,0.10,Small Business,no
+ORD-11534,2025-03-06,London,Corrugated Box S,10,0.85,0.00,Small Business,no
+ORD-11535,2025-10-09,Midlands,Corrugated Box S,50,0.89,0.10,,yes
+ORD-11536,2025-11-25,North East,Corrugated Box S,50,0.89,0.00,Small Business,no
+ORD-11537,2025-11-21,London,Corrugated Box M,20,1.26,0.00,Small Business,no
+ORD-11538,2025-09-15,Scotland,Void Fill Paper,2,10.40,0.10,Small Business,no
+ORD-11539,2025-08-26,South East,Corrugated Box M,1,1.26,0.00,Small Business,yes
+ORD-11540,2025-10-04,South West,Corrugated Box M,100,1.26,0.00,Enterprise,no
+ORD-11541,2025-05-04,Midlands,Corrugated Box L,100,1.75,0.15,Public Sector,no
+ORD-11542,2025-08-25,Scotland,Bubble Wrap Roll,50,15.23,0.05,Enterprise,no
+ORD-11543,2025-04-09,North West,Corrugated Box L,25,1.75,0.15,Small Business,no
+ORD-11544,2025-07-19,South East,Corrugated Box M,150,1.26,0.15,Online Retailer,no
+ORD-11545,2025-04-28,North West,Void Fill Paper,1,9.90,0.10,Public Sector,no
+ORD-11546,2025-07-11,London,Corrugated Box M,100,1.26,0.00,Enterprise,yes
+ORD-11547,2025-01-31,Wales,Corrugated Box L,150,1.75,0.05,Online Retailer,no
+ORD-11548,2025-03-21,Midlands,Corrugated Box M,1000,1.20,0.10,Enterprise,no
+ORD-11549,2025-07-05,London,Corrugated Box M,200,1.26,0.00,Enterprise,no
+ORD-11550,2025-09-12,South East,Corrugated Box S,150,0.89,0.05,Online Retailer,no
+ORD-11551,2025-10-21,Midlands,Corrugated Box S,1,0.89,0.00,Small Business,no
+ORD-11552,2025-11-20,London,Corrugated Box S,20,0.89,0.20,Online Retailer,no
+ORD-11553,2025-10-16,South East,Corrugated Box S,50,0.89,0.10,Small Business,no
+ORD-11554,2025-02-18,South East,Packing Tape,20,2.40,0.15,Online Retailer,no
+ORD-11555,2025-07-02,South West,Corrugated Box S,150,0.89,0.00,Online Retailer,no
+ORD-11556,2025-06-14,Wales,Corrugated Box M,250,1.20,0.10,Enterprise,no
+ORD-11557,2025-11-08,Midlands,Corrugated Box S,20,0.89,0.00,Small Business,no
+ORD-11558,2025-11-12,North West,Corrugated Box L,100,1.84,0.10,Enterprise,no
+ORD-11559,2025-12-21,North East,Bubble Wrap Roll,1,15.23,0.10,Small Business,no
+ORD-11560,2025-08-06,Midlands,Packing Tape,100,2.52,0.05,Public Sector,no
+ORD-11561,2025-12-21,London,Label Roll,5,6.56,0.10,Online Retailer,no
+ORD-11562,2025-09-26,Midlands,Packing Tape,10,2.52,0.00,Small Business,no
+ORD-11563,2025-10-16,Midlands,Corrugated Box M,50,1.26,0.10,Small Business,no
+ORD-11564,2025-07-10,South West,Corrugated Box S,100,0.89,0.10,Enterprise,no
+ORD-11565,2025-12-02,Wales,Pallet Wrap,10,12.39,0.10,Enterprise,no
+ORD-11566,2025-01-22,Scotland,Corrugated Box S,100,0.85,0.15,Public Sector,no
+ORD-11567,2025-08-02,South East,Bubble Wrap Roll,2,15.23,0.05,Public Sector,no
+ORD-11568,2025-06-11,Wales,Corrugated Box S,1,0.85,0.00,Small Business,no
+ORD-11569,2025-11-28,London,Corrugated Box L,200,1.84,0.10,Enterprise,no
+ORD-11570,2025-10-03,London,Pallet Wrap,1,12.39,0.10,Small Business,no
+ORD-11571,2025-07-04,Midlands,Corrugated Box L,500,1.84,0.10,Enterprise,no
+ORD-11572,2025-05-26,South West,Pallet Wrap,2,11.80,0.05,Online Retailer,no
+ORD-11573,2025-09-06,South East,Corrugated Box M,25,1.26,0.10,Public Sector,no
+ORD-11574,2025-05-10,Midlands,Corrugated Box M,20,1.20,0.00,Online Retailer,no
+ORD-11575,2025-10-23,Midlands,Corrugated Box M,150,1.26,,Online Retailer,yes
+ORD-11576,2025-11-11,London,Packing Tape,100,2.52,,Online Retailer,yes
+ORD-11577,2025-06-08,London,Corrugated Box S,1000,0.85,0.20,Enterprise,no
+ORD-11578,2025-11-08,LONDON,Packing Tape,50,2.52,0.00,Small Business,no
+ORD-11579,2025-10-12,North West,Bubble Wrap Roll,5,15.23,0.00,Public Sector,no
+ORD-11580,2025-12-02,Midlands,Void Fill Paper,2,10.40,0.05,Online Retailer,no
+ORD-11581,2025-11-16,Wales,Corrugated Box M,5,1.26,0.05,Small Business,no
+ORD-11582,2025-11-01,Wales,Corrugated Box M,100,1.26,0.00,Online Retailer,no
+ORD-11583,2025-01-11,Midlands,Bubble Wrap Roll,15,14.50,0.00,Online Retailer,no
+ORD-11584,2025-04-11,South East,Corrugated Box S,100,0.85,0.00,Public Sector,no
+ORD-11585,2025-05-11,London,Bubble Wrap Roll,15,14.50,0.00,Online Retailer,no
+ORD-11586,2025-10-24,Scotland,Corrugated Box L,100,1.84,0.00,Public Sector,no
+ORD-11587,2025-11-11,North West,Label Roll,1,6.56,0.10,Small Business,yes
+ORD-11588,2025-12-05,London,Corrugated Box M,25,1.26,0.00,Small Business,yes
+ORD-11589,2025-10-21,South East,Corrugated Box S,50,0.89,0.00,Online Retailer,yes
+ORD-11590,2025-07-17,North West,Corrugated Box M,10,1.26,0.00,Small Business,no
+ORD-11591,2025-01-27,Wales,Corrugated Box L,25,1.75,0.10,Small Business,no
+ORD-11592,2025-05-20,South East,Label Roll,10,6.25,0.10,Public Sector,no
+ORD-11593,2025-03-26,North East,Corrugated Box L,5,1.75,0.10,Small Business,no
+ORD-11594,2025-07-30,London,Pallet Wrap,5,12.39,0.00,Small Business,yes
+ORD-11595,2025-06-14,Scotland,Corrugated Box S,50,0.85,0.05,Small Business,no
+ORD-11596,2025-02-09,South East,Packing Tape,100,2.40,0.10,Enterprise,no
+ORD-11597,2025-12-20,South East,Bubble Wrap Roll,50,15.23,0.10,Enterprise,no
+ORD-11598,2025-11-15,London,Corrugated Box M,10,1.26,0.10,Public Sector,no
+ORD-11599,2025-06-04,London,Corrugated Box L,25,1.75,0.05,Small Business,no
+ORD-11600,2025-03-22,South West,Corrugated Box M,20,1.20,0.15,Online Retailer,no
+ORD-11601,2025-01-06,Wales,Label Roll,1,6.25,0.00,Small Business,no
+ORD-11602,2025-09-27,South East,Corrugated Box S,10,0.89,0.00,Public Sector,no
+ORD-11603,2025-08-06,London,Packing Tape,25,2.52,0.00,Public Sector,no
+ORD-11604,2025-11-06,Midlands,Corrugated Box M,10,1.26,,Small Business,no
+ORD-11605,2025-12-30,Wales,Corrugated Box M,20,1.26,0.00,Small Business,no
+ORD-11606,2025-05-25,North West,Corrugated Box S,50,0.85,0.00,Public Sector,no
+ORD-11607,2025-11-14,South East,Pallet Wrap,2,12.39,0.05,Public Sector,no
+ORD-11608,2025-08-01,North East,Void Fill Paper,30,10.40,0.00,Online Retailer,no
+ORD-11609,2025-11-12,London,Corrugated Box M,500,1.26,0.10,Enterprise,no
+ORD-11610,2025-10-11,North West,Packing Tape,1,2.52,0.05,Small Business,no
+ORD-11611,2025-11-08,London,Corrugated Box L,25,1.84,0.10,Public Sector,no
+ORD-11612,2025-11-28,North East,Packing Tape,50,2.52,0.00,Online Retailer,no
+ORD-11613,2025-03-24,South East,Void Fill Paper,15,9.90,0.10,,no
+ORD-11614,2025-07-18,North West,Packing Tape,150,2.52,0.00,Online Retailer,no
+ORD-11615,2025-12-08,South West,Corrugated Box M,10,1.26,0.10,Small Business,no
+ORD-11616,2025-02-03,North West,Pallet Wrap,1,11.80,0.05,Small Business,no
+ORD-11617,2025-11-26,London,Corrugated Box S,500,0.89,0.00,Enterprise,no
+ORD-11618,2025-09-22,Midlands,Packing Tape,20,2.52,0.00,Online Retailer,no
+ORD-11619,2025-06-27,South West,Bubble Wrap Roll,5,14.50,0.20,Online Retailer,no
+ORD-11620,2025-03-14,South East,Corrugated Box M,10,1.20,0.15,Small Business,no
+ORD-11621,2025-12-19,Wales,Pallet Wrap,2,12.39,0.05,Online Retailer,no
+ORD-11622,2025-08-11,south west,Corrugated Box L,300,1.84,0.00,Online Retailer,no
+ORD-11623,2025-08-14,South West,Corrugated Box M,50,1.26,0.10,Enterprise,no
+ORD-11624,2025-07-31,London,Corrugated Box M,50,1.26,0.10,Online Retailer,no
+ORD-11625,2025-11-06,South East,Bubble Wrap Roll,2,15.23,0.10,Small Business,no
+ORD-11626,2025-04-09,Midlands,Bubble Wrap Roll,1,14.50,0.00,Small Business,no
+ORD-11627,2025-08-18,North West,Packing Tape,20,2.52,0.05,Online Retailer,no
+ORD-11628,2025-01-02,South East,Corrugated Box S,50,0.85,0.05,Online Retailer,no
+ORD-11629,2025-10-23,South West,Bubble Wrap Roll,5,15.23,0.00,Small Business,no
+ORD-11630,2025-12-08,North West,Bubble Wrap Roll,30,15.23,0.20,Online Retailer,no
+ORD-11631,2025-01-03,Scotland,Packing Tape,20,2.40,0.00,Small Business,no
+ORD-11632,2025-09-14,South West,Corrugated Box M,50,1.26,0.05,Small Business,no
+ORD-11633,2025-06-19,Scotland,Corrugated Box S,5,0.85,0.05,Small Business,no
+ORD-11634,2025-07-05,North East,Corrugated Box L,1,1.84,0.15,Small Business,no
+ORD-11635,2025-11-20,Wales,Pallet Wrap,1,12.39,0.00,Small Business,no
+ORD-11636,2025-10-26,South West,Corrugated Box L,50,1.84,0.05,Enterprise,no
+ORD-11637,2025-11-19,Wales,Corrugated Box M,25,1.26,0.00,Small Business,no
+ORD-11638,2025-02-28,North East,Bubble Wrap Roll,1,14.50,0.05,Small Business,no
+ORD-11639,2025-03-29,South West,Void Fill Paper,5,9.90,0.20,Online Retailer,no
+ORD-11640,2025-06-07,Midlands,Packing Tape,20,2.40,0.15,Small Business,no
+ORD-11641,2025-11-09,London,Corrugated Box M,25,1.26,0.00,Public Sector,no
+ORD-11642,2025-09-01,London,Corrugated Box L,300,1.84,0.15,Online Retailer,no
+ORD-11643,2025-07-29,London,Pallet Wrap,2,12.39,0.05,Small Business,no
+ORD-11644,2025-11-21,London,Void Fill Paper,2,10.40,0.05,Small Business,no
+ORD-11645,2025-03-06,North West,Packing Tape,25,2.40,0.00,Small Business,no
+ORD-11646,2025-12-30,South East,Corrugated Box S,20,0.89,0.05,Online Retailer,no
+ORD-11647,2025-10-15,London,Corrugated Box L,100,1.84,0.10,Online Retailer,no
+ORD-11648,2025-06-09,North West,Void Fill Paper,10,9.90,0.00,Online Retailer,no
+ORD-11649,2025-09-13,London,Corrugated Box M,20,1.26,,Small Business,no
+ORD-11650,2025-07-24,London,Label Roll,10,6.56,0.10,Enterprise,no
+ORD-11651,2025-02-02,N. East,Corrugated Box M,2,1.20,0.00,Small Business,no
+ORD-11652,2025-06-22,North East,Corrugated Box S,150,0.85,0.15,Online Retailer,no
+ORD-11653,2025-12-29,Midlands,Corrugated Box L,150,1.84,0.00,Online Retailer,no
+ORD-11654,2025-03-26,Scotland,Bubble Wrap Roll,10,14.50,0.00,Public Sector,no
+ORD-11655,2025-09-25,South East,Packing Tape,50,2.52,0.05,Small Business,no
+ORD-11656,2025-11-07,Midlands,Corrugated Box M,10,1.26,0.00,Small Business,no
+ORD-11657,2025-01-24,Scotland,Void Fill Paper,15,9.90,0.15,Online Retailer,no
+ORD-11658,2025-09-20,North West,Corrugated Box S,100,0.89,0.00,Public Sector,no
+ORD-11659,2025-01-05,Wales,Corrugated Box M,25,1.20,0.00,Public Sector,no
+ORD-11660,2025-02-08,South West,Packing Tape,100,2.40,0.00,Public Sector,no
+ORD-11661,2025-06-05,Scotland,Corrugated Box M,25,1.20,0.05,Small Business,no
+ORD-11662,2025-09-16,North West,Packing Tape,25,2.52,0.15,Small Business,no
+ORD-11663,2025-03-11,Scotland,Corrugated Box L,20,1.75,0.00,Small Business,no
+ORD-11664,2025-04-21,South East,Corrugated Box S,10,0.85,0.05,Public Sector,no
+ORD-11665,2025-06-20,South West,Corrugated Box S,50,0.85,0.00,Small Business,no
+ORD-11666,2025-05-29,S. East,Label Roll,10,6.25,0.20,Public Sector,no
+ORD-11667,2025-10-28,London,Bubble Wrap Roll,2,15.23,0.00,Small Business,no
+ORD-11668,2025-10-03,London,Label Roll,2,6.56,0.00,Small Business,no
+ORD-11669,2025-07-22,South West,Corrugated Box M,25,1.26,0.00,Public Sector,no
+ORD-11670,2025-02-28,South West,Packing Tape,150,2.40,0.20,Online Retailer,no
+ORD-11671,2025-04-17,London,Corrugated Box S,1000,0.85,0.10,Enterprise,no
+ORD-11672,2025-11-17,South East,Packing Tape,25,2.52,0.00,Small Business,no
+ORD-11673,2025-06-28,South West,Corrugated Box M,10,1.20,0.00,Public Sector,no
+ORD-11674,2025-11-02,Wales,Corrugated Box L,25,1.84,0.15,Small Business,no
+ORD-11675,2025-12-29,South East,Bubble Wrap Roll,1,15.23,0.00,Small Business,no
+ORD-11676,2025-04-12,Wales,Corrugated Box S,150,0.85,0.00,Online Retailer,no
+ORD-11677,2025-09-18,North West,Corrugated Box S,500,0.89,0.10,Enterprise,no
+ORD-11678,2025-06-25,North East,Corrugated Box S,25,0.85,0.15,Public Sector,no
+ORD-11679,2025-10-03,London,Packing Tape,25,2.52,0.10,Public Sector,yes
+ORD-11680,2025-12-15,South East,Corrugated Box S,10,0.89,0.00,Small Business,no
+ORD-11681,2025-09-21,Midlands,Label Roll,50,6.56,0.10,Enterprise,no
+ORD-11682,2025-09-01,North West,Packing Tape,100,2.52,0.00,Public Sector,no
+ORD-11683,2025-12-23,London,Pallet Wrap,2,12.39,0.00,Public Sector,no
+ORD-11684,2025-12-16,North West,Corrugated Box M,500,1.26,0.10,Enterprise,no
+ORD-11685,2025-11-21,Scotland,Corrugated Box L,20,1.84,0.00,Small Business,no
+ORD-11686,2025-10-07,Wales,Label Roll,1,6.56,0.05,Small Business,no
+ORD-11687,2025-03-18,London,Label Roll,2,6.25,0.05,Small Business,no
+ORD-11688,2025-03-20,Midlands,Corrugated Box M,200,1.20,0.10,Enterprise,no
+ORD-11689,2025-06-22,Wales,Corrugated Box L,500,1.75,0.00,Enterprise,no
+ORD-11690,2025-01-16,Midlands,Corrugated Box L,50,1.75,0.00,Online Retailer,no
+ORD-11691,2025-04-20,london,Corrugated Box M,10,1.20,0.05,Small Business,no
+ORD-11692,2025-06-28,South East,Corrugated Box M,50,1.20,0.05,Small Business,no
+ORD-11693,2025-12-05,london,Corrugated Box L,1,1.84,0.00,Small Business,no
+ORD-11694,2025-09-17,London,Corrugated Box S,2,0.89,0.00,Small Business,no
+ORD-11695,2025-10-17,North West,Corrugated Box S,1000,0.89,0.00,Enterprise,no
+ORD-11696,2025-03-02,North East,Corrugated Box S,50,0.85,0.00,Online Retailer,no
+ORD-11697,2025-05-16,South West,Pallet Wrap,1,11.80,0.05,Small Business,no
+ORD-11698,2025-02-27,North West,Corrugated Box M,50,1.20,0.15,Online Retailer,no
+ORD-11699,2025-08-29,South East,Corrugated Box M,300,1.26,0.00,Online Retailer,no
+ORD-11700,2025-01-07,London,Bubble Wrap Roll,5,14.50,0.05,Online Retailer,no
+ORD-11701,2025-03-28,London,Corrugated Box M,25,1.20,0.00,Small Business,no
+ORD-11702,2025-02-15,Wales,Packing Tape,1,2.40,0.00,Small Business,no
+ORD-11703,2025-12-05,South West,Corrugated Box M,200,1.26,0.10,Enterprise,no
+ORD-11704,2025-09-21,Scotland,Packing Tape,100,2.52,0.05,Enterprise,no
+ORD-11705,2025-06-06,South East,Packing Tape,50,2.40,0.10,Enterprise,no
+ORD-11706,2025-01-28,Wales,Corrugated Box M,300,1.20,0.00,Online Retailer,no
+ORD-11707,2025-11-21,North West,Corrugated Box S,250,0.89,0.00,Enterprise,no
+ORD-11708,2025-01-21,South West,Void Fill Paper,1,9.90,0.10,Small Business,no
+ORD-11709,2025-04-23,North West,Corrugated Box S,20,0.85,0.00,Online Retailer,no
+ORD-11710,2025-06-20,Wales,Corrugated Box S,100,0.85,0.20,Online Retailer,no
+ORD-11711,2025-03-06,London,Label Roll,50,6.25,0.05,Enterprise,no
+ORD-11712,2025-09-03,Scotland,Corrugated Box L,1,1.84,0.00,Small Business,no
+ORD-11713,2025-04-10,London,Pallet Wrap,30,11.80,0.05,Online Retailer,no
+ORD-11714,2025-05-30,London,Corrugated Box M,10,1.20,,Small Business,no
+ORD-11715,2025-02-01,Scotland,Bubble Wrap Roll,1,14.50,0.05,Small Business,no
+ORD-11716,2025-08-26,South West,Label Roll,1,6.56,0.05,Small Business,no
+ORD-11717,2025-06-14,Midlands,Void Fill Paper,2,9.90,0.10,Small Business,no
+ORD-11718,2025-10-05,South West,Corrugated Box S,2,0.89,0.00,Small Business,no
+ORD-11719,2025-03-07,London,Packing Tape,500,2.40,0.15,Enterprise,no
+ORD-11720,2025-11-25,South East,Pallet Wrap,2,12.39,0.00,Small Business,no
+ORD-11721,2025-03-07,Midlands,Packing Tape,2,2.40,0.20,Small Business,yes
+ORD-11722,2025-04-22,South East,Corrugated Box S,20,0.85,0.00,Small Business,yes
+ORD-11723,2025-12-18,Scotland,Packing Tape,2,2.52,0.00,Small Business,no
+ORD-11724,2025-04-20,midlands,Corrugated Box M,5,1.20,0.20,Small Business,no
+ORD-11725,2025-09-05,London,Packing Tape,50,2.52,0.10,Enterprise,no
+ORD-11726,2025-05-07,North East,Corrugated Box M,100,1.20,0.00,Online Retailer,no
+ORD-11727,2025-04-25,Midlands,Packing Tape,20,2.40,0.00,Online Retailer,no
+ORD-11728,2025-10-29,London,Pallet Wrap,10,12.39,0.20,Online Retailer,no
+ORD-11729,2025-12-11,North West,Packing Tape,10,2.52,0.10,Small Business,no
+ORD-11730,2025-12-02,Midlands,Pallet Wrap,1,12.39,0.00,Small Business,no
+ORD-11731,2025-05-08,Midlands,Corrugated Box M,100,1.20,0.10,Online Retailer,no
+ORD-11732,2025-12-14,South West,Packing Tape,1000,2.52,0.10,Enterprise,no
+ORD-11733,2025-05-05,London,Bubble Wrap Roll,10,14.50,0.00,Online Retailer,yes
+ORD-11734,2025-10-15,Scotland,Bubble Wrap Roll,15,15.23,0.20,Online Retailer,no
+ORD-11735,2025-11-02,South East,Corrugated Box S,150,0.89,0.10,Online Retailer,no
+ORD-11736,2025-03-24,Scotland,Corrugated Box L,25,1.75,0.20,Small Business,no
+ORD-11737,2025-06-05,Midlands,Pallet Wrap,1,11.80,0.00,Small Business,no
+ORD-11738,2025-08-18,Wales,Void Fill Paper,1,10.40,0.05,Small Business,no
+ORD-11739,2025-07-14,North East,Corrugated Box M,50,1.26,0.00,Small Business,no
+ORD-11740,2025-02-19,London,Packing Tape,25,2.40,0.15,Small Business,no
+ORD-11741,2025-11-13,London,Packing Tape,2,2.52,0.00,Small Business,no
+ORD-11742,2025-10-18,Midlands,Label Roll,1,6.56,0.00,Small Business,no
+ORD-11743,2025-01-09,Scotland,Void Fill Paper,5,9.90,0.00,Small Business,no
+ORD-11744,2025-03-14,London,Corrugated Box L,300,1.75,0.20,Online Retailer,no
+ORD-11745,2025-10-30,South East,Label Roll,10,6.56,0.15,Online Retailer,no
+ORD-11746,2025-02-17,North West,Corrugated Box M,2,1.20,0.00,Small Business,no
+ORD-11747,2025-09-23,London,Corrugated Box S,200,0.89,0.10,Enterprise,no
+ORD-11748,2025-09-26,South East,Corrugated Box L,25,1.84,0.10,Small Business,no
+ORD-11749,2025-01-30,London,Packing Tape,150,2.40,0.00,Online Retailer,no
+ORD-11750,2025-08-15,Scotland,Corrugated Box M,150,1.26,0.00,Online Retailer,no
+ORD-11751,2025-10-01,North East,Corrugated Box S,1,0.89,0.10,Small Business,yes
+ORD-11752,2025-07-03,North West,Corrugated Box M,100,1.26,0.00,Online Retailer,no
+ORD-11753,2025-08-04,North West,Corrugated Box S,1,0.89,0.00,Small Business,no
+ORD-11754,2025-12-04,Scotland,Corrugated Box L,200,1.84,0.15,Enterprise,no
+ORD-11755,2025-07-14,Scotland,Bubble Wrap Roll,1,15.23,0.00,Small Business,no
+ORD-11756,2025-02-06,London,Void Fill Paper,1,9.90,0.15,Small Business,no
+ORD-11757,2025-02-10,London,Corrugated Box S,5,0.85,0.00,Small Business,no
+ORD-11758,2025-10-04,London,Pallet Wrap,10,12.39,0.00,Online Retailer,no
+ORD-11759,2025-08-29,Scotland,Bubble Wrap Roll,5,15.23,0.00,Small Business,no
+ORD-11760,2025-09-17,South West,Corrugated Box S,1000,0.89,0.10,Enterprise,no
+ORD-11761,2025-05-02,North East,Pallet Wrap,30,11.80,0.15,Online Retailer,no
+ORD-11762,2025-03-01,North East,Label Roll,1,6.25,0.00,Small Business,no
+ORD-11763,2025-11-21,S. East,Corrugated Box L,5,1.84,0.15,Small Business,no
+ORD-11764,2025-01-17,london,Corrugated Box S,1000,0.85,0.00,Enterprise,no
+ORD-11765,2025-05-08,North West,Bubble Wrap Roll,5,14.50,0.00,Online Retailer,no
+ORD-11766,2025-10-02,North East,Corrugated Box L,2,1.84,0.05,Small Business,no
+ORD-11767,2025-02-14,South East,Corrugated Box S,20,0.85,0.15,Small Business,no
+ORD-11768,2025-12-01,Midlands,Packing Tape,1000,2.52,0.15,Enterprise,no
+ORD-11769,2025-03-23,Midlands,Corrugated Box M,2,1.20,0.15,Small Business,no
+ORD-11770,2025-03-10,South East,Corrugated Box M,1,1.20,0.05,Small Business,no
+ORD-11771,2025-04-27,London,Corrugated Box M,50,1.20,0.00,Online Retailer,no
+ORD-11772,2025-07-05,Midlands,Packing Tape,50,2.52,0.15,Small Business,no
+ORD-11773,2025-01-20,South East,Packing Tape,10,2.40,0.10,Small Business,no
+ORD-11774,2025-06-24,London,Corrugated Box L,100,1.75,0.10,Enterprise,no
+ORD-11775,2025-01-20,London,Corrugated Box L,200,1.75,0.10,Enterprise,no
+ORD-11776,2025-12-20,London,Packing Tape,5,2.52,0.05,Small Business,no
+ORD-11777,2025-06-17,South East,Packing Tape,50,2.40,,Small Business,no
+ORD-11778,2025-08-07,S. East,Packing Tape,5,2.52,0.05,Small Business,no
+ORD-11779,2025-11-19,Midlands,Corrugated Box S,100,0.89,0.10,Online Retailer,no
+ORD-11780,2025-03-05,South East,Packing Tape,25,2.40,0.15,Small Business,no
+ORD-11781,2025-09-08,North West,Packing Tape,10,2.52,0.00,Small Business,no
+ORD-11782,2025-04-30,Scotland,Bubble Wrap Roll,2,14.50,0.05,Public Sector,no
+ORD-11783,2025-10-21,Wales,Packing Tape,50,2.52,0.00,Public Sector,no
+ORD-11784,2025-10-09,London,Corrugated Box M,100,1.26,0.05,Online Retailer,no
+ORD-11785,2025-03-14,London,Packing Tape,25,2.40,0.10,Public Sector,no
+ORD-11786,2025-06-14,South West,Pallet Wrap,1,11.80,0.10,Small Business,no
+ORD-11787,2025-09-11,London,Corrugated Box L,1,1.84,0.05,Small Business,no
+ORD-11788,2025-10-13,North West,Corrugated Box M,100,1.26,0.00,Public Sector,no
+ORD-11789,2025-05-29,South West,Corrugated Box M,50,1.20,0.15,Small Business,no
+ORD-11790,2025-12-23,North West,Corrugated Box L,1,1.84,0.15,Small Business,no
+ORD-11791,2025-08-18,North East,Void Fill Paper,10,10.40,0.10,Enterprise,no
+ORD-11792,2025-10-13,Wales,Corrugated Box M,25,1.26,0.10,Public Sector,no
+ORD-11793,2025-04-22,South East,Void Fill Paper,20,9.90,0.00,Enterprise,no
+ORD-11794,2025-10-20,Scotland,Corrugated Box M,10,1.26,0.00,Small Business,no
+ORD-11795,2025-08-18,Midlands,Bubble Wrap Roll,5,15.23,0.10,Enterprise,no
+ORD-11796,2025-06-14,North West,Corrugated Box S,1,0.85,0.00,Small Business,no
+ORD-11797,2025-12-06,South East,Corrugated Box L,300,1.84,0.05,Online Retailer,no
+ORD-11798,2025-07-21,Wales,Corrugated Box L,20,1.84,0.00,Online Retailer,yes
+ORD-11799,2025-03-19,North West,Corrugated Box M,1,1.20,0.05,Small Business,no
+ORD-11800,2025-01-20,South East,Packing Tape,20,2.40,0.00,Small Business,no
+ORD-11801,2025-10-25,Scotland,Bubble Wrap Roll,30,15.23,0.00,Online Retailer,no
+ORD-11802,2025-08-18,North West,Corrugated Box L,10,1.84,0.00,Small Business,no
+ORD-11803,2025-11-19,Scotland,Corrugated Box L,200,1.84,0.20,Enterprise,no
+ORD-11804,2025-11-05,South East,Label Roll,10,6.56,0.00,Public Sector,no
+ORD-11805,2025-07-29,Midlands,Corrugated Box S,1,0.89,0.10,Small Business,no
+ORD-11806,2025-03-01,Scotland,Label Roll,2,6.25,0.10,Small Business,yes
+ORD-11807,2025-04-03,London,Corrugated Box S,2,0.85,0.10,Small Business,no
+ORD-11808,2025-03-17,South East,Corrugated Box S,5,0.85,0.00,Small Business,no
+ORD-11809,2025-08-21,North West,Corrugated Box S,150,0.89,0.10,Online Retailer,no
+ORD-11810,2025-03-27,North West,Corrugated Box L,10,1.75,0.00,Public Sector,no
+ORD-11811,2025-09-05,South West,Label Roll,30,6.56,0.00,Online Retailer,no
+ORD-11812,2025-04-23,London,Corrugated Box L,1,1.75,0.10,Small Business,no
+ORD-11813,2025-08-31,South West,Packing Tape,100,2.52,0.10,Enterprise,no
+ORD-11814,2025-01-26,South East,Void Fill Paper,20,9.90,0.00,Enterprise,no
+ORD-11815,2025-12-30,South East,Corrugated Box S,100,0.89,0.05,Public Sector,no
+ORD-11816,2025-06-01,London,Corrugated Box L,5,1.75,0.00,Small Business,no
+ORD-11817,2025-06-22,South East,Pallet Wrap,1,11.80,0.00,Small Business,no
+ORD-11818,2025-05-29,South East,Packing Tape,150,2.40,0.00,Online Retailer,no
+ORD-11819,2025-05-19,Wales,Corrugated Box S,100,0.85,0.15,Online Retailer,no
+ORD-11820,2025-07-02,Scotland,Corrugated Box L,100,1.84,0.10,Online Retailer,no
+ORD-11821,2025-05-11,London,Corrugated Box L,5,1.75,0.15,Small Business,no
+ORD-11822,2025-06-14,North East,Corrugated Box S,25,0.85,0.20,Small Business,yes
+ORD-11823,2025-10-28,North West,Void Fill Paper,5,10.40,0.00,Online Retailer,no
+ORD-11824,2025-12-13,South East,Label Roll,1,6.56,0.05,Small Business,no
+ORD-11825,2025-12-02,South East,Corrugated Box S,25,0.89,0.05,Small Business,no
+ORD-11826,2025-09-11,Midlands,Corrugated Box L,20,1.84,0.05,Online Retailer,no
+ORD-11827,2025-01-23,Scotland,Corrugated Box L,20,1.75,0.00,Online Retailer,yes
+ORD-11828,2025-12-10,South East,Packing Tape,25,2.52,0.05,Small Business,no
+ORD-11829,2025-08-01,London,Label Roll,20,6.56,0.10,Enterprise,no
+ORD-11830,2025-08-07,South East,Corrugated Box S,50,0.89,0.05,Small Business,no
+ORD-11831,2025-09-09,London,Bubble Wrap Roll,5,15.23,0.15,Online Retailer,yes
+ORD-11832,2025-05-08,South East,Label Roll,2,6.25,0.05,Public Sector,no
+ORD-11833,2025-10-07,Scotland,Corrugated Box M,50,1.26,0.00,,no
+ORD-11834,2025-01-17,North West,Corrugated Box S,100,0.85,0.10,Enterprise,no
+ORD-11835,2025-09-04,Midlands,Corrugated Box M,1,1.26,0.00,Small Business,no
+ORD-11836,2025-12-26,Scotland,Corrugated Box M,300,1.26,0.15,Online Retailer,no
+ORD-11837,2025-11-11,South West,Label Roll,1,6.56,0.15,Small Business,no
+ORD-11838,2025-10-17,Wales,Pallet Wrap,10,12.39,0.00,Online Retailer,no
+ORD-11839,2025-03-05,South East,Packing Tape,2,2.40,0.20,Small Business,no
+ORD-11840,2025-09-19,North West,Bubble Wrap Roll,10,15.23,0.10,Online Retailer,no
+ORD-11841,2025-09-05,South East,Label Roll,2,6.56,0.00,Small Business,no
+ORD-11842,2025-03-18,Wales,Corrugated Box S,150,0.85,,Online Retailer,no
+ORD-11843,2025-10-17,South East,Corrugated Box S,150,0.89,0.00,Online Retailer,no
+ORD-11844,2025-08-02,S. East,Corrugated Box S,100,0.89,,Public Sector,no
+ORD-11845,2025-12-31,North West,Packing Tape,1000,2.52,0.00,Enterprise,no
+ORD-11846,2025-04-19,South East,Packing Tape,25,2.40,0.00,Small Business,no
+ORD-11847,2025-04-30,South East,Label Roll,20,6.25,0.10,Enterprise,yes
+ORD-11848,2025-07-20,Wales,Pallet Wrap,2,12.39,0.00,Small Business,no
+ORD-11849,2025-08-19,North West,Corrugated Box M,50,1.26,0.00,Small Business,no
+ORD-11850,2025-10-25,London,Label Roll,2,6.56,0.00,Small Business,no
+ORD-11851,2025-09-05,Scotland,Corrugated Box M,50,1.26,0.00,Online Retailer,no
+ORD-11852,2025-12-25,London,Corrugated Box M,25,1.26,0.00,Small Business,no
+ORD-11853,2025-04-04,north east,Corrugated Box S,100,0.85,0.15,Public Sector,no
+ORD-11854,2025-08-14,London,Bubble Wrap Roll,5,15.23,0.10,Enterprise,no
+ORD-11855,2025-04-15,Midlands,Corrugated Box S,100,0.85,0.00,Enterprise,yes
+ORD-11856,2025-10-02,South East,Pallet Wrap,5,12.39,0.05,Enterprise,no
+ORD-11857,2025-12-18,Midlands,Corrugated Box M,20,1.26,0.00,Small Business,no
+ORD-11858,2025-10-10,London,Packing Tape,25,2.52,0.00,Small Business,no
+ORD-11859,2025-02-13,North West,Corrugated Box S,50,0.85,0.00,Small Business,no
+ORD-11860,2025-02-03,South East,Label Roll,1,6.25,0.10,Small Business,no
+ORD-11861,2025-10-29,South East,Packing Tape,250,2.52,0.10,Enterprise,no
+ORD-11862,2025-11-26,Midlands,Label Roll,20,6.56,0.10,Enterprise,no
+ORD-11863,2025-04-10,Midlands,Packing Tape,2,2.40,0.00,Small Business,no
+ORD-11864,2025-06-05,Scotland,Pallet Wrap,25,11.80,0.10,Enterprise,no
+ORD-11865,2025-09-13,South East,Packing Tape,150,2.52,0.10,Online Retailer,no
+ORD-11866,2025-06-26,Wales,Packing Tape,50,2.40,0.00,Small Business,no
+ORD-11867,2025-10-12,South West,Packing Tape,100,2.52,0.05,Online Retailer,no
+ORD-11868,2025-10-30,London,Packing Tape,500,2.52,0.05,,no
+ORD-11869,2025-05-14,South West,Corrugated Box L,20,1.75,0.05,Online Retailer,yes
+ORD-11870,2025-11-08,Midlands,Corrugated Box L,250,1.84,0.20,Enterprise,no
+ORD-11871,2025-09-22,South East,Label Roll,2,6.56,0.05,Small Business,no
+ORD-11872,2025-02-08,Scotland,Bubble Wrap Roll,15,14.50,0.05,Online Retailer,no
+ORD-11873,2025-11-19,North West,Corrugated Box M,20,1.26,0.00,Small Business,no
+ORD-11874,2025-11-12,London,Corrugated Box M,1000,1.26,0.15,Enterprise,no
+ORD-11875,2025-05-16,London,Corrugated Box M,10,1.20,0.00,Public Sector,no
+ORD-11876,2025-10-20,North West,Label Roll,10,6.56,0.20,Enterprise,no
+ORD-11877,2025-09-10,London,Corrugated Box L,300,1.84,0.00,Online Retailer,no
+ORD-11878,2025-03-08,North West,Corrugated Box M,100,1.20,0.00,Online Retailer,no
+ORD-11879,2025-08-31,North West,Corrugated Box M,100,1.26,0.15,Online Retailer,no
+ORD-11880,2025-09-30,South East,Packing Tape,2,2.52,0.05,Small Business,yes
+ORD-11881,2025-06-03,Midlands,Corrugated Box M,100,1.20,0.00,Enterprise,no
+ORD-11882,2025-02-03,North West,Corrugated Box M,10,1.20,0.10,Public Sector,no
+ORD-11883,2025-02-21,South West,Pallet Wrap,15,11.80,0.00,Online Retailer,no
+ORD-11884,2025-01-21,London,Corrugated Box S,50,0.85,0.05,Online Retailer,no
+ORD-11885,2025-10-12,Midlands,Label Roll,1,6.56,0.10,Small Business,no
+ORD-11886,2025-11-05,South East,Bubble Wrap Roll,2,15.23,0.05,Small Business,no
+ORD-11887,2025-01-01,North East,Corrugated Box M,25,1.20,0.00,Public Sector,no
+ORD-11888,2025-07-04,North East,Label Roll,5,6.56,0.20,Online Retailer,no
+ORD-11889,2025-03-29,London,Corrugated Box M,150,1.20,0.05,Online Retailer,no
+ORD-11890,2025-08-08,Midlands,Packing Tape,100,2.52,0.15,Enterprise,no
+ORD-11891,2025-08-29,London,Label Roll,2,6.56,0.00,Small Business,no
+ORD-11892,2025-07-24,London,Corrugated Box S,150,0.89,0.00,Online Retailer,no
+ORD-11893,2025-01-28,Scotland,Corrugated Box L,50,1.75,0.00,Public Sector,no
+ORD-11894,2025-05-15,Scotland,Label Roll,1,6.25,0.15,Small Business,no
+ORD-11895,2025-07-01,Scotland,Corrugated Box M,50,1.26,0.15,Enterprise,no
+ORD-11896,2025-09-25,South East,Void Fill Paper,1,10.40,0.20,Small Business,no
+ORD-11897,2025-09-16,South East,Bubble Wrap Roll,2,15.23,0.20,Online Retailer,no
+ORD-11898,2025-05-05,London,Corrugated Box L,150,1.75,0.15,Online Retailer,no
+ORD-11899,2025-01-13,Scotland,Corrugated Box L,25,1.75,0.05,Small Business,no
+ORD-11900,2025-09-26,South East,Corrugated Box L,5,1.84,0.00,Small Business,no
+ORD-11901,2025-11-18,North West,Void Fill Paper,5,10.40,0.20,Small Business,no
+ORD-11902,2025-12-04,Midlands,Corrugated Box S,25,0.89,0.00,Small Business,no
+ORD-11903,2025-09-14,Wales,Label Roll,30,6.56,0.05,Online Retailer,no
+ORD-11904,2025-05-10,North East,Corrugated Box S,10,0.85,,Small Business,no
+ORD-11905,2025-02-07,North West,Corrugated Box S,100,0.85,0.20,Online Retailer,no
+ORD-11906,2025-11-20,South West,Packing Tape,10,2.52,0.15,Public Sector,yes
+ORD-11907,2025-03-19,South East,Corrugated Box M,500,1.20,0.15,Enterprise,no
+ORD-11908,2025-08-06,North West,Corrugated Box M,25,1.26,0.10,Public Sector,no
+ORD-11909,2025-06-26,Midlands,Label Roll,2,6.25,0.05,Online Retailer,no
+ORD-11910,2025-02-05,Scotland,Corrugated Box M,10,1.20,0.15,Public Sector,no
+ORD-11911,2025-02-11,North East,Packing Tape,100,2.40,0.05,Enterprise,no
+ORD-11912,2025-10-07,London,Packing Tape,20,2.52,0.10,Small Business,no
+ORD-11913,2025-08-11,Midlands,Corrugated Box S,100,0.89,0.10,Enterprise,no
+ORD-11914,2025-07-27,South West,Corrugated Box M,25,1.26,0.10,Small Business,no
+ORD-11915,2025-04-25,South West,Bubble Wrap Roll,1,14.50,0.00,Small Business,no
+ORD-11916,2025-04-29,North East,Packing Tape,10,2.40,0.00,Small Business,no
+ORD-11917,2025-06-07,South East,Void Fill Paper,1,9.90,0.10,Small Business,no
+ORD-11918,2025-05-13,South East,Label Roll,10,6.25,0.15,Online Retailer,no
+ORD-11919,2025-10-16,South West,Packing Tape,100,2.52,0.00,Online Retailer,no
+ORD-11920,2025-11-22,Wales,Corrugated Box L,50,1.84,0.15,Enterprise,no
+ORD-11921,2025-10-20,South East,Void Fill Paper,1,10.40,0.20,Small Business,no
+ORD-11922,2025-02-04,North East,Label Roll,1,6.25,0.10,Public Sector,no
+ORD-11923,2025-02-03,Scotland,Bubble Wrap Roll,50,14.50,0.05,Enterprise,no
+ORD-11924,2025-09-19,London,Corrugated Box M,20,1.26,0.05,Small Business,no
+ORD-11925,2025-12-09,South West,Bubble Wrap Roll,10,15.23,0.10,Enterprise,no
+ORD-11926,2025-05-11,South West,Corrugated Box M,300,1.20,0.05,Online Retailer,no
+ORD-11927,2025-02-20,South East,Label Roll,1,6.25,0.00,Small Business,no
+ORD-11928,2025-12-07,North East,Corrugated Box L,20,1.84,0.10,Small Business,no
+ORD-11929,2025-03-22,South East,Corrugated Box M,300,1.20,0.10,Online Retailer,no
+ORD-11930,2025-08-18,North West,Corrugated Box M,100,1.26,0.00,Online Retailer,no
+ORD-11931,2025-02-18,London,Corrugated Box S,1000,0.85,0.00,Enterprise,no
+ORD-11932,2025-05-23,North West,Packing Tape,1,2.40,0.00,,no
+ORD-11933,2025-04-16,North West,Corrugated Box S,10,0.85,0.05,Small Business,no
+ORD-11934,2025-01-05,South East,Packing Tape,25,2.40,,Public Sector,no
+ORD-11935,2025-05-15,North West,Label Roll,2,6.25,0.20,Public Sector,no
+ORD-11936,2025-07-07,Midlands,Void Fill Paper,5,10.40,0.15,Public Sector,no
+ORD-11937,2025-11-17,South West,Packing Tape,10,2.52,0.05,Public Sector,no
+ORD-11938,2025-12-07,Midlands,Corrugated Box S,100,0.89,0.10,Online Retailer,yes
+ORD-11939,2025-03-21,North West,Label Roll,5,6.25,0.00,Online Retailer,no
+ORD-11940,2025-02-09,Midlands,Pallet Wrap,25,11.80,0.00,Enterprise,no
+ORD-11941,2025-06-10,Scotland,Pallet Wrap,1,11.80,0.00,Small Business,no
+ORD-11942,2025-03-06,North West,Pallet Wrap,30,11.80,0.05,Online Retailer,yes
+ORD-11943,2025-09-30,South East,Corrugated Box S,50,0.89,0.05,Online Retailer,no
+ORD-11944,2025-11-01,Midlands,Corrugated Box L,50,1.84,0.10,Public Sector,no
+ORD-11945,2025-06-30,North East,Packing Tape,10,2.40,0.00,Small Business,no
+ORD-11946,2025-10-28,Wales,Bubble Wrap Roll,1,15.23,0.05,Small Business,no
+ORD-11947,2025-11-17,north east,Corrugated Box L,500,1.84,0.10,Enterprise,no
+ORD-11948,2025-12-16,South East,Corrugated Box M,20,1.26,0.10,Small Business,no
+ORD-11949,2025-05-17,London,Packing Tape,100,2.40,0.10,Online Retailer,no
+ORD-11950,2025-02-08,South West,Corrugated Box M,200,1.20,0.00,Enterprise,yes
+ORD-11951,2025-05-23,North West,Corrugated Box L,50,1.75,0.00,Small Business,no
+ORD-11952,2025-08-07,South West,Bubble Wrap Roll,1,15.23,0.00,Small Business,no
+ORD-11953,2025-05-05,North West,Corrugated Box S,20,0.85,0.10,Online Retailer,no
+ORD-11954,2025-11-20,South East,Corrugated Box S,20,0.89,0.00,Online Retailer,no
+ORD-11955,2025-06-17,Midlands,Corrugated Box L,50,1.75,0.00,Online Retailer,no
+ORD-11956,2025-05-27,South East,Packing Tape,2,2.40,0.10,Small Business,no
+ORD-11957,2025-12-25,North East,Pallet Wrap,30,12.39,0.10,Online Retailer,no
+ORD-11958,2025-03-10,South East,Packing Tape,5,2.40,0.00,Small Business,no
+ORD-11959,2025-07-07,Midlands,Packing Tape,20,2.52,0.00,Small Business,no
+ORD-11960,2025-02-24,Wales,Packing Tape,200,2.40,0.05,Enterprise,no
+ORD-11961,2025-11-23,North West,Corrugated Box S,25,0.89,0.05,Public Sector,no
+ORD-11962,2025-01-22,South West,Pallet Wrap,1,11.80,0.05,Small Business,no
+ORD-11963,2025-08-23,North East,Corrugated Box M,5,1.26,0.00,Small Business,no
+ORD-11964,2025-12-01,Wales,Corrugated Box M,100,1.26,0.05,Online Retailer,no
+ORD-11965,2025-12-04,London,Corrugated Box L,10,1.84,0.00,Small Business,no
+ORD-11966,2025-08-29,London,Pallet Wrap,1,12.39,0.15,Small Business,no
+ORD-11967,2025-11-10,Midlands,Label Roll,5,6.56,0.00,Small Business,no
+ORD-11968,2025-09-26,South East,Corrugated Box L,500,1.84,0.10,Enterprise,no
+ORD-11969,2025-04-10,South East,Corrugated Box M,250,1.20,0.00,,no
+ORD-11970,2025-03-31,North West,Packing Tape,20,2.40,0.00,Small Business,no
+ORD-11971,2025-02-21,London,Corrugated Box M,1,1.20,0.05,Small Business,no
+ORD-11972,2025-06-12,South East,Corrugated Box M,20,1.20,0.05,Online Retailer,no
+ORD-11973,2025-04-04,Midlands,Label Roll,15,6.25,0.10,Online Retailer,no
+ORD-11974,2025-12-10,Scotland,Label Roll,1,6.56,0.10,Small Business,yes
+ORD-11975,2025-07-15,London,Corrugated Box S,25,0.89,0.15,Small Business,no
+ORD-11976,2025-01-19,South West,Packing Tape,1,2.40,0.00,Small Business,no
+ORD-11977,2025-08-20,London,Corrugated Box M,150,1.26,0.00,Online Retailer,yes
+ORD-11978,2025-06-14,North East,Corrugated Box S,25,0.85,0.15,Small Business,no
+ORD-11979,2025-03-31,South East,Label Roll,2,6.25,0.10,Small Business,no
+ORD-11980,2025-03-19,Midlands,Pallet Wrap,1,11.80,0.10,Small Business,no
+ORD-11981,2025-10-21,North East,Label Roll,10,6.56,0.00,Online Retailer,yes
+ORD-11982,2025-01-30,Midlands,Pallet Wrap,100,11.80,0.10,Enterprise,no
+ORD-11983,2025-10-08,Midlands,Void Fill Paper,20,10.40,0.05,Enterprise,no
+ORD-11984,2025-03-16,Midlands,Corrugated Box L,25,1.75,0.00,Small Business,no
+ORD-11985,2025-01-20,South East,Corrugated Box S,20,0.85,0.00,Online Retailer,no
+ORD-11986,2025-11-17,London,Packing Tape,1000,2.52,0.05,Enterprise,no
+ORD-11987,2025-12-10,South West,Corrugated Box S,10,0.89,0.05,Small Business,no
+ORD-11988,2025-09-14,North East,Packing Tape,5,2.52,0.10,Small Business,yes
+ORD-11989,2025-04-03,South East,Void Fill Paper,5,9.90,0.15,Small Business,no
+ORD-11990,2025-10-01,London,Corrugated Box L,5,1.84,0.00,Small Business,no
+ORD-11991,2025-04-11,South East,Corrugated Box M,20,1.20,0.00,Small Business,no
+ORD-11992,2025-11-16,Scotland,Bubble Wrap Roll,5,15.23,0.20,Enterprise,no
+ORD-11993,2025-08-16,South East,Corrugated Box M,50,1.26,0.00,Enterprise,no
+ORD-11994,2025-07-19,South East,Corrugated Box S,300,0.89,0.10,Online Retailer,no
+ORD-11995,2025-03-22,Scotland,Corrugated Box M,50,1.20,0.05,Online Retailer,no
+ORD-11996,2025-02-14,North East,Corrugated Box M,20,1.20,0.00,Small Business,no
+ORD-11997,2025-12-25,South West,Pallet Wrap,10,12.39,0.05,Enterprise,no
+ORD-11998,2025-08-12,South East,Bubble Wrap Roll,25,15.23,0.10,Enterprise,no
+ORD-11999,2025-03-15,Midlands,Corrugated Box S,5,0.85,0.00,Small Business,no
+ORD-12000,2025-04-03,London,Corrugated Box S,5,0.85,0.20,Small Business,no

@@ -1,0 +1,27 @@
+From: Practice Manager
+To: Steering group
+Subject: Where we are, plus a few extra things
+
+All,
+
+A quick note before Thursday. Money and dates first.
+
+BUDGET. I have approval for £15,000 in total for this project, which includes the text messages for the first year, but not staff time. If anything above that is needed we have to ask the partners.
+
+DATE. The partners want it live by the end of March. They do not want a go-live during the school holidays in April.
+
+TRAINING. Reception staff can have half a day. GPs and nurses can have "20 minutes at a team meeting". It has to be easy enough that 20 minutes is plenty.
+
+REPORTS. I want to see, at least once a week, the number of appointments by type, how many people did not turn up, how many cancelled with less than a day's notice, and how long patients waited between asking and being seen. Ideally as something I can open in a spreadsheet. A "dashboard" would be nice but I don't know if that is a lot more work.
+
+Other things people have asked me, which I am passing on without a view:
+- Staff rota and holiday planning. If it knows the doctors' holidays, can it work out the rota?
+- Repeat prescription requests, which take up a lot of phone time.
+- A check-in screen for patients when they arrive.
+- Telling the patient how long the clinician is running late.
+
+I realise that is a long list. Please do not treat it as a list of things we must do. I would like us to decide what is in and out on Thursday.
+
+One more thing: the system must be "secure". I have no idea what that means in practice, but the partners will ask.
+
+Practice Manager

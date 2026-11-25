@@ -1,0 +1,37 @@
+[chat export - Practice Manager / IT Contractor - lightly cleaned]
+
+PM: did you look at the records system
+IT: yes. it's the old one, the supplier says there's an interface but wants money for it
+PM: how much
+IT: they didn't say. I'd guess a few thousand
+PM: ok. we need the patients in the booking system to be the same people as in the records, otherwise it's a mess
+IT: agreed. do we sync nightly or live
+PM: live obviously
+IT: live means I need their interface, nightly I can do with a file export. Your call
+PM: let's say live, but nightly is acceptable if it's too expensive
+IT: that's two different systems to build for
+PM: ha. ok. I'll ask GP Partner
+...
+PM: and it must never go down
+IT: define never
+PM: just always working. 24/7
+IT: I can promise 99.9% a month, which is about 43 minutes. If you want 99.99% the cost goes up a lot
+PM: hmm. actually if it's down on a Sunday night who cares
+IT: so maintenance on Sunday nights is fine?
+PM: yes
+IT: ok. and the phone fallback? if the system's down reception can still see the day's list?
+PM: yes that'd be good, print out
+IT: printing the list every morning would cover it. I'd say 07:00
+PM: no. 07:30
+...
+PM: browsers. patients will use whatever
+IT: I'd support the latest two versions of the main ones, on phones and computers
+PM: phones are important. most of them will be on phones. no app though, nobody wants to install an app
+IT: right, a website that works on a small screen
+PM: yes
+IT: how many people at once?
+PM: no idea. on a monday morning everybody. maybe 200?
+IT: I'll take 200 at once as the target but I'm guessing
+PM: fine
+IT: backups?
+PM: do whatever you think. data protection will tell us

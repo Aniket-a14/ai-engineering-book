@@ -1,0 +1,23 @@
+From: GP Partner
+To: Practice Manager, IT Contractor
+Subject: Demo - thoughts (sent from phone, excuse typos)
+
+Practice Manager, IT Contractor,
+
+Thanks for the demo on Monday. Overall good. Here is what I need, in no particular order.
+
+1. I need to see my own day on my phone, at home, before I come in. If I have to log in to a VPN I will not bother.
+2. It has to be quick. If it takes more than a couple of clicks to find a patient I will go back to paper.
+3. Overbooking. When it's a bad day I want to be able to squeeze one more urgent patient in. Reception will not be able to do this, only me or Nurse Lead.
+4. Leave. I want to block out my holidays and my half days (Wednesday afternoons) a year ahead, so nobody can book in those slots.
+5. Notes. Please can there be a box where the receptionist can leave a note like "patient is deaf, shout", visible to the clinician.
+6. I really think we should have video appointments. Everybody is doing it. It would save so many journeys. Could we do that as part of this work? I know it wasn't in the plan.
+7. The system should tell me when somebody books the same problem twice in a week. Not sure how it would know.
+8. And can the system send the patient the questions we need answered before the consultation? Like a form. We could do it as an add-on.
+
+Also - the demo looked a bit "plain". I'm not going to prescribe the design but can we have something nicer, more modern?
+
+Re the 'reason for visit' field the Data Protection Lead mentioned: I do not want a drop-down. I want to type in it. It's the only way I know what the appointment is for.
+
+Best
+GP Partner

@@ -1,0 +1,32 @@
+FERNHOLLOW FAMILY CLINIC - APPOINTMENT SYSTEM
+Kick-off meeting, Tuesday 9 September
+Present: Practice Manager (chair), GP Partner, Lead Receptionist, IT Contractor. Nurse Lead sent apologies.
+
+1. Why are we doing this
+Practice Manager opened by saying the phones are "unmanageable" between 08:00 and 09:30 and that the front desk spends most of the morning booking. Aim is to let patients book, move and cancel their own appointments online so the phone volume drops. Nobody wanted to put a number on "drops". GP Partner would like it "sorted before winter" because that is when the clinic gets busiest.
+
+2. Who uses it
+Patients (about 6,000 registered, many over 65), reception staff, 3 GPs, 2 practice nurses and the visiting physiotherapist (Tuesdays and Thursdays).
+
+3. Appointment length
+GP Partner: standard GP appointment is 15 minutes, no discussion. Lead Receptionist said the diary has always used 10-minute slots and patients are used to it; she thinks 15 will cause complaints about longer waits. Left open. Practice Manager to "have a look at the old diary".
+
+4. Speed
+The system must be fast. IT Contractor asked what fast means; the answer was "not like the old one". No figure agreed. Action: IT Contractor to time the old booking screen.
+
+5. Reminders
+Agreed in principle that patients should get a text reminder the day before. GP Partner thinks missed appointments cost the clinic "a fortune" but no figures to hand. Who pays for text messages was not discussed.
+
+6. Phone booking
+Reception will keep taking phone bookings. Lead Receptionist asked that phone and online bookings "obviously" never clash.
+
+7. Other points
+- Front desk PCs are old; IT Contractor will check what they run.
+- Practice Manager wants a go-live date by the end of the month. GP Partner said that was unrealistic.
+- Budget was mentioned but not minuted.
+- GP Partner asked in passing whether patients could also get test results through the system. Practice Manager said "maybe later".
+
+Actions
+- Practice Manager: find old diary and slot lengths.
+- IT Contractor: timing of old screen; list of front desk PC specs.
+- Lead Receptionist: list of the top five complaints from patients about booking.

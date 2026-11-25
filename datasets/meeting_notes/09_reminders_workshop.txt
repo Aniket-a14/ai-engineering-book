@@ -1,0 +1,28 @@
+Workshop notes: reminders and messages
+Present: Practice Manager, Lead Receptionist, IT Contractor, Nurse Lead
+
+What we agreed (more or less)
+
+Text reminders
+- First reminder 48 hours before the appointment. (Kick-off note said "the day before"; Nurse Lead said two days is better for people who need to arrange a lift. Lead Receptionist prefers 24 hours because "people forget what they were told 2 days ago". Settled: send BOTH, a 48-hour and a 2-hour reminder. Practice Manager to confirm cost.)
+- The text must include the date, the time and the clinic name. Not the clinician, not the reason (per Data Protection Lead).
+- A patient can reply C to cancel. Cancelled slot goes back to the waiting list.
+- A patient can reply STOP to stop all messages, and this must be respected.
+- Nothing sent before 08:00 or after 20:00. If an appointment is at 08:10, the 2-hour reminder is not sent. Nobody knew what to do instead.
+
+Cost
+IT Contractor said the text provider charges "about 4p a message", which at roughly 600 appointments a week and two reminders each would be a few thousand a year. Practice Manager said "fine" but Finance Administrator is not here to agree.
+
+Email
+Some patients prefer email. Nurse Lead says email is a fallback. Lead Receptionist says if there is no mobile, send an email, if no email, phone them. A phone call reminder by a receptionist was thought too much work.
+
+Language
+Messages should be in the patient's preferred language where we know it, English otherwise. Not sure we know it.
+
+Reminder for changes
+If the clinic moves an appointment (for example, a GP is ill), the patient has to be told straight away. Method not agreed. Nobody wanted to write "within an hour" in case it could not be met.
+
+Not decided
+- Wording of the messages.
+- What happens when a text fails to deliver.
+- Whether patients can opt out of one type but not the other.

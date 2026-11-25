@@ -1,0 +1,719 @@
+{
+  "project": "Fernhollow Family Clinic appointment system (fictional)",
+  "note": "Gold lists cover 6 of the 12 notes. 'source' is explicit, implicit (not stated but needed) or scope_creep. 'evidence' is a verbatim quote from the note (empty for implicit requirements with no direct text).",
+  "fields": {
+    "type": [
+      "functional",
+      "non-functional",
+      "constraint"
+    ],
+    "priority": [
+      "must",
+      "should",
+      "could"
+    ]
+  },
+  "notes": {
+    "01_kickoff_minutes.txt": {
+      "requirements": [
+        {
+          "id": "R-01-01",
+          "text": "Patients shall be able to book, reschedule and cancel their own appointments online.",
+          "type": "functional",
+          "priority": "must",
+          "ambiguous": false,
+          "ambiguity_reason": "",
+          "source": "explicit",
+          "evidence": "let patients book, move and cancel their own appointments online"
+        },
+        {
+          "id": "R-01-02",
+          "text": "Reception staff shall be able to continue to take bookings by phone.",
+          "type": "functional",
+          "priority": "must",
+          "ambiguous": false,
+          "ambiguity_reason": "",
+          "source": "explicit",
+          "evidence": "Reception will keep taking phone bookings."
+        },
+        {
+          "id": "R-01-03",
+          "text": "Phone, desk and online bookings shall never clash for the same slot (no double booking).",
+          "type": "functional",
+          "priority": "must",
+          "ambiguous": false,
+          "ambiguity_reason": "",
+          "source": "explicit",
+          "evidence": "phone and online bookings \"obviously\" never clash"
+        },
+        {
+          "id": "R-01-04",
+          "text": "The system shall send patients a text reminder before their appointment.",
+          "type": "functional",
+          "priority": "should",
+          "ambiguous": true,
+          "ambiguity_reason": "Timing is 'the day before' here, but later notes use 48 hours and 2 hours; who pays for the texts was not discussed.",
+          "source": "explicit",
+          "evidence": "patients should get a text reminder the day before"
+        },
+        {
+          "id": "R-01-05",
+          "text": "The standard GP appointment slot length shall be configured in the diary.",
+          "type": "functional",
+          "priority": "must",
+          "ambiguous": true,
+          "ambiguity_reason": "GP Partner says 15 minutes, Lead Receptionist says the diary uses 10; left open.",
+          "source": "explicit",
+          "evidence": "standard GP appointment is 15 minutes"
+        },
+        {
+          "id": "R-01-06",
+          "text": "Booking screens shall respond quickly.",
+          "type": "non-functional",
+          "priority": "must",
+          "ambiguous": true,
+          "ambiguity_reason": "'Fast' has no measurable target; it was defined only as 'not like the old one'.",
+          "source": "explicit",
+          "evidence": "The system must be fast."
+        },
+        {
+          "id": "R-01-07",
+          "text": "The system shall work on the existing front desk PCs.",
+          "type": "constraint",
+          "priority": "must",
+          "ambiguous": true,
+          "ambiguity_reason": "The PCs are old and their specification is not yet known.",
+          "source": "explicit",
+          "evidence": "Front desk PCs are old; IT Contractor will check what they run."
+        },
+        {
+          "id": "R-01-08",
+          "text": "The patient-facing interface shall be usable by older patients, who are a large share of the roughly 6,000 registered patients.",
+          "type": "non-functional",
+          "priority": "should",
+          "ambiguous": true,
+          "ambiguity_reason": "No usability criterion is defined.",
+          "source": "implicit",
+          "evidence": "about 6,000 registered, many over 65"
+        },
+        {
+          "id": "R-01-09",
+          "text": "The diary shall support the visiting physiotherapist's sessions on Tuesdays and Thursdays.",
+          "type": "functional",
+          "priority": "should",
+          "ambiguous": false,
+          "ambiguity_reason": "",
+          "source": "explicit",
+          "evidence": "the visiting physiotherapist (Tuesdays and Thursdays)"
+        },
+        {
+          "id": "R-01-10",
+          "text": "Patients may eventually be able to see test results through the system.",
+          "type": "functional",
+          "priority": "could",
+          "ambiguous": true,
+          "ambiguity_reason": "Mentioned in passing; Practice Manager said 'maybe later'. Scope creep.",
+          "source": "scope_creep",
+          "evidence": "whether patients could also get test results through the system"
+        },
+        {
+          "id": "R-01-11",
+          "text": "A go-live date shall be set.",
+          "type": "constraint",
+          "priority": "must",
+          "ambiguous": true,
+          "ambiguity_reason": "Practice Manager wants a date by the end of the month, GP Partner says that is unrealistic, and 'before winter' is imprecise.",
+          "source": "explicit",
+          "evidence": "\"sorted before winter\""
+        }
+      ],
+      "contradictions": [
+        "GP appointment length: 15 minutes (GP Partner) versus 10 minutes (Lead Receptionist).",
+        "Go-live timing: end of the month (Practice Manager) versus unrealistic (GP Partner)."
+      ],
+      "missing_information": [
+        "Budget (mentioned but not minuted)",
+        "Target for 'fast'",
+        "Who pays for text messages",
+        "Front desk PC specification"
+      ]
+    },
+    "03_clinical_workflow_meeting.txt": {
+      "requirements": [
+        {
+          "id": "R-03-01",
+          "text": "The system shall support configurable appointment types, each with a duration and the clinician types allowed to deliver it.",
+          "type": "functional",
+          "priority": "must",
+          "ambiguous": true,
+          "ambiguity_reason": "The list of types was noted as possibly incomplete.",
+          "source": "explicit",
+          "evidence": "APPOINTMENT TYPES (as discussed - may not be complete)"
+        },
+        {
+          "id": "R-03-02",
+          "text": "Vaccination appointments shall be bookable only with a nurse and only in the mornings.",
+          "type": "functional",
+          "priority": "must",
+          "ambiguous": false,
+          "ambiguity_reason": "",
+          "source": "explicit",
+          "evidence": "Vaccination: nurse only, 10 min, mornings only"
+        },
+        {
+          "id": "R-03-03",
+          "text": "A fixed share of each GP's day shall be held back for same-day urgent appointments.",
+          "type": "functional",
+          "priority": "must",
+          "ambiguous": true,
+          "ambiguity_reason": "The share is only 'about a fifth'; no figure agreed.",
+          "source": "explicit",
+          "evidence": "He said \"about a fifth\"."
+        },
+        {
+          "id": "R-03-04",
+          "text": "Held-back urgent slots shall be released to patients at a fixed time each morning.",
+          "type": "functional",
+          "priority": "must",
+          "ambiguous": true,
+          "ambiguity_reason": "GP Partner wants 07:30, Nurse Lead prefers 08:00; no decision.",
+          "source": "explicit",
+          "evidence": "The slots should open to patients at 07:30"
+        },
+        {
+          "id": "R-03-05",
+          "text": "Patients shall be able to book only the appointment types that suit them, as marked by the clinic.",
+          "type": "functional",
+          "priority": "should",
+          "ambiguous": true,
+          "ambiguity_reason": "How patients are marked as allowed was not discussed.",
+          "source": "explicit",
+          "evidence": "the clinic should be able to \"mark\" patients as allowed"
+        },
+        {
+          "id": "R-03-06",
+          "text": "Patients shall be able to cancel appointments online.",
+          "type": "functional",
+          "priority": "must",
+          "ambiguous": false,
+          "ambiguity_reason": "",
+          "source": "explicit",
+          "evidence": "Patients should be able to cancel online."
+        },
+        {
+          "id": "R-03-07",
+          "text": "Online cancellation shall be subject to a minimum notice period.",
+          "type": "functional",
+          "priority": "should",
+          "ambiguous": true,
+          "ambiguity_reason": "'A day' versus 'a sensible notice period'; the consequence of late cancellation is not defined.",
+          "source": "explicit",
+          "evidence": "Practice Manager said \"a sensible notice period\""
+        },
+        {
+          "id": "R-03-08",
+          "text": "Parents, guardians and carers shall be able to book appointments on behalf of another patient.",
+          "type": "functional",
+          "priority": "should",
+          "ambiguous": true,
+          "ambiguity_reason": "How authority to book for someone else is recorded is unknown.",
+          "source": "explicit",
+          "evidence": "Parents will need to book for their children, and for elderly relatives in some cases."
+        },
+        {
+          "id": "R-03-09",
+          "text": "Where possible, patients with long-term conditions shall be offered appointments with the same clinician.",
+          "type": "functional",
+          "priority": "could",
+          "ambiguous": true,
+          "ambiguity_reason": "'Where possible' and the selection mechanism are undefined.",
+          "source": "explicit",
+          "evidence": "a patient with a long-term condition should see the same clinician"
+        },
+        {
+          "id": "R-03-10",
+          "text": "Each appointment type shall record whether it is private or publicly funded.",
+          "type": "functional",
+          "priority": "should",
+          "ambiguous": true,
+          "ambiguity_reason": "Not stated explicitly; implied by 'private' on physiotherapy and travel vaccination.",
+          "source": "implicit",
+          "evidence": "Physiotherapy: 30 min, private, Tues/Thurs"
+        }
+      ],
+      "contradictions": [
+        "Urgent slot release time: 07:30 (GP Partner) versus 08:00 (Nurse Lead).",
+        "Cancellation limit: 'a day' versus 'a sensible notice period'."
+      ],
+      "missing_information": [
+        "Exact urgent share",
+        "Cancellation limit and penalty",
+        "Travel vaccination pre-check",
+        "How 'allowed to book for whom' is recorded"
+      ]
+    },
+    "04_data_protection_thread.txt": {
+      "requirements": [
+        {
+          "id": "R-04-01",
+          "text": "The booking system shall not store clinical information.",
+          "type": "constraint",
+          "priority": "must",
+          "ambiguous": false,
+          "ambiguity_reason": "",
+          "source": "explicit",
+          "evidence": "Clinical information must not be stored in the booking system."
+        },
+        {
+          "id": "R-04-02",
+          "text": "The 'reason for visit' field shall be removed or limited to a short clinic-defined list of categories.",
+          "type": "functional",
+          "priority": "must",
+          "ambiguous": true,
+          "ambiguity_reason": "Either option is allowed; the decision has not been made.",
+          "source": "explicit",
+          "evidence": "Either remove it or limit it to a short list of categories chosen by the clinic."
+        },
+        {
+          "id": "R-04-03",
+          "text": "All patient information, including backups, shall be hosted in the UK.",
+          "type": "constraint",
+          "priority": "must",
+          "ambiguous": false,
+          "ambiguity_reason": "",
+          "source": "explicit",
+          "evidence": "Everything must be hosted in the UK."
+        },
+        {
+          "id": "R-04-04",
+          "text": "Every view or change of a booking shall be recorded in an audit log with who, what and when.",
+          "type": "functional",
+          "priority": "must",
+          "ambiguous": false,
+          "ambiguity_reason": "",
+          "source": "explicit",
+          "evidence": "we need a record of who, what and when."
+        },
+        {
+          "id": "R-04-05",
+          "text": "The audit log shall be retained for the legally required period.",
+          "type": "constraint",
+          "priority": "must",
+          "ambiguous": true,
+          "ambiguity_reason": "The number of years is not stated; Data Protection Lead will confirm.",
+          "source": "explicit",
+          "evidence": "The audit log has to be kept \"for the required period\"."
+        },
+        {
+          "id": "R-04-06",
+          "text": "Text messages shall contain only the date, time and clinic name.",
+          "type": "functional",
+          "priority": "must",
+          "ambiguous": false,
+          "ambiguity_reason": "",
+          "source": "explicit",
+          "evidence": "Date, time and clinic name only."
+        },
+        {
+          "id": "R-04-07",
+          "text": "Staff access shall be controlled by role.",
+          "type": "functional",
+          "priority": "must",
+          "ambiguous": false,
+          "ambiguity_reason": "",
+          "source": "explicit",
+          "evidence": "Staff access by role."
+        },
+        {
+          "id": "R-04-08",
+          "text": "Only the Practice Manager and the Data Protection Lead shall be able to view the audit log.",
+          "type": "functional",
+          "priority": "must",
+          "ambiguous": false,
+          "ambiguity_reason": "",
+          "source": "explicit",
+          "evidence": "Only the Practice Manager and I see the audit log."
+        },
+        {
+          "id": "R-04-09",
+          "text": "The system shall not delete bookings on request where retention rules require them to be kept.",
+          "type": "constraint",
+          "priority": "should",
+          "ambiguous": true,
+          "ambiguity_reason": "The retention periods are not stated.",
+          "source": "explicit",
+          "evidence": "we cannot just delete bookings, because of the legal retention rules."
+        },
+        {
+          "id": "R-04-10",
+          "text": "Staff passwords shall be at least 12 characters and accounts shall lock for 15 minutes after 5 failed attempts.",
+          "type": "non-functional",
+          "priority": "must",
+          "ambiguous": false,
+          "ambiguity_reason": "",
+          "source": "explicit",
+          "evidence": "Staff passwords at least 12 characters, locked for 15 minutes after 5 wrong tries."
+        },
+        {
+          "id": "R-04-11",
+          "text": "Patients shall log in with their date of birth, surname and a code sent to them.",
+          "type": "functional",
+          "priority": "should",
+          "ambiguous": true,
+          "ambiguity_reason": "Patients without a mobile number cannot receive a text code; no alternative is defined.",
+          "source": "explicit",
+          "evidence": "Patients should log in with the date of birth and the surname plus a code we send them."
+        }
+      ],
+      "contradictions": [
+        "Patient login by text code versus patients with no mobile number (raised by IT Contractor)."
+      ],
+      "missing_information": [
+        "Audit log retention in years",
+        "Alternative code delivery for patients without a mobile",
+        "Backup retention rules",
+        "Whether the cheaper provider's non-UK backups are acceptable (answer is no per rule 2)"
+      ]
+    },
+    "06_chat_export_it.txt": {
+      "requirements": [
+        {
+          "id": "R-06-01",
+          "text": "Patients in the booking system shall correspond to the same people as in the existing records system.",
+          "type": "functional",
+          "priority": "must",
+          "ambiguous": true,
+          "ambiguity_reason": "Live versus nightly synchronisation undecided; the supplier's interface cost is unknown.",
+          "source": "explicit",
+          "evidence": "we need the patients in the booking system to be the same people as in the records"
+        },
+        {
+          "id": "R-06-02",
+          "text": "The system shall be available 99.9% of each month.",
+          "type": "non-functional",
+          "priority": "must",
+          "ambiguous": true,
+          "ambiguity_reason": "'Never go down' and '24/7' were relaxed to 99.9%, and 99.99% was also discussed; final target not confirmed.",
+          "source": "explicit",
+          "evidence": "I can promise 99.9% a month, which is about 43 minutes."
+        },
+        {
+          "id": "R-06-03",
+          "text": "Planned maintenance shall be allowed on Sunday nights.",
+          "type": "constraint",
+          "priority": "should",
+          "ambiguous": true,
+          "ambiguity_reason": "The maintenance window's start and end are not specified.",
+          "source": "explicit",
+          "evidence": "if it's down on a Sunday night who cares"
+        },
+        {
+          "id": "R-06-04",
+          "text": "If the system is down, reception shall have a printed list of the day's appointments.",
+          "type": "functional",
+          "priority": "must",
+          "ambiguous": true,
+          "ambiguity_reason": "Print time is 07:00 (IT Contractor) versus 07:30 (Practice Manager).",
+          "source": "explicit",
+          "evidence": "printing the list every morning would cover it"
+        },
+        {
+          "id": "R-06-05",
+          "text": "The system shall support the latest two versions of the main browsers on phones and computers.",
+          "type": "constraint",
+          "priority": "should",
+          "ambiguous": true,
+          "ambiguity_reason": "'Whatever patients use' versus 'latest two versions of the main ones'; which browsers are 'main' is undefined.",
+          "source": "explicit",
+          "evidence": "I'd support the latest two versions of the main ones, on phones and computers"
+        },
+        {
+          "id": "R-06-06",
+          "text": "Patients shall use a mobile-friendly website, not an installed app.",
+          "type": "constraint",
+          "priority": "must",
+          "ambiguous": false,
+          "ambiguity_reason": "",
+          "source": "explicit",
+          "evidence": "no app though, nobody wants to install an app"
+        },
+        {
+          "id": "R-06-07",
+          "text": "The system shall support about 200 simultaneous users.",
+          "type": "non-functional",
+          "priority": "should",
+          "ambiguous": true,
+          "ambiguity_reason": "'No idea'; 200 is a guess from IT Contractor.",
+          "source": "explicit",
+          "evidence": "I'll take 200 at once as the target but I'm guessing"
+        },
+        {
+          "id": "R-06-08",
+          "text": "Data shall be backed up.",
+          "type": "non-functional",
+          "priority": "must",
+          "ambiguous": true,
+          "ambiguity_reason": "No frequency, retention or recovery target is specified; deferred to data protection.",
+          "source": "explicit",
+          "evidence": "do whatever you think. data protection will tell us"
+        },
+        {
+          "id": "R-06-09",
+          "text": "Data in transit between patients' devices and the system shall be encrypted.",
+          "type": "non-functional",
+          "priority": "must",
+          "ambiguous": false,
+          "ambiguity_reason": "",
+          "source": "implicit",
+          "evidence": ""
+        }
+      ],
+      "contradictions": [
+        "Sync: 'live obviously' versus 'nightly is acceptable'.",
+        "Availability: 'never down / 24/7' versus 99.9% versus 'who cares on Sunday night'.",
+        "Print time: 07:00 versus 07:30."
+      ],
+      "missing_information": [
+        "Cost and availability of the records system interface",
+        "Backup requirements",
+        "Real peak load",
+        "Which browsers are 'main'"
+      ]
+    },
+    "09_reminders_workshop.txt": {
+      "requirements": [
+        {
+          "id": "R-09-01",
+          "text": "The system shall send a text reminder 48 hours before each appointment.",
+          "type": "functional",
+          "priority": "should",
+          "ambiguous": true,
+          "ambiguity_reason": "Earlier notes say 'the day before'; Lead Receptionist prefers 24 hours; cost not yet confirmed.",
+          "source": "explicit",
+          "evidence": "Settled: send BOTH, a 48-hour and a 2-hour reminder."
+        },
+        {
+          "id": "R-09-02",
+          "text": "The system shall send a second text reminder 2 hours before each appointment.",
+          "type": "functional",
+          "priority": "should",
+          "ambiguous": true,
+          "ambiguity_reason": "Cost not confirmed; behaviour for early-morning appointments undefined.",
+          "source": "explicit",
+          "evidence": "Settled: send BOTH, a 48-hour and a 2-hour reminder."
+        },
+        {
+          "id": "R-09-03",
+          "text": "Reminder texts shall include only the date, time and clinic name.",
+          "type": "functional",
+          "priority": "must",
+          "ambiguous": false,
+          "ambiguity_reason": "",
+          "source": "explicit",
+          "evidence": "The text must include the date, the time and the clinic name. Not the clinician, not the reason (per Data Protection Lead)."
+        },
+        {
+          "id": "R-09-04",
+          "text": "A patient shall be able to cancel by replying C to a reminder, and the freed slot shall go back to the waiting list.",
+          "type": "functional",
+          "priority": "must",
+          "ambiguous": true,
+          "ambiguity_reason": "Not stated whether people on the waiting list are notified automatically.",
+          "source": "explicit",
+          "evidence": "A patient can reply C to cancel. Cancelled slot goes back to the waiting list."
+        },
+        {
+          "id": "R-09-05",
+          "text": "Patients shall be able to stop all messages by replying STOP, and the system shall respect this.",
+          "type": "functional",
+          "priority": "must",
+          "ambiguous": false,
+          "ambiguity_reason": "",
+          "source": "explicit",
+          "evidence": "A patient can reply STOP to stop all messages, and this must be respected."
+        },
+        {
+          "id": "R-09-06",
+          "text": "No messages shall be sent before 08:00 or after 20:00.",
+          "type": "constraint",
+          "priority": "must",
+          "ambiguous": true,
+          "ambiguity_reason": "Behaviour for an 08:10 appointment, whose 2-hour reminder would fall before 08:00, is undefined.",
+          "source": "explicit",
+          "evidence": "Nothing sent before 08:00 or after 20:00."
+        },
+        {
+          "id": "R-09-07",
+          "text": "Where a patient has no mobile number, reminders shall fall back to email and then to a phone call.",
+          "type": "functional",
+          "priority": "should",
+          "ambiguous": true,
+          "ambiguity_reason": "Phone reminders by staff were considered too much work; no decision.",
+          "source": "explicit",
+          "evidence": "if there is no mobile, send an email, if no email, phone them"
+        },
+        {
+          "id": "R-09-08",
+          "text": "Messages shall be sent in the patient's preferred language where known.",
+          "type": "functional",
+          "priority": "could",
+          "ambiguous": true,
+          "ambiguity_reason": "It is not known whether the preferred language is recorded.",
+          "source": "explicit",
+          "evidence": "Messages should be in the patient's preferred language where we know it, English otherwise."
+        },
+        {
+          "id": "R-09-09",
+          "text": "Patients shall be told promptly if the clinic moves their appointment.",
+          "type": "functional",
+          "priority": "must",
+          "ambiguous": true,
+          "ambiguity_reason": "'Straight away' is undefined and the method was not agreed.",
+          "source": "explicit",
+          "evidence": "the patient has to be told straight away"
+        },
+        {
+          "id": "R-09-10",
+          "text": "The system shall record each patient's mobile number, email address and message opt-out status.",
+          "type": "functional",
+          "priority": "must",
+          "ambiguous": false,
+          "ambiguity_reason": "",
+          "source": "implicit",
+          "evidence": ""
+        }
+      ],
+      "contradictions": [
+        "Reminder timing: 'the day before' (kick-off) versus 48 hours (Nurse Lead) versus 24 hours (Lead Receptionist); resolved as 48 hours and 2 hours."
+      ],
+      "missing_information": [
+        "Message wording",
+        "Delivery-failure handling",
+        "Per-type opt-out",
+        "Finance Administrator's agreement to cost"
+      ]
+    },
+    "10_practice_manager_email.txt": {
+      "requirements": [
+        {
+          "id": "R-10-01",
+          "text": "The project shall cost no more than £15,000 in total, including first-year text messages but excluding staff time.",
+          "type": "constraint",
+          "priority": "must",
+          "ambiguous": true,
+          "ambiguity_reason": "A later note (12) states £18,000; it is unclear whether the records interface is included.",
+          "source": "explicit",
+          "evidence": "I have approval for £15,000 in total for this project"
+        },
+        {
+          "id": "R-10-02",
+          "text": "The system shall be live by the end of March and not go live during the school holidays in April.",
+          "type": "constraint",
+          "priority": "must",
+          "ambiguous": false,
+          "ambiguity_reason": "",
+          "source": "explicit",
+          "evidence": "The partners want it live by the end of March."
+        },
+        {
+          "id": "R-10-03",
+          "text": "The system shall be learnable by clinicians in a 20-minute briefing and by reception staff in half a day.",
+          "type": "non-functional",
+          "priority": "must",
+          "ambiguous": true,
+          "ambiguity_reason": "'Easy enough' is not measurable.",
+          "source": "explicit",
+          "evidence": "It has to be easy enough that 20 minutes is plenty."
+        },
+        {
+          "id": "R-10-04",
+          "text": "The system shall produce a weekly report of appointments by type, no-shows, cancellations with under a day's notice, and the wait between request and appointment.",
+          "type": "functional",
+          "priority": "must",
+          "ambiguous": true,
+          "ambiguity_reason": "'How long patients waited between asking and being seen' is undefined; short-notice cancellation threshold clashes with the undecided cancellation rule.",
+          "source": "explicit",
+          "evidence": "how many people did not turn up, how many cancelled with less than a day's notice"
+        },
+        {
+          "id": "R-10-05",
+          "text": "Reports shall be exportable to a spreadsheet.",
+          "type": "functional",
+          "priority": "should",
+          "ambiguous": true,
+          "ambiguity_reason": "Stated as 'ideally'; no format named.",
+          "source": "explicit",
+          "evidence": "Ideally as something I can open in a spreadsheet."
+        },
+        {
+          "id": "R-10-06",
+          "text": "The system may provide a reporting dashboard.",
+          "type": "functional",
+          "priority": "could",
+          "ambiguous": true,
+          "ambiguity_reason": "'Would be nice'; effort unknown.",
+          "source": "explicit",
+          "evidence": "A \"dashboard\" would be nice"
+        },
+        {
+          "id": "R-10-07",
+          "text": "The system shall be secure.",
+          "type": "non-functional",
+          "priority": "must",
+          "ambiguous": true,
+          "ambiguity_reason": "'Secure' is not defined.",
+          "source": "explicit",
+          "evidence": "the system must be \"secure\""
+        },
+        {
+          "id": "R-10-08",
+          "text": "The system may plan staff rotas from clinicians' holidays.",
+          "type": "functional",
+          "priority": "could",
+          "ambiguous": true,
+          "ambiguity_reason": "Scope creep; no view given.",
+          "source": "scope_creep",
+          "evidence": "Staff rota and holiday planning."
+        },
+        {
+          "id": "R-10-09",
+          "text": "The system may accept repeat prescription requests.",
+          "type": "functional",
+          "priority": "could",
+          "ambiguous": true,
+          "ambiguity_reason": "Scope creep; no view given.",
+          "source": "scope_creep",
+          "evidence": "Repeat prescription requests"
+        },
+        {
+          "id": "R-10-10",
+          "text": "The system may provide a patient check-in screen on arrival.",
+          "type": "functional",
+          "priority": "could",
+          "ambiguous": true,
+          "ambiguity_reason": "Scope creep; no view given.",
+          "source": "scope_creep",
+          "evidence": "A check-in screen for patients when they arrive."
+        },
+        {
+          "id": "R-10-11",
+          "text": "The system may tell patients how late a clinician is running.",
+          "type": "functional",
+          "priority": "could",
+          "ambiguous": true,
+          "ambiguity_reason": "Scope creep; how lateness is measured is undefined.",
+          "source": "scope_creep",
+          "evidence": "Telling the patient how long the clinician is running late."
+        }
+      ],
+      "contradictions": [
+        "Budget of £15,000 here versus £18,000 in the steering minutes (note 12)."
+      ],
+      "missing_information": [
+        "Definition of 'secure'",
+        "Whether staff time or the records interface is in the budget",
+        "Which extra requests are in scope"
+      ]
+    }
+  }
+}

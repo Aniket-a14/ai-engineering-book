@@ -1,0 +1,301 @@
+customer_id,company_name,segment,region,signup_date,credit_limit
+CUS-1001,Nettle Services 001,Small Business,London,2021-07-02,4800
+CUS-1002,Fenwick Works 002,Public Sector,Midlands,2024-09-07,36200
+CUS-1003,Nettle Supplies 003,Small Business,South West,2019-02-11,6800
+CUS-1004,Copper Stores 004,Public Sector,South West,2023-04-18,49400
+CUS-1005,Elm Stores 005,Small Business,Wales,2024-07-11,9700
+CUS-1006,Marlow Trading 006,Online Retailer,South East,2021-09-12,23700
+CUS-1007,Marlow Works 007,Small Business,South West,2021-02-23,6200
+CUS-1008,Fenwick Supplies 008,Enterprise,South West,2023-11-27,32300
+CUS-1009,Saltmarsh Works 009,Public Sector,,2020-04-12,24400
+CUS-1010,Marlow Supplies 010,Enterprise,Midlands,2023-12-04,100000
+CUS-1011,Garnet Distribution 011,Enterprise,Scotland,2022-12-26,78800
+CUS-1012,Pennine Supplies 012,Small Business,South East,2024-07-26,8000
+CUS-1013,Thistle Stores 013,Small Business,North East,2024-11-08,3000
+CUS-1014,Fenwick Works 014,Online Retailer,South East,2024-06-28,9800
+CUS-1015,Quarry Goods 015,Small Business,South West,2022-11-05,2800
+CUS-1016,Copper Trading 016,Small Business,London,2022-02-16,5900
+CUS-1017,Copper Print 017,Small Business,South West,2021-10-02,5000
+CUS-1018,Ironbridge Works 018,Small Business,Midlands,2023-10-13,8300
+CUS-1019,Elm Supplies 019,Small Business,Midlands,2019-06-05,7900
+CUS-1020,Kestrel Services 020,Public Sector,London,2021-06-03,20900
+CUS-1021,Fenwick Print 021,Online Retailer,London,2021-12-01,16000
+CUS-1022,Ironbridge Crafts 022,Online Retailer,Midlands,2020-10-26,29500
+CUS-1023,Dunmore Crafts 023,Small Business,South West,2022-04-28,2800
+CUS-1024,Copper Trading 024,Small Business,South East,2022-10-27,8700
+CUS-1025,Juniper Works 025,Online Retailer,Midlands,2024-06-24,25600
+CUS-1026,Dunmore Trading 026,Small Business,Midlands,2019-01-08,9700
+CUS-1027,Quarry Print 027,Small Business,Midlands,2023-02-11,9600
+CUS-1028,Copper Works 028,Online Retailer,London,2019-03-12,
+CUS-1029,Alder Foods 029,Small Business,London,2021-01-18,2700
+CUS-1030,Linden Works 030,Enterprise,Midlands,2022-07-21,81900
+CUS-1031,Saltmarsh Services 031,Online Retailer,North East,2022-11-01,13200
+CUS-1032,Alder Distribution 032,Public Sector,London,2019-06-09,54800
+CUS-1033,Pennine Goods 033,Small Business,North East,2023-10-26,2800
+CUS-1034,Kestrel Stores 034,Small Business,South East,2024-01-08,5300
+CUS-1035,Kestrel Trading 035,Small Business,South West,2020-06-30,8900
+CUS-1036,Copper Foods 036,Online Retailer,Scotland,2020-03-03,18900
+CUS-1037,Kestrel Services 037,Enterprise,North East,2023-12-06,97100
+CUS-1038,Oakhurst Distribution 038,Small Business,North West,2020-06-13,6600
+CUS-1039,Elm Services 039,Online Retailer,South East,2021-01-12,29300
+CUS-1040,Rowan Goods 040,Small Business,North East,2023-05-11,7700
+CUS-1041,Garnet Works 041,Enterprise,Scotland,2022-04-09,93000
+CUS-1042,Pennine Services 042,Online Retailer,South East,2019-05-25,14700
+CUS-1043,Pennine Works 043,Online Retailer,London,2019-09-22,25600
+CUS-1044,Nettle Crafts 044,Small Business,South East,2023-11-29,6000
+CUS-1045,Garnet Trading 045,Enterprise,London,2021-10-12,100600
+CUS-1046,Garnet Distribution 046,Small Business,London,2021-06-13,9700
+CUS-1047,Pennine Goods 047,Public Sector,Wales,2023-04-03,32600
+CUS-1048,Marlow Works 048,Enterprise,London,2019-03-31,95800
+CUS-1049,Pennine Print 049,Small Business,North West,2022-06-22,6100
+CUS-1050,Nettle Services 050,Online Retailer,London,2020-08-24,18500
+CUS-1051,Marlow Trading 051,Online Retailer,London,2024-11-04,8500
+CUS-1052,Marlow Distribution 052,Small Business,Scotland,2019-09-10,8000
+CUS-1053,Hollin Print 053,Enterprise,South East,2023-04-16,104900
+CUS-1054,Marlow Distribution 054,Small Business,North West,2021-12-08,3500
+CUS-1055,Saltmarsh Crafts 055,Enterprise,Scotland,2020-03-25,90800
+CUS-1056,Hollin Stores 056,Small Business,South East,2024-01-08,
+CUS-1057,Thistle Crafts 057,Online Retailer,South East,2023-11-21,27500
+CUS-1058,Dunmore Goods 058,Online Retailer,South West,2020-12-01,14300
+CUS-1059,Oakhurst Services 059,Enterprise,North West,2023-06-05,87900
+CUS-1060,Juniper Crafts 060,Public Sector,Wales,2020-06-06,15500
+CUS-1061,Linden Foods 061,Public Sector,North West,2021-08-28,20100
+CUS-1062,Quarry Works 062,Online Retailer,London,2022-10-11,21400
+CUS-1063,Marlow Works 063,Enterprise,South East,2024-05-27,116900
+CUS-1064,Elm Foods 064,Public Sector,Midlands,2024-06-04,23400
+CUS-1065,Hollin Supplies 065,Enterprise,Midlands,2024-02-16,35700
+CUS-1066,Nettle Print 066,Small Business,London,2020-07-19,3800
+CUS-1067,Ironbridge Works 067,Enterprise,South West,2023-03-06,36900
+CUS-1068,Elm Foods 068,Small Business,North West,2021-01-25,8200
+CUS-1069,Dunmore Stores 069,Small Business,London,2024-05-07,7200
+CUS-1070,Hollin Goods 070,Enterprise,London,2022-11-15,97800
+CUS-1071,Linden Services 071,Online Retailer,North West,2021-01-19,12100
+CUS-1072,Linden Stores 072,Online Retailer,North West,2024-08-10,13000
+CUS-1073,Copper Crafts 073,Online Retailer,Wales,2023-11-24,24600
+CUS-1074,Ironbridge Trading 074,Public Sector,South East,2022-10-26,36900
+CUS-1075,Ironbridge Crafts 075,Small Business,London,2019-12-10,3700
+CUS-1076,Hollin Supplies 076,Online Retailer,North West,2023-09-27,29800
+CUS-1077,Ironbridge Print 077,Enterprise,North West,2024-08-19,56000
+CUS-1078,Copper Print 078,Small Business,London,2022-03-30,9200
+CUS-1079,Saltmarsh Trading 079,Small Business,London,2023-08-22,5100
+CUS-1080,Kestrel Works 080,Small Business,Scotland,2022-07-03,6200
+CUS-1081,Birchfield Services 081,Small Business,Midlands,2024-12-11,9100
+CUS-1082,Fenwick Trading 082,Small Business,Scotland,2023-04-13,7300
+CUS-1083,Thistle Works 083,Online Retailer,Scotland,2023-05-04,11600
+CUS-1084,Oakhurst Stores 084,Public Sector,Midlands,2020-11-29,48000
+CUS-1085,Copper Goods 085,Online Retailer,North West,2022-04-05,19100
+CUS-1086,Marlow Print 086,Online Retailer,South West,2022-11-28,22300
+CUS-1087,Nettle Works 087,Enterprise,South East,2024-02-16,59800
+CUS-1088,Saltmarsh Goods 088,Online Retailer,London,2021-07-22,29100
+CUS-1089,Saltmarsh Services 089,Public Sector,South West,2020-03-01,28600
+CUS-1090,Fenwick Distribution 090,Small Business,South East,2022-12-07,7000
+CUS-1091,Saltmarsh Print 091,Small Business,Midlands,2019-03-07,3900
+CUS-1092,Linden Foods 092,Small Business,South East,2022-07-01,5200
+CUS-1093,Hollin Crafts 093,Small Business,,2022-09-28,6100
+CUS-1094,Fenwick Supplies 094,Online Retailer,London,2019-06-25,9400
+CUS-1095,Marlow Foods 095,Online Retailer,Midlands,2023-12-10,18800
+CUS-1096,Rowan Services 096,Enterprise,Midlands,2019-07-03,60900
+CUS-1097,Linden Crafts 097,Online Retailer,Scotland,2024-12-05,17200
+CUS-1098,Elm Distribution 098,Public Sector,North West,2021-12-04,55300
+CUS-1099,Quarry Stores 099,Small Business,South East,2022-07-03,7800
+CUS-1100,Garnet Goods 100,Online Retailer,Midlands,2020-12-20,24700
+CUS-1101,Oakhurst Stores 101,Online Retailer,London,2021-08-19,8700
+CUS-1102,Quarry Foods 102,Online Retailer,Wales,2024-10-17,19800
+CUS-1103,Birchfield Trading 103,Small Business,South East,2020-01-07,3800
+CUS-1104,Rowan Foods 104,Online Retailer,North West,2022-02-10,16800
+CUS-1105,Rowan Services 105,Small Business,Midlands,2024-05-12,4800
+CUS-1106,Oakhurst Goods 106,Online Retailer,Scotland,2021-07-20,19100
+CUS-1107,Copper Stores 107,Enterprise,Wales,2024-10-27,57200
+CUS-1108,Garnet Stores 108,Small Business,Midlands,2022-03-12,4300
+CUS-1109,Thistle Works 109,Small Business,Wales,2020-02-14,7600
+CUS-1110,Ironbridge Distribution 110,Small Business,South East,2021-03-15,5500
+CUS-1111,Alder Supplies 111,Public Sector,Scotland,2021-08-28,25400
+CUS-1112,Garnet Print 112,Enterprise,South East,2020-03-22,87600
+CUS-1113,Juniper Works 113,Small Business,South East,2019-07-08,3800
+CUS-1114,Alder Stores 114,Enterprise,London,2023-12-10,111300
+CUS-1115,Linden Goods 115,Online Retailer,South East,2024-05-15,23300
+CUS-1116,Hollin Supplies 116,Online Retailer,London,2023-08-29,8700
+CUS-1117,Hollin Supplies 117,Online Retailer,North West,2019-11-26,9700
+CUS-1118,Copper Works 118,Enterprise,South East,2020-04-27,79600
+CUS-1119,Linden Services 119,Public Sector,,2024-06-25,49900
+CUS-1120,Ironbridge Foods 120,Small Business,South East,2019-11-04,6100
+CUS-1121,Fenwick Foods 121,Small Business,South East,2019-05-20,7500
+CUS-1122,Dunmore Crafts 122,Small Business,London,2021-06-20,2700
+CUS-1123,Alder Crafts 123,Small Business,North West,2019-10-04,6300
+CUS-1124,Copper Trading 124,Public Sector,Midlands,2021-10-20,34600
+CUS-1125,Ironbridge Supplies 125,Small Business,Midlands,2022-06-17,5300
+CUS-1126,Nettle Trading 126,Enterprise,South East,2022-02-03,119400
+CUS-1127,Garnet Goods 127,Small Business,North West,2024-01-07,
+CUS-1128,Elm Crafts 128,Online Retailer,London,2024-03-12,16300
+CUS-1129,Dunmore Supplies 129,Online Retailer,South West,2024-12-08,17100
+CUS-1130,Oakhurst Services 130,Small Business,London,2024-11-20,8000
+CUS-1131,Pennine Distribution 131,Public Sector,Midlands,2019-10-06,59100
+CUS-1132,Hollin Crafts 132,Online Retailer,Scotland,2020-12-30,18300
+CUS-1133,Ironbridge Trading 133,Online Retailer,North East,2023-07-26,19700
+CUS-1134,Quarry Crafts 134,Public Sector,Midlands,2024-07-03,35300
+CUS-1135,Garnet Stores 135,Public Sector,North West,2020-12-17,37300
+CUS-1136,Alder Distribution 136,Small Business,North East,2019-03-07,7900
+CUS-1137,Thistle Foods 137,Public Sector,North East,2022-04-07,36400
+CUS-1138,Alder Stores 138,Public Sector,London,2023-08-27,32800
+CUS-1139,Birchfield Trading 139,Small Business,South East,2021-01-18,3300
+CUS-1140,Thistle Distribution 140,Enterprise,Midlands,2019-02-22,91100
+CUS-1141,Pennine Foods 141,Enterprise,South East,2023-06-07,42000
+CUS-1142,Copper Stores 142,Small Business,Midlands,2023-01-03,5500
+CUS-1143,Marlow Services 143,Public Sector,London,2024-12-10,59600
+CUS-1144,Hollin Goods 144,Enterprise,North West,2021-10-19,117600
+CUS-1145,Rowan Crafts 145,Enterprise,South East,2019-08-27,37800
+CUS-1146,Garnet Works 146,Online Retailer,Midlands,2022-06-24,14500
+CUS-1147,Saltmarsh Trading 147,Public Sector,London,2023-06-17,50600
+CUS-1148,Alder Print 148,Public Sector,London,2022-01-19,59100
+CUS-1149,Thistle Foods 149,Public Sector,London,2021-01-05,59600
+CUS-1150,Juniper Crafts 150,Online Retailer,London,2022-03-31,23400
+CUS-1151,Elm Works 151,Small Business,Midlands,2020-03-02,9200
+CUS-1152,Rowan Supplies 152,Online Retailer,North East,2022-04-19,26100
+CUS-1153,Marlow Supplies 153,Online Retailer,North West,2024-08-19,27200
+CUS-1154,Oakhurst Works 154,Enterprise,South West,2023-08-13,62800
+CUS-1155,Marlow Supplies 155,Online Retailer,London,2023-08-16,14900
+CUS-1156,Nettle Foods 156,Public Sector,North West,2020-05-24,46900
+CUS-1157,Saltmarsh Works 157,Small Business,South West,2022-01-05,5100
+CUS-1158,Hollin Supplies 158,Small Business,Midlands,2022-06-15,9800
+CUS-1159,Rowan Services 159,Public Sector,Midlands,2024-05-08,31700
+CUS-1160,Copper Foods 160,Small Business,London,2024-05-30,7500
+CUS-1161,Hollin Distribution 161,Small Business,South East,2021-11-27,3700
+CUS-1162,Copper Trading 162,Small Business,North East,2019-05-15,5100
+CUS-1163,Marlow Services 163,Online Retailer,Wales,2020-07-03,21600
+CUS-1164,Nettle Supplies 164,Public Sector,South West,2023-01-01,34700
+CUS-1165,Marlow Print 165,Small Business,North East,2024-05-13,6600
+CUS-1166,Garnet Distribution 166,Enterprise,London,2019-06-01,110500
+CUS-1167,Elm Works 167,Public Sector,London,2020-04-26,19600
+CUS-1168,Saltmarsh Trading 168,Small Business,London,2024-03-26,4600
+CUS-1169,Juniper Works 169,Small Business,Midlands,2024-11-22,5500
+CUS-1170,Birchfield Supplies 170,Small Business,North West,2024-07-31,8400
+CUS-1171,Quarry Supplies 171,Public Sector,North West,2019-06-12,39600
+CUS-1172,Birchfield Trading 172,Online Retailer,Scotland,2019-08-17,12000
+CUS-1173,Kestrel Goods 173,Enterprise,North West,2020-02-14,34200
+CUS-1174,Garnet Crafts 174,Online Retailer,London,2022-12-02,18100
+CUS-1175,Kestrel Goods 175,Small Business,Midlands,2021-01-22,6900
+CUS-1176,Dunmore Goods 176,Online Retailer,South East,2021-08-10,26000
+CUS-1177,Thistle Goods 177,Enterprise,London,2020-04-26,58300
+CUS-1178,Nettle Trading 178,Small Business,London,2022-10-07,3300
+CUS-1179,Copper Supplies 179,Enterprise,North West,2024-06-08,116400
+CUS-1180,Ironbridge Trading 180,Small Business,Wales,2022-03-16,7100
+CUS-1181,Rowan Trading 181,Online Retailer,South West,2022-02-06,16000
+CUS-1182,Birchfield Crafts 182,Small Business,London,2023-09-09,3700
+CUS-1183,Ironbridge Trading 183,Small Business,South East,2019-08-19,
+CUS-1184,Rowan Print 184,Enterprise,North West,2022-05-05,57900
+CUS-1185,Quarry Services 185,Enterprise,Midlands,2020-05-20,40500
+CUS-1186,Garnet Supplies 186,Small Business,Midlands,2024-10-10,5800
+CUS-1187,Fenwick Goods 187,Enterprise,London,2024-04-25,74600
+CUS-1188,Nettle Crafts 188,Small Business,Midlands,2020-06-19,5400
+CUS-1189,Garnet Works 189,Enterprise,South East,2020-08-20,65300
+CUS-1190,Ironbridge Works 190,Small Business,London,2023-05-21,7800
+CUS-1191,Birchfield Works 191,Online Retailer,Midlands,2023-06-05,13000
+CUS-1192,Dunmore Supplies 192,Online Retailer,London,2020-04-26,14800
+CUS-1193,Pennine Trading 193,Small Business,North West,2022-10-20,5900
+CUS-1194,Elm Trading 194,Enterprise,Wales,2024-08-11,98600
+CUS-1195,Alder Crafts 195,Public Sector,South East,2019-01-28,24300
+CUS-1196,Saltmarsh Supplies 196,Small Business,South East,2021-05-21,4200
+CUS-1197,Marlow Crafts 197,Enterprise,London,2021-07-30,99800
+CUS-1198,Copper Crafts 198,Online Retailer,Wales,2023-11-29,9100
+CUS-1199,Marlow Stores 199,Small Business,London,2022-04-06,5600
+CUS-1200,Elm Supplies 200,Enterprise,London,2024-09-17,116200
+CUS-1201,Quarry Works 201,Online Retailer,Scotland,2020-06-14,24000
+CUS-1202,Ironbridge Distribution 202,Online Retailer,Wales,2019-07-11,9900
+CUS-1203,Pennine Services 203,Enterprise,Midlands,2019-03-18,35400
+CUS-1204,Pennine Foods 204,Online Retailer,South West,2023-05-01,13200
+CUS-1205,Ironbridge Crafts 205,Enterprise,Midlands,2023-08-14,107900
+CUS-1206,Quarry Supplies 206,Small Business,London,2024-04-15,9000
+CUS-1207,Thistle Services 207,Online Retailer,Midlands,2019-04-28,7500
+CUS-1208,Copper Trading 208,Enterprise,North East,2019-12-11,82700
+CUS-1209,Alder Foods 209,Small Business,Midlands,2022-05-17,8700
+CUS-1210,Nettle Crafts 210,Small Business,South East,2019-08-29,9700
+CUS-1211,Pennine Stores 211,Small Business,London,2020-12-20,3100
+CUS-1212,Hollin Foods 212,Small Business,Scotland,2021-04-03,8900
+CUS-1213,Pennine Foods 213,Small Business,London,2021-01-09,6200
+CUS-1214,Pennine Stores 214,Enterprise,Scotland,2020-10-26,39200
+CUS-1215,Alder Stores 215,Small Business,London,2022-10-03,6300
+CUS-1216,Marlow Distribution 216,Small Business,London,2019-11-03,4900
+CUS-1217,Ironbridge Supplies 217,Small Business,London,2022-04-26,5300
+CUS-1218,Saltmarsh Distribution 218,Enterprise,Midlands,2019-05-27,73100
+CUS-1219,Dunmore Print 219,Small Business,London,2024-12-23,9300
+CUS-1220,Juniper Foods 220,Online Retailer,Wales,2024-08-06,28100
+CUS-1221,Nettle Goods 221,Online Retailer,,2023-09-16,18200
+CUS-1222,Garnet Foods 222,Public Sector,North East,2021-06-02,19600
+CUS-1223,Nettle Trading 223,Public Sector,North West,2023-09-10,40800
+CUS-1224,Dunmore Works 224,Small Business,Scotland,2022-10-05,7500
+CUS-1225,Pennine Print 225,Online Retailer,South West,2021-10-14,15900
+CUS-1226,Copper Works 226,Online Retailer,Midlands,2022-09-13,20600
+CUS-1227,Marlow Goods 227,Small Business,North West,2021-07-20,5300
+CUS-1228,Kestrel Print 228,Public Sector,South East,2021-07-07,24500
+CUS-1229,Pennine Trading 229,Public Sector,London,2022-11-09,22900
+CUS-1230,Elm Print 230,Online Retailer,North West,2021-12-06,23000
+CUS-1231,Birchfield Distribution 231,Online Retailer,South East,2020-10-27,12900
+CUS-1232,Oakhurst Foods 232,Small Business,London,2024-05-02,9500
+CUS-1233,Rowan Stores 233,Online Retailer,North West,2019-07-06,27700
+CUS-1234,Fenwick Print 234,Small Business,Midlands,2024-08-28,7000
+CUS-1235,Ironbridge Supplies 235,Public Sector,Midlands,2021-10-31,36500
+CUS-1236,Hollin Distribution 236,Small Business,Midlands,2019-01-15,4900
+CUS-1237,Dunmore Trading 237,Enterprise,South East,2020-04-01,44400
+CUS-1238,Linden Goods 238,Public Sector,North East,2020-05-11,25800
+CUS-1239,Juniper Stores 239,Online Retailer,London,2021-08-28,29900
+CUS-1240,Pennine Foods 240,Small Business,London,2022-10-06,7900
+CUS-1241,Fenwick Stores 241,Online Retailer,Midlands,2021-06-30,19300
+CUS-1242,Dunmore Crafts 242,Small Business,Scotland,2020-06-22,2800
+CUS-1243,Hollin Foods 243,Public Sector,South West,2023-05-18,52100
+CUS-1244,Marlow Goods 244,Enterprise,North East,2019-10-12,78000
+CUS-1245,Elm Distribution 245,Small Business,London,2023-05-13,3200
+CUS-1246,Thistle Trading 246,Online Retailer,South West,2023-04-23,25000
+CUS-1247,Dunmore Goods 247,Small Business,Midlands,2021-03-28,4500
+CUS-1248,Pennine Supplies 248,Enterprise,Midlands,2020-04-23,76400
+CUS-1249,Nettle Trading 249,Small Business,South West,2019-02-20,3000
+CUS-1250,Dunmore Goods 250,Small Business,,2024-02-14,9500
+CUS-1251,Alder Crafts 251,Small Business,,2024-06-25,3600
+CUS-1252,Juniper Foods 252,Enterprise,North West,2020-05-20,100500
+CUS-1253,Copper Print 253,Online Retailer,London,2022-09-07,25200
+CUS-1254,Kestrel Crafts 254,Small Business,South East,2023-10-16,9200
+CUS-1255,Oakhurst Stores 255,Online Retailer,London,2020-01-28,24300
+CUS-1256,Kestrel Print 256,Small Business,North West,2024-04-08,3900
+CUS-1257,Birchfield Services 257,Online Retailer,North East,2024-03-08,29800
+CUS-1258,Alder Supplies 258,Online Retailer,South East,2019-08-26,8900
+CUS-1259,Dunmore Foods 259,Online Retailer,North West,2024-03-03,17400
+CUS-1260,Fenwick Supplies 260,Small Business,London,2023-11-22,8200
+CUS-1261,Elm Crafts 261,Enterprise,London,2019-08-03,88100
+CUS-1262,Garnet Works 262,Small Business,Midlands,2023-01-09,2700
+CUS-1263,Copper Print 263,Public Sector,North East,2022-02-20,45400
+CUS-1264,Ironbridge Foods 264,Public Sector,North East,2020-11-26,18400
+CUS-1265,Fenwick Works 265,Small Business,North West,2023-10-17,5600
+CUS-1266,Juniper Print 266,Enterprise,Scotland,2021-06-05,53400
+CUS-1267,Linden Print 267,Enterprise,South East,2019-06-04,44400
+CUS-1268,Quarry Foods 268,Small Business,Midlands,2020-10-04,7900
+CUS-1269,Thistle Goods 269,Small Business,London,2019-08-19,4300
+CUS-1270,Ironbridge Crafts 270,Small Business,South West,2021-07-03,7600
+CUS-1271,Saltmarsh Print 271,Public Sector,Scotland,2024-05-09,57400
+CUS-1272,Marlow Stores 272,Small Business,Wales,2020-09-04,8000
+CUS-1273,Ironbridge Goods 273,Enterprise,Wales,2019-04-04,95600
+CUS-1274,Dunmore Services 274,Small Business,London,2023-11-15,5400
+CUS-1275,Quarry Foods 275,Enterprise,South West,2020-05-03,66300
+CUS-1276,Fenwick Services 276,Online Retailer,Scotland,2024-02-19,18300
+CUS-1277,Birchfield Works 277,Public Sector,North East,2022-11-08,21400
+CUS-1278,Copper Crafts 278,Enterprise,London,2023-03-21,97200
+CUS-1279,Saltmarsh Services 279,Online Retailer,London,2022-04-28,9100
+CUS-1280,Kestrel Distribution 280,Enterprise,South East,2020-04-09,114500
+CUS-1281,Juniper Crafts 281,Enterprise,North West,2024-01-18,68600
+CUS-1282,Hollin Print 282,Enterprise,North West,2024-05-01,62600
+CUS-1283,Nettle Services 283,Small Business,South East,2019-04-10,9400
+CUS-1284,Copper Trading 284,Online Retailer,South East,2020-07-02,8100
+CUS-1285,Quarry Stores 285,Small Business,North West,2023-10-27,9500
+CUS-1286,Elm Print 286,Small Business,North West,2022-02-10,8200
+CUS-1287,Alder Foods 287,Online Retailer,Midlands,2022-09-05,28400
+CUS-1288,Nettle Stores 288,Public Sector,North East,2024-06-04,22100
+CUS-1289,Ironbridge Distribution 289,Online Retailer,South West,2020-05-31,10900
+CUS-1290,Pennine Supplies 290,Online Retailer,Scotland,2023-10-09,14000
+CUS-1291,Linden Foods 291,Online Retailer,London,2020-06-27,19700
+CUS-1292,Juniper Goods 292,Small Business,South East,2024-07-13,7700
+CUS-1293,Quarry Crafts 293,Public Sector,South East,2022-04-24,56000
+CUS-1294,Marlow Stores 294,Small Business,London,2020-10-23,8500
+CUS-1295,Linden Goods 295,Public Sector,Midlands,2020-09-07,26400
+CUS-1296,Dunmore Crafts 296,Enterprise,Midlands,2024-04-27,51200
+CUS-1297,Ironbridge Services 297,Small Business,South West,2020-02-14,8300
+CUS-1298,Thistle Foods 298,Small Business,London,2020-01-23,7900
+CUS-1299,Linden Supplies 299,Enterprise,Midlands,2020-08-31,84700
+CUS-1300,Hollin Trading 300,Small Business,Midlands,2022-07-08,6000

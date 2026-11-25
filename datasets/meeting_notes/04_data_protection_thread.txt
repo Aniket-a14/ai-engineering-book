@@ -1,0 +1,31 @@
+Email thread (oldest at the bottom is NOT how it was pasted, sorry - this is the order I found them)
+
+--- From: Data Protection Lead
+Subject: Re: Appointment system - data points
+
+Practice Manager, I have gone through the draft list. Comments below.
+
+1. Clinical information must not be stored in the booking system. The "reason for visit" field is a problem. If it is free text, people will type diagnoses into it. Either remove it or limit it to a short list of categories chosen by the clinic.
+
+2. Everything must be hosted in the UK. I will not sign off anything that stores patient information abroad, including backups.
+
+3. Every time someone views or changes a booking we need a record of who, what and when. The audit log has to be kept "for the required period". I will confirm the number of years and come back to you.
+
+4. Text messages must not reveal the reason for the appointment or the name of the clinician. Date, time and clinic name only.
+
+5. Staff access by role. Receptionists see bookings but not the notes box. Nurses and GPs see their own diary and those of colleagues for cover. Only the Practice Manager and I see the audit log.
+
+6. If a patient asks for their data to be removed, we cannot just delete bookings, because of the legal retention rules. Please do not promise it to anyone.
+
+7. Passwords. Staff passwords at least 12 characters, locked for 15 minutes after 5 wrong tries. Patients should log in with the date of birth and the surname plus a code we send them.
+
+--- From: Practice Manager
+Subject: Appointment system - data points
+
+Data Protection Lead, can you send me what you need? Please keep it short.
+
+--- From: IT Contractor
+Subject: Re: Re: Appointment system - data points
+
+I can do UK hosting. A cheaper provider has its main servers in the UK but its backups in another country. I will check that.
+Re 7, a code sent by text is a problem for patients with no mobile (see the receptionist's note).
