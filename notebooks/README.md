@@ -2,9 +2,9 @@
 
 Read the [book PDF](https://github.com/Aniket-a14/ai-engineering-book/blob/main/book/AI-Engineering-From-Understanding-to-Building.pdf) alongside these labs. Each notebook includes chapter links back to the PDF.
 
-Open [Google Colab](https://colab.research.google.com), choose **File > Upload notebook**, and select one of the notebooks below. Colab runs in Google's cloud, so its setup does not install software on your computer. Read the saved outputs first, then run the cells when you are ready.
+Open a lab using its **Open in Colab** link and choose **Runtime → Run all**. Setup runs inside Google's hosted runtime. The saved outputs are examples from a local run.
 
-The setup cell installs packages and starts Ollama in the Colab runtime. It does not install anything on your computer. It pulls the small local models used by that part. The examples call Ollama in Parts 1, 2, 3, 4, 5, 7 and 10; Parts 6, 8 and 9 do not call an Ollama model. The setup cell was not run on Colab; its install command was checked against [Ollama's official install documentation](https://ollama.com/download/linux).
+Parts 2, 3, 4, 5, and 7 use Ollama. Setup downloads the [official Linux archive](https://docs.ollama.com/linux#manual-install) and the specific models used in that lab. Parts 1, 6, 8, 9, and 10 run without Ollama. In Part 1, `CHECK` for optional tools such as Docker is an expected diagnostic on a fresh runtime.
 
 | Part | Chapters | Notebook |
 | --- | --- | --- |
@@ -19,12 +19,9 @@ The setup cell installs packages and starts Ollama in the Colab runtime. It does
 | 9 | 43–51 | [Open in Colab](https://colab.research.google.com/github/Aniket-a14/ai-engineering-book/blob/main/notebooks/Part-09-Building-production-ready-AI-systems.ipynb) · [Building production-ready AI systems](Part-09-Building-production-ready-AI-systems.ipynb) |
 | 10 | 52–58 | [Open in Colab](https://colab.research.google.com/github/Aniket-a14/ai-engineering-book/blob/main/notebooks/Part-10-Complete-engineering-projects.ipynb) · [Complete engineering projects](Part-10-Complete-engineering-projects.ipynb) |
 
-On the free Colab CPU runtime, the first model pull can take a few minutes and generation is slower. Choose **Runtime > Change runtime type** to use a GPU runtime when available.
+The first model download takes a few minutes. Choose **Runtime → Change runtime type** to use a GPU when available.
 
 ## Troubleshooting
 
-- If a package import fails, run the setup cell again and wait for it to finish.
-- If Ollama is unreachable, rerun setup and check that the model server started.
-- If a model is missing, rerun setup so its `ollama pull` command can finish.
-- If generation is slow, use a GPU runtime or try the mock examples first.
-- If a project file is missing, run the notebook cells from top to bottom.
+- If setup fails, read the error in the setup cell, then rerun it. Existing downloads and a running Ollama server are reused.
+- If a project or support file is missing, choose **Runtime → Run all** so the earlier cells create it.
