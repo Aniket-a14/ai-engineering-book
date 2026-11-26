@@ -7,7 +7,10 @@ class Handler(BaseHTTPRequestHandler):
         if self.path == "/401": code, body = 401, b"bad key"
         elif self.path == "/429": code, body = 429, b"slow down"
         else: sleep(0.2); code, body = 200, b"late"
-        self.send_response(code); self.end_headers(); self.wfile.write(body)
+        try:
+            self.send_response(code); self.end_headers(); self.wfile.write(body)
+        except (BrokenPipeError, ConnectionResetError):
+            pass  # The slow request's client already gave up.
     def log_message(self, *_): pass
 server = ThreadingHTTPServer(("127.0.0.1", 0), Handler)
 Thread(target=server.serve_forever, daemon=True).start()
