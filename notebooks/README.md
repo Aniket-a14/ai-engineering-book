@@ -1,6 +1,6 @@
 # Read the notebook labs
 
-Read the [book PDF](https://github.com/Aniket-a14/ai-engineering-book/blob/main/book/AI-Engineering-From-Understanding-to-Building.pdf) alongside these labs. Each notebook includes chapter links back to the PDF.
+These are the companion labs for the book. Keep your copy of the book open beside them. Each section names its chapter and page.
 
 Open a lab using its **Open in Colab** link and choose **Runtime → Run all**. Setup runs inside Google's hosted runtime. The saved outputs are examples from a local run.
 
